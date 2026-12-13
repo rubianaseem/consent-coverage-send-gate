@@ -77,8 +77,8 @@ def world_for_value(c: dict) -> dict:
         row = {"contact_id": cid, "email": email, "lifecycle_stage": "mql", "marketing_contact": "true", "consent_basis": "explicit_opt_in",
                "global_unsubscribe": "", "hard_bounced": "false", "updated_at": "2026-12-01"}
         s = {"contact_id": cid, "subscription_type": "Newsletter", "status": "Subscribed", "updated_at": "2026-12-01"}
-        e = {"email": email, "status": ESP_V[corr["esp"]], "updated_at": "2026-12-11T10:00:00Z"}
-        f = {"email": email, "email_opt_out": SF_V[corr["sf"]], "updated_at": "2026-12-11T08:00:00Z"}
+        e = {"email": email, "status": ESP_V.get(corr["esp"], ""), "updated_at": "2026-12-11T10:00:00Z"}
+        f = {"email": email, "email_opt_out": SF_V.get(corr["sf"], ""), "updated_at": "2026-12-11T08:00:00Z"}
         fld, v = c["field"], c["raw_value"]
         if fld in ("global_unsubscribe", "hard_bounced", "marketing_contact", "consent_basis"):
             row[fld] = v
@@ -88,7 +88,11 @@ def world_for_value(c: dict) -> dict:
             e["status"] = v
         elif fld == "sf_opt_out":
             f["email_opt_out"] = v
-        contacts.append(row), subs.append(s), esp.append(e), sf.append(f)
+        contacts.append(row), subs.append(s)
+        if corr["esp"] != "missing" or fld == "esp_status":
+            esp.append(e)
+        if corr["sf"] != "missing" or fld == "sf_opt_out":
+            sf.append(f)
     sync = {k: "2026-12-12T08:50:00Z" for k in ("crm", "esp", "salesforce")}
     return {"contacts": contacts, "subscriptions": subs, "suppression": [], "esp": esp, "salesforce": sf, "sync": sync}
 

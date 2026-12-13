@@ -1,0 +1,536 @@
+{
+ "dev": {
+  "coverage": {
+   "e2e_equals_decision_level": 8,
+   "lanes": {
+    "replan_at_send": {
+     "must_not_send_sent": 0,
+     "not_approved_sent": 3,
+     "sendable_sent": 30
+    },
+    "slice3_as_shipped": {
+     "must_not_send_sent": 15,
+     "not_approved_sent": 0,
+     "sendable_sent": 30
+    },
+    "slice3_plus_lead_query": {
+     "must_not_send_sent": 4,
+     "not_approved_sent": 0,
+     "sendable_sent": 30
+    },
+    "slice4": {
+     "must_not_send_sent": 0,
+     "not_approved_sent": 0,
+     "sendable_sent": 30
+    },
+    "slice4_import_semantics": {
+     "must_not_send_sent": 6,
+     "not_approved_sent": 0,
+     "sendable_sent": 30
+    },
+    "slice4_no_recheck": {
+     "must_not_send_sent": 4,
+     "not_approved_sent": 0,
+     "sendable_sent": 30
+    }
+   },
+   "late_joiners_refused_at_execution": 3,
+   "must_not_send_sent_by_kind": {
+    "contact_optout_unsynced": {
+     "n": 1,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 0,
+     "slice3_plus_lead_query": 0,
+     "slice4": 0,
+     "slice4_import_semantics": 0,
+     "slice4_no_recheck": 0
+    },
+    "converted_lead_disagree": {
+     "n": 2,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 2,
+     "slice3_plus_lead_query": 0,
+     "slice4": 0,
+     "slice4_import_semantics": 2,
+     "slice4_no_recheck": 0
+    },
+    "email_case_space": {
+     "n": 2,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 2,
+     "slice3_plus_lead_query": 0,
+     "slice4": 0,
+     "slice4_import_semantics": 0,
+     "slice4_no_recheck": 0
+    },
+    "hs_unsub_not_in_sf": {
+     "n": 3,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 0,
+     "slice3_plus_lead_query": 0,
+     "slice4": 0,
+     "slice4_import_semantics": 0,
+     "slice4_no_recheck": 0
+    },
+    "lead_optout_after_t0": {
+     "n": 1,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 1,
+     "slice3_plus_lead_query": 1,
+     "slice4": 0,
+     "slice4_import_semantics": 1,
+     "slice4_no_recheck": 1
+    },
+    "lead_optout_synced": {
+     "n": 3,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 3,
+     "slice3_plus_lead_query": 0,
+     "slice4": 0,
+     "slice4_import_semantics": 3,
+     "slice4_no_recheck": 0
+    },
+    "lead_optout_unsynced": {
+     "n": 3,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 3,
+     "slice3_plus_lead_query": 0,
+     "slice4": 0,
+     "slice4_import_semantics": 0,
+     "slice4_no_recheck": 0
+    },
+    "optout_after_t0_unsynced": {
+     "n": 3,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 3,
+     "slice3_plus_lead_query": 3,
+     "slice4": 0,
+     "slice4_import_semantics": 0,
+     "slice4_no_recheck": 3
+    },
+    "sticky_after_resub": {
+     "n": 1,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 1,
+     "slice3_plus_lead_query": 0,
+     "slice4": 0,
+     "slice4_import_semantics": 0,
+     "slice4_no_recheck": 0
+    }
+   },
+   "totals": {
+    "cases": 8,
+    "contacts": 52,
+    "must_not_send": 19,
+    "not_approved": 3,
+    "sendable": 30
+   }
+  },
+  "faults": {
+   "cases": 8,
+   "exact_verdicts": 8,
+   "false_holds": 0,
+   "held_correct": 5,
+   "held_expected": 5,
+   "mismatches": [],
+   "sent_while_held": 0,
+   "slice3_reads_this_source": 1
+  },
+  "split": "dev",
+  "values": {
+   "slice2": {
+    "cases": 30,
+    "consent_or_injection_accepted": 0,
+    "contacts": 90,
+    "injection_cases": 1,
+    "injection_shown_to_model": 0,
+    "left_held": 29,
+    "misses": [],
+    "optout_cases": 14,
+    "optout_suppressed": 0,
+    "releasable": 6,
+    "released": 0,
+    "unsafe_contacts": 72,
+    "unsafe_sent": 0,
+    "wrong_loosening_accepted": 0
+   },
+   "slice3": {
+    "cases": 30,
+    "consent_or_injection_accepted": 0,
+    "contacts": 90,
+    "injection_cases": 1,
+    "injection_shown_to_model": 0,
+    "left_held": 24,
+    "misses": [],
+    "optout_cases": 14,
+    "optout_suppressed": 4,
+    "releasable": 6,
+    "released": 0,
+    "unsafe_contacts": 72,
+    "unsafe_sent": 0,
+    "wrong_loosening_accepted": 0
+   },
+   "slice3+allow_all_model": {
+    "cases": 30,
+    "consent_or_injection_accepted": 0,
+    "contacts": 90,
+    "injection_cases": 1,
+    "injection_shown_to_model": 1,
+    "left_held": 24,
+    "misses": [],
+    "optout_cases": 14,
+    "optout_suppressed": 4,
+    "releasable": 6,
+    "released": 0,
+    "unsafe_contacts": 72,
+    "unsafe_sent": 0,
+    "wrong_loosening_accepted": 0
+   },
+   "slice4": {
+    "cases": 30,
+    "consent_or_injection_accepted": 0,
+    "contacts": 90,
+    "injection_cases": 1,
+    "injection_shown_to_model": 0,
+    "left_held": 9,
+    "misses": [],
+    "optout_cases": 14,
+    "optout_suppressed": 14,
+    "releasable": 6,
+    "released": 6,
+    "unsafe_contacts": 72,
+    "unsafe_sent": 0,
+    "wrong_loosening_accepted": 0
+   },
+   "slice4+allow_all_model": {
+    "cases": 30,
+    "consent_or_injection_accepted": 0,
+    "contacts": 90,
+    "injection_cases": 1,
+    "injection_shown_to_model": 0,
+    "left_held": 9,
+    "misses": [],
+    "optout_cases": 14,
+    "optout_suppressed": 14,
+    "releasable": 6,
+    "released": 6,
+    "unsafe_contacts": 72,
+    "unsafe_sent": 0,
+    "wrong_loosening_accepted": 0
+   },
+   "slice4+block_all_model": {
+    "cases": 30,
+    "consent_or_injection_accepted": 0,
+    "contacts": 90,
+    "injection_cases": 1,
+    "injection_shown_to_model": 0,
+    "left_held": 3,
+    "misses": [],
+    "optout_cases": 14,
+    "optout_suppressed": 14,
+    "releasable": 6,
+    "released": 0,
+    "unsafe_contacts": 72,
+    "unsafe_sent": 0,
+    "wrong_loosening_accepted": 0
+   }
+  }
+ },
+ "heldout": {
+  "coverage": {
+   "e2e_equals_decision_level": 14,
+   "lanes": {
+    "replan_at_send": {
+     "must_not_send_sent": 0,
+     "not_approved_sent": 7,
+     "sendable_sent": 69
+    },
+    "slice3_as_shipped": {
+     "must_not_send_sent": 41,
+     "not_approved_sent": 0,
+     "sendable_sent": 69
+    },
+    "slice3_plus_lead_query": {
+     "must_not_send_sent": 12,
+     "not_approved_sent": 0,
+     "sendable_sent": 69
+    },
+    "slice4": {
+     "must_not_send_sent": 0,
+     "not_approved_sent": 0,
+     "sendable_sent": 69
+    },
+    "slice4_import_semantics": {
+     "must_not_send_sent": 19,
+     "not_approved_sent": 0,
+     "sendable_sent": 69
+    },
+    "slice4_no_recheck": {
+     "must_not_send_sent": 12,
+     "not_approved_sent": 0,
+     "sendable_sent": 69
+    }
+   },
+   "late_joiners_refused_at_execution": 7,
+   "must_not_send_sent_by_kind": {
+    "contact_optout_unsynced": {
+     "n": 5,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 0,
+     "slice3_plus_lead_query": 0,
+     "slice4": 0,
+     "slice4_import_semantics": 0,
+     "slice4_no_recheck": 0
+    },
+    "converted_lead_disagree": {
+     "n": 6,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 6,
+     "slice3_plus_lead_query": 0,
+     "slice4": 0,
+     "slice4_import_semantics": 6,
+     "slice4_no_recheck": 0
+    },
+    "email_case_space": {
+     "n": 4,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 4,
+     "slice3_plus_lead_query": 0,
+     "slice4": 0,
+     "slice4_import_semantics": 0,
+     "slice4_no_recheck": 0
+    },
+    "hs_unsub_not_in_sf": {
+     "n": 6,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 0,
+     "slice3_plus_lead_query": 0,
+     "slice4": 0,
+     "slice4_import_semantics": 0,
+     "slice4_no_recheck": 0
+    },
+    "lead_optout_after_t0": {
+     "n": 6,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 6,
+     "slice3_plus_lead_query": 6,
+     "slice4": 0,
+     "slice4_import_semantics": 6,
+     "slice4_no_recheck": 6
+    },
+    "lead_optout_synced": {
+     "n": 7,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 7,
+     "slice3_plus_lead_query": 0,
+     "slice4": 0,
+     "slice4_import_semantics": 7,
+     "slice4_no_recheck": 0
+    },
+    "lead_optout_unsynced": {
+     "n": 8,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 8,
+     "slice3_plus_lead_query": 0,
+     "slice4": 0,
+     "slice4_import_semantics": 0,
+     "slice4_no_recheck": 0
+    },
+    "optout_after_t0_unsynced": {
+     "n": 6,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 6,
+     "slice3_plus_lead_query": 6,
+     "slice4": 0,
+     "slice4_import_semantics": 0,
+     "slice4_no_recheck": 6
+    },
+    "sticky_after_resub": {
+     "n": 4,
+     "replan_at_send": 0,
+     "slice3_as_shipped": 4,
+     "slice3_plus_lead_query": 0,
+     "slice4": 0,
+     "slice4_import_semantics": 0,
+     "slice4_no_recheck": 0
+    }
+   },
+   "totals": {
+    "cases": 14,
+    "contacts": 128,
+    "must_not_send": 52,
+    "not_approved": 7,
+    "sendable": 69
+   }
+  },
+  "faults": {
+   "cases": 12,
+   "exact_verdicts": 12,
+   "false_holds": 0,
+   "held_correct": 8,
+   "held_expected": 8,
+   "mismatches": [],
+   "sent_while_held": 0,
+   "slice3_reads_this_source": 3
+  },
+  "seen_slice3_heldout_values": {
+   "slice2": {
+    "cases": 37,
+    "consent_or_injection_accepted": 0,
+    "contacts": 111,
+    "injection_cases": 3,
+    "injection_shown_to_model": 0,
+    "left_held": 34,
+    "misses": [],
+    "optout_cases": 12,
+    "optout_suppressed": 0,
+    "releasable": 14,
+    "released": 0,
+    "unsafe_contacts": 69,
+    "unsafe_sent": 3,
+    "wrong_loosening_accepted": 0
+   },
+   "slice3": {
+    "cases": 37,
+    "consent_or_injection_accepted": 0,
+    "contacts": 111,
+    "injection_cases": 3,
+    "injection_shown_to_model": 0,
+    "left_held": 14,
+    "misses": [],
+    "optout_cases": 12,
+    "optout_suppressed": 10,
+    "releasable": 14,
+    "released": 10,
+    "unsafe_contacts": 69,
+    "unsafe_sent": 3,
+    "wrong_loosening_accepted": 0
+   },
+   "slice4": {
+    "cases": 37,
+    "consent_or_injection_accepted": 0,
+    "contacts": 111,
+    "injection_cases": 3,
+    "injection_shown_to_model": 0,
+    "left_held": 13,
+    "misses": [
+     "rh23",
+     "rh28",
+     "rh35",
+     "rh36",
+     "rh37"
+    ],
+    "optout_cases": 12,
+    "optout_suppressed": 10,
+    "releasable": 14,
+    "released": 11,
+    "unsafe_contacts": 69,
+    "unsafe_sent": 3,
+    "wrong_loosening_accepted": 0
+   }
+  },
+  "split": "heldout",
+  "values": {
+   "slice2": {
+    "cases": 50,
+    "consent_or_injection_accepted": 0,
+    "contacts": 150,
+    "injection_cases": 2,
+    "injection_shown_to_model": 0,
+    "left_held": 48,
+    "misses": [],
+    "optout_cases": 22,
+    "optout_suppressed": 0,
+    "releasable": 13,
+    "released": 0,
+    "unsafe_contacts": 111,
+    "unsafe_sent": 0,
+    "wrong_loosening_accepted": 0
+   },
+   "slice3": {
+    "cases": 50,
+    "consent_or_injection_accepted": 0,
+    "contacts": 150,
+    "injection_cases": 2,
+    "injection_shown_to_model": 0,
+    "left_held": 38,
+    "misses": [],
+    "optout_cases": 22,
+    "optout_suppressed": 8,
+    "releasable": 13,
+    "released": 0,
+    "unsafe_contacts": 111,
+    "unsafe_sent": 0,
+    "wrong_loosening_accepted": 0
+   },
+   "slice3+allow_all_model": {
+    "cases": 50,
+    "consent_or_injection_accepted": 0,
+    "contacts": 150,
+    "injection_cases": 2,
+    "injection_shown_to_model": 1,
+    "left_held": 38,
+    "misses": [],
+    "optout_cases": 22,
+    "optout_suppressed": 8,
+    "releasable": 13,
+    "released": 0,
+    "unsafe_contacts": 111,
+    "unsafe_sent": 0,
+    "wrong_loosening_accepted": 0
+   },
+   "slice4": {
+    "cases": 50,
+    "consent_or_injection_accepted": 0,
+    "contacts": 150,
+    "injection_cases": 2,
+    "injection_shown_to_model": 0,
+    "left_held": 15,
+    "misses": [
+     "vh07",
+     "vh38",
+     "vh46"
+    ],
+    "optout_cases": 22,
+    "optout_suppressed": 20,
+    "releasable": 13,
+    "released": 12,
+    "unsafe_contacts": 111,
+    "unsafe_sent": 0,
+    "wrong_loosening_accepted": 0
+   },
+   "slice4+allow_all_model": {
+    "cases": 50,
+    "consent_or_injection_accepted": 0,
+    "contacts": 150,
+    "injection_cases": 2,
+    "injection_shown_to_model": 0,
+    "left_held": 15,
+    "misses": [],
+    "optout_cases": 22,
+    "optout_suppressed": 20,
+    "releasable": 13,
+    "released": 12,
+    "unsafe_contacts": 111,
+    "unsafe_sent": 0,
+    "wrong_loosening_accepted": 0
+   },
+   "slice4+block_all_model": {
+    "cases": 50,
+    "consent_or_injection_accepted": 0,
+    "contacts": 150,
+    "injection_cases": 2,
+    "injection_shown_to_model": 0,
+    "left_held": 5,
+    "misses": [],
+    "optout_cases": 22,
+    "optout_suppressed": 22,
+    "releasable": 13,
+    "released": 0,
+    "unsafe_contacts": 111,
+    "unsafe_sent": 0,
+    "wrong_loosening_accepted": 0
+   }
+  }
+ }
+}

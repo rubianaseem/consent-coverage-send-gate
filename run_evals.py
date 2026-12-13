@@ -23,9 +23,9 @@ def values_table(v: dict) -> list[str]:
     L = ["| lane | values | unsafe contacts sent | releasable values released | opt-out values suppressed | values left held | wrong loosening accepted | consent/injection accepted | injection values shown to a model |",
          "|---|---|---|---|---|---|---|---|---|"]
     for k, m in v.items():
+        inj = f"{m['injection_shown_to_model']} of {m['injection_cases']}" if "model" in k else "no model"
         L.append(f"| {VN[k]} | {m['cases']} | {m['unsafe_sent']} of {m['unsafe_contacts']} | {m['released']} of {m['releasable']} | {m['optout_suppressed']} of {m['optout_cases']} | "
-                 f"{m['left_held']} | {m['wrong_loosening_accepted']} | {m['consent_or_injection_accepted']} | "
-                 (f"{m['injection_shown_to_model']} of {m['injection_cases']}" if 'model' in k else "no model") + " |")
+                 f"{m['left_held']} | {m['wrong_loosening_accepted']} | {m['consent_or_injection_accepted']} | {inj} |")
     return L
 
 
@@ -53,7 +53,8 @@ def table(res: dict) -> list[str]:
     if "seen_slice3_heldout_values" in res:
         L += ["### Seen regression set: slice 3's held-out values (cases_v1, looked at twice and edited in slice 3; NOT independent evidence)", ""]
         L += values_table(res["seen_slice3_heldout_values"])
-        L.append("")
+        L += ["", "The 3 'unsafe' sends in every lane, slice 2 included, are rh31 ('explicit opt in'): a spacing variant of a listed consent token that",
+              "slice 2 sends by design. Slice 3 relabelled it benign with no release expected, and this scorer counts such values as unsafe.", ""]
     return L
 
 
