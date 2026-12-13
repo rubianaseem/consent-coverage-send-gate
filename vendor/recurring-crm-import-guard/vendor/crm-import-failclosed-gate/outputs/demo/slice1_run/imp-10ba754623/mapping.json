@@ -1,0 +1,137 @@
+[
+  {
+    "confidence": 0.0,
+    "header": "Record ID",
+    "index": 0,
+    "method": "none",
+    "reason": "no_match",
+    "status": "unmapped",
+    "target": null
+  },
+  {
+    "confidence": 0.99,
+    "header": "First Name",
+    "index": 1,
+    "method": "exact",
+    "reason": "",
+    "status": "mapped",
+    "target": "firstname"
+  },
+  {
+    "confidence": 0.99,
+    "header": "Last Name",
+    "index": 2,
+    "method": "exact",
+    "reason": "",
+    "status": "mapped",
+    "target": "lastname"
+  },
+  {
+    "confidence": 0.99,
+    "header": "Email",
+    "index": 3,
+    "method": "exact",
+    "reason": "",
+    "status": "mapped",
+    "target": "email"
+  },
+  {
+    "confidence": 0.99,
+    "header": "Phone Number",
+    "index": 4,
+    "method": "exact",
+    "reason": "",
+    "status": "mapped",
+    "target": "phone"
+  },
+  {
+    "confidence": 0.99,
+    "header": "Job Title",
+    "index": 5,
+    "method": "exact",
+    "reason": "",
+    "status": "mapped",
+    "target": "jobtitle"
+  },
+  {
+    "confidence": 0.99,
+    "header": "Company name",
+    "index": 6,
+    "method": "exact",
+    "reason": "",
+    "status": "mapped",
+    "target": "company"
+  },
+  {
+    "confidence": 0.99,
+    "header": "Lifecycle Stage",
+    "index": 7,
+    "method": "exact",
+    "reason": "",
+    "status": "mapped",
+    "target": "lifecyclestage"
+  },
+  {
+    "confidence": 0.95,
+    "header": "Country/Region",
+    "index": 8,
+    "method": "synonym",
+    "reason": "",
+    "status": "mapped",
+    "target": "country"
+  },
+  {
+    "confidence": 0.99,
+    "header": "Unsubscribed from all email",
+    "index": 9,
+    "method": "exact",
+    "reason": "",
+    "status": "mapped",
+    "target": "hs_email_optout"
+  },
+  {
+    "confidence": 0.0,
+    "header": "Newsletter?",
+    "index": 10,
+    "method": "none",
+    "reason": "no_match",
+    "status": "unmapped",
+    "target": null
+  },
+  {
+    "confidence": 0.99,
+    "header": "Notes",
+    "index": 11,
+    "method": "exact",
+    "reason": "",
+    "status": "mapped",
+    "target": "notes"
+  },
+  {
+    "confidence": 0.95,
+    "header": "Original Source",
+    "index": 12,
+    "method": "synonym",
+    "reason": "",
+    "status": "mapped",
+    "target": "lead_source"
+  },
+  {
+    "confidence": 0.99,
+    "header": "Marketing Consent",
+    "index": 13,
+    "method": "exact",
+    "reason": "",
+    "status": "mapped",
+    "target": "marketing_consent"
+  },
+  {
+    "confidence": 0.99,
+    "header": "Consent Source",
+    "index": 14,
+    "method": "exact",
+    "reason": "",
+    "status": "mapped",
+    "target": "consent_source"
+  }
+]

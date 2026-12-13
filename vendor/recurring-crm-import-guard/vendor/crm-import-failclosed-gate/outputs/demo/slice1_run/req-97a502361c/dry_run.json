@@ -1,0 +1,10 @@
+{
+  "api_requests": 1,
+  "batches": 1,
+  "complete": true,
+  "errors": [],
+  "ops": 1,
+  "rejected": 0,
+  "resumed_batches": 0,
+  "retries": 0
+}

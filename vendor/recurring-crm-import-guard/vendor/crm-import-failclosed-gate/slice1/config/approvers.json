@@ -1,0 +1,8 @@
+{
+  "_note": "Named humans who may approve a change bundle, and the highest risk tier each may approve. Agent, model and service identities are always refused. Blocked bundles cannot be approved by anyone.",
+  "approvers": {
+    "rubia": {"name": "Rubia Naseem", "max_tier": "high"},
+    "mops-admin": {"name": "Marketing Ops admin (example)", "max_tier": "medium"}
+  },
+  "blocked_identities": ["agent", "crm-change-control-plane", "ccp", "claude", "model", "llm", "bot", "service", "system", "automation", "integration", "api", "workflow"]
+}

@@ -1,0 +1,2 @@
+# Only needed for the optional live Claude proposals (ANTHROPIC_API_KEY). Demo, evals, failure suite and tests do not need it.
+anthropic>=0.40

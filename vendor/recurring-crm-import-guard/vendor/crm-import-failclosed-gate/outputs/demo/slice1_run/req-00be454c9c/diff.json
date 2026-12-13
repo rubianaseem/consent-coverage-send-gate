@@ -1,0 +1,18 @@
+{
+  "change_id": "req-00be454c9c",
+  "ops": [
+    {
+      "after": {
+        "from_stage": "",
+        "to_stage": "lead",
+        "workflow": "Reset on demo form"
+      },
+      "before": null,
+      "change_id": "req-00be454c9c",
+      "kind": "add_lifecycle_rule",
+      "op_id": "f8241d515c81e615",
+      "property": "lifecyclestage",
+      "records_affected": 24
+    }
+  ]
+}

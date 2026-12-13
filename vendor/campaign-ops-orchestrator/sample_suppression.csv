@@ -1,0 +1,7 @@
+# SYNTHETIC DATA. No real people or companies (.example domains). CRM global suppression list. Edge cases: display-name format, mailto: prefix, upper case, trailing semicolon, a blank row.
+email,reason,added_at
+Noah White <noah.white@tidepool.example>,manual_request,2026-11-25
+MAILTO:old.contact@brightwave.example,legacy_import,2025-03-01
+FORMER.EMPLOYEE@HARBOURLEDGER.EXAMPLE,left_company,2026-10-10
+someone@quarrylane.example;,spam_complaint,2026-09-09
+,,

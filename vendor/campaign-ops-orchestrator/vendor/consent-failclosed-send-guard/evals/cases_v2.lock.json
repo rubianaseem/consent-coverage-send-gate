@@ -1,0 +1,6 @@
+{
+  "heldout_sha256": "895ddcdefaa9fafb7fabc8975464c8a2636ffc225bd7ace577c98834db2e81f7",
+  "dev_sha256": "451a703a46ac5debd6d1a6ab58304b863e4497b197e997c43c3621666b552bef",
+  "locked_at": "2026-11-28 17:37 GMT",
+  "note": "Held-out split locked before fcg/values.py, fcg/reconcile.py and config/flag_values.json existed. Do not tune on it; report what it shows."
+}

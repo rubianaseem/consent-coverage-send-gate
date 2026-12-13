@@ -1,0 +1,6 @@
+{
+ "_note": "SYNTHETIC. Last successful sync per source. The guard blocks a campaign whose required sources are missing, unparseable, future-dated or older than config/sources.json allows, and checks again at send time.",
+ "crm": "2026-12-01T07:00:00Z",
+ "esp": "2026-12-01T06:30:00Z",
+ "salesforce": "2026-12-01T05:00:00Z"
+}

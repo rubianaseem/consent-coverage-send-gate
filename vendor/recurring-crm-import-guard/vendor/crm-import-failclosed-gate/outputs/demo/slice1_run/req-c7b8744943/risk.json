@@ -1,0 +1,14 @@
+{
+  "by_code": {
+    "DOWNSTREAM_IMPACT": 1
+  },
+  "by_severity": {
+    "blocker": 0,
+    "high": 0,
+    "info": 0,
+    "low": 1,
+    "medium": 0
+  },
+  "score": 1,
+  "tier": "low"
+}

@@ -1,0 +1,9 @@
+{
+  "_note": "Offline template planner vocabulary: phrases in an audience request that map to spec conditions. Matching is whole-phrase and case-insensitive. Anything the planner can't map is listed as unmapped and sent to review.",
+  "country": {"GB": ["uk", "united kingdom", "britain", "great britain", "gb", "england", "scotland"], "IE": ["ireland", "irish", "ie"], "US": ["us", "usa", "united states", "america"], "DE": ["germany", "german", "dach"], "NL": ["netherlands", "dutch", "benelux"], "AU": ["australia", "anz"]},
+  "persona": {"marketing_ops": ["marketing ops", "marketing operations", "mops"], "revops": ["revops", "revenue operations", "rev ops"], "demand_gen": ["demand gen", "demand generation"], "sales_leader": ["sales leaders", "sales leader", "heads of sales"], "exec": ["executives", "c-suite", "founders"]},
+  "industry": {"saas": ["saas", "software"], "fintech": ["fintech", "financial technology"], "healthcare": ["healthcare", "health tech"], "retail": ["retail", "ecommerce"], "agency": ["agency", "agencies"]},
+  "lifecycle_stage": {"lead": ["leads"], "mql": ["mqls", "mql"], "sql": ["sqls"], "opportunity": ["open opportunities", "opportunities"], "customer": ["customers"]},
+  "event_status": {"attended": ["attended", "came to", "joined"], "registered": ["registered", "signed up"], "no_show": ["no-shows", "no shows", "did not attend", "missed"]},
+  "event_aliases": {"EV-2026-10-ATTR": ["october attribution webinar", "attribution webinar", "ev-2026-10-attr"], "EV-2026-09-HUBSPOT": ["september hubspot clinic", "hubspot clinic", "ev-2026-09-hubspot"], "EV-2026-12-WORKSHOP": ["december workshop", "ev-2026-12-workshop"]}
+}

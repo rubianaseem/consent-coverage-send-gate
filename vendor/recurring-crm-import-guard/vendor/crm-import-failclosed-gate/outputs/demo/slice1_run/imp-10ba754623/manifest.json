@@ -1,0 +1,11 @@
+{
+  "bundle_sha256": "6b13e263aa7ff9cd0b3ba97d1207280fcda2ae8b907c3d620983ecc84bc695fe",
+  "created_at": "2026-11-29T10:00:00Z",
+  "exported_at": "2026-11-29T09:00:00Z",
+  "input_sha256": "bc8a03f6fe2c33d8313201b3eadf5fa69e15d0b18ef84284ed1897f7287f354e",
+  "kind": "import",
+  "plan_text_source": "template",
+  "risk_tier": "high",
+  "run_id": "imp-10ba754623",
+  "snapshot_fingerprint": "09ee565776cd3e2788c7d780380b1be96760fb6fbe0988c6d46ecded6b66292e"
+}

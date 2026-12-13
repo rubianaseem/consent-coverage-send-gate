@@ -1,0 +1,11 @@
+{
+  "_note": "Approved aliases from messy import values to internal option values, per property. Matching is exact after trimming and lowercasing; there is no fuzzy matching. Anything not here, and not an exact internal value or label, is HELD. Consent has no aliases on purpose: 'yes' or 'opted in' must be reviewed by a person.",
+  "country": {"uk": "united_kingdom", "gb": "united_kingdom", "great britain": "united_kingdom", "england": "united_kingdom", "scotland": "united_kingdom", "wales": "united_kingdom", "usa": "united_states", "us": "united_states", "u.s.": "united_states", "united states of america": "united_states", "deutschland": "germany", "de": "germany", "ie": "ireland", "republic of ireland": "ireland", "nl": "netherlands", "holland": "netherlands", "fr": "france", "es": "spain"},
+  "lifecyclestage": {"mql": "marketingqualifiedlead", "sql": "salesqualifiedlead", "opp": "opportunity"},
+  "lead_source": {"google ads": "paid_search", "ppc": "paid_search", "adwords": "paid_search", "linkedin ads": "paid_social", "meta ads": "paid_social", "seo": "organic_search", "trade show": "event", "conference": "event", "referral": "partner_referral"},
+  "industry": {"saas": "software", "fintech": "financial_services", "banking": "financial_services", "health": "healthcare"},
+  "region": {"europe": "emea", "north america": "na", "asia pacific": "apac"},
+  "hs_lead_status": {},
+  "product_interest": {},
+  "marketing_consent": {}
+}

@@ -1,0 +1,11 @@
+{
+  "_note": "Mapping memory policy. Memory can only remove review work for an export whose header set matches a reviewed one exactly; deny entries (tightening) apply on exact and near matches and never expire.",
+  "ttl_days": 90,
+  "near_match_min_jaccard": 0.7,
+  "near_match_max_changed_headers": 2,
+  "ignore_allowed_profiles": [null, "DROPPED_BOOLEAN_COLUMN", "DROPPED_CONSENT_HEADER", "DROPPED_COLUMN_FITS_PROPERTY"],
+  "profile_rank": {"none": 0, "DROPPED_BOOLEAN_COLUMN": 1, "DROPPED_COLUMN_FITS_PROPERTY": 2, "DROPPED_CONSENT_HEADER": 2, "DROPPED_CONSENT_COLUMN": 3},
+  "min_value_fit_for_map": 0.8,
+  "diff_ttl_hours": 24,
+  "model_confidence_cap": 0.8
+}

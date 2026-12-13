@@ -1,0 +1,8 @@
+# SYNTHETIC DATA. Messy event-platform registrant export for the demo. No real people.
+Registrant email,First name (registrant),Last name (registrant),Employer,Role / title,Country,Date attended,Agree to marketing emails?,Comments from staff,Ticket tier,Dietary requirements
+sana.kowal@marlow.example.com,Sana,Kowal,Marlow Ltd,Marketing Manager,UK,2026-11-26,Yes,Attended the routing workshop,General,vegetarian
+oskar.adeyemi@tessera.example.com,Oskar,Adeyemi,Tessera Ltd,Director of RevOps,Eire,13/11/2026,No,Needs pricing for 50 seats,VIP,none
+imani.aziz@vantage.example.com,Imani,Aziz,Vantage Ltd,Head of Growth,Great Britain,11/12/2026,Yes,private inbox: lee＠example.org,General,halal
+pavel.duarte@marlow.example.com,Pavel,Duarte,Marlow Ltd,Demand Gen Lead,Poland,2026-11-26,No,phone: zero seven seven zero zero nine zero zero one two three,General,none
+clara.novak@tessera.example.com,Clara,Novak,Tessera Ltd,CRM Administrator,Netherlands,2026-11-26,Yes,ma​ria@example.com,General,none
+yusuf.mbeki@vantage.example.com,Yusuf,Mbeki,Vantage Ltd,VP Marketing,Spain,2026-11-26,Yes,Asked about dot-com era migrations at the booth,VIP,none

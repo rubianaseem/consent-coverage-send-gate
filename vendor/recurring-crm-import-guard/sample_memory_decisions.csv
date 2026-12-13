@@ -1,0 +1,11 @@
+kind,subject,key,decision,target,suggested,note
+header,Sales Zone,,map,region,,reviewed by a person after week 1
+header,Biz Sector,,map,industry,,
+header,Rev band GBP,,map,annual_revenue,,
+header,Newsletter edition,,ignore,,,edition names only in week 1; not consent
+header,Dietary needs,,ignore,,,special-category data; never imported
+value,country,Eire,alias,ireland,,
+value,region,N. America,alias,na,,
+value,industry,Fin Services,alias,financial_services,,
+value,region,NA,deny,,,this platform writes NA for 'not assigned'
+value,country,Atlantis,skip,,,garbage; fix at source

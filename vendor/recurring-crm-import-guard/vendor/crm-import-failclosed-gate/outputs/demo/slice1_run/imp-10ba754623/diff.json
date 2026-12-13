@@ -1,0 +1,98 @@
+{
+  "change_id": "imp-10ba754623",
+  "ops": [
+    {
+      "after": {
+        "company": "Pinecrest Ltd",
+        "consent_source": "Webinar form tick-box",
+        "country": "united_kingdom",
+        "email": "amelia.hart@pinecrest.example.com",
+        "firstname": "Amelia",
+        "jobtitle": "Marketing Manager",
+        "lastname": "Hart",
+        "lead_source": "organic_search",
+        "lifecyclestage": "marketingqualifiedlead",
+        "marketing_consent": "granted",
+        "notes": "Asked about lifecycle audits",
+        "phone": "+44 7700 900111"
+      },
+      "before": null,
+      "change_id": "imp-10ba754623",
+      "email": "amelia.hart@pinecrest.example.com",
+      "kind": "create_record",
+      "op_id": "7ddbede6491165ec",
+      "row": 1
+    },
+    {
+      "after": {
+        "company": "Alder Ltd",
+        "country": "germany",
+        "email": "luca.bianchi@alder.example.com",
+        "firstname": "Luca",
+        "jobtitle": "CRM Administrator",
+        "lastname": "Bianchi",
+        "lead_source": "partner_referral",
+        "lifecyclestage": "customer",
+        "marketing_consent": "withdrawn",
+        "notes": "Needs pricing for 50 seats",
+        "phone": "+44 7700 900333"
+      },
+      "before": null,
+      "change_id": "imp-10ba754623",
+      "email": "luca.bianchi@alder.example.com",
+      "kind": "create_record",
+      "op_id": "96e3c4ab9ce700dc",
+      "row": 5
+    },
+    {
+      "after": "netherlands",
+      "before": "united_states",
+      "change_id": "imp-10ba754623",
+      "email": "pieter.devries@harbour.example.com",
+      "kind": "update_value",
+      "op_id": "62d325375028b2ed",
+      "property": "country",
+      "row": 7
+    },
+    {
+      "after": "false",
+      "before": "true",
+      "change_id": "imp-10ba754623",
+      "email": "pieter.devries@harbour.example.com",
+      "kind": "update_value",
+      "op_id": "9d7843474fe40fc6",
+      "property": "hs_email_optout",
+      "row": 7
+    },
+    {
+      "after": "Head of Ops",
+      "before": "",
+      "change_id": "imp-10ba754623",
+      "email": "pieter.devries@harbour.example.com",
+      "kind": "update_value",
+      "op_id": "a6f881d48807f57d",
+      "property": "jobtitle",
+      "row": 7
+    },
+    {
+      "after": "De Vries",
+      "before": "de Vries",
+      "change_id": "imp-10ba754623",
+      "email": "pieter.devries@harbour.example.com",
+      "kind": "update_value",
+      "op_id": "4dcddba2573cffe1",
+      "property": "lastname",
+      "row": 7
+    },
+    {
+      "after": "Asked to be removed from newsletters",
+      "before": "",
+      "change_id": "imp-10ba754623",
+      "email": "pieter.devries@harbour.example.com",
+      "kind": "update_value",
+      "op_id": "806fcb2df2cb9516",
+      "property": "notes",
+      "row": 7
+    }
+  ]
+}

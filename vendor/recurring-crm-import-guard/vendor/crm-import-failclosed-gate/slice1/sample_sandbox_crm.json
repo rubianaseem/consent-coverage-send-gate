@@ -1,0 +1,692 @@
+{
+  "_synthetic": "SYNTHETIC DATA. Local mock CRM. The agent only ever writes to a copy of this file.",
+  "applied_ops": [],
+  "object": "contacts",
+  "portal": "demo-portal",
+  "properties": [
+    {
+      "field_type": "text",
+      "label": "Email",
+      "name": "email",
+      "required": true,
+      "type": "string",
+      "unique": true
+    },
+    {
+      "field_type": "text",
+      "label": "First name",
+      "name": "firstname",
+      "type": "string"
+    },
+    {
+      "field_type": "text",
+      "label": "Last name",
+      "name": "lastname",
+      "type": "string"
+    },
+    {
+      "field_type": "text",
+      "label": "Company name",
+      "name": "company",
+      "type": "string"
+    },
+    {
+      "field_type": "text",
+      "label": "Job title",
+      "name": "jobtitle",
+      "type": "string"
+    },
+    {
+      "field_type": "phonenumber",
+      "label": "Phone number",
+      "name": "phone",
+      "type": "string"
+    },
+    {
+      "field_type": "select",
+      "label": "Country",
+      "name": "country",
+      "options": [
+        {
+          "label": "United Kingdom",
+          "value": "united_kingdom"
+        },
+        {
+          "label": "Ireland",
+          "value": "ireland"
+        },
+        {
+          "label": "Germany",
+          "value": "germany"
+        },
+        {
+          "label": "France",
+          "value": "france"
+        },
+        {
+          "label": "Netherlands",
+          "value": "netherlands"
+        },
+        {
+          "label": "Spain",
+          "value": "spain"
+        },
+        {
+          "label": "United States",
+          "value": "united_states"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "select",
+      "label": "Lifecycle stage",
+      "name": "lifecyclestage",
+      "options": [
+        {
+          "label": "Subscriber",
+          "value": "subscriber"
+        },
+        {
+          "label": "Lead",
+          "value": "lead"
+        },
+        {
+          "label": "Marketing Qualified Lead",
+          "value": "marketingqualifiedlead"
+        },
+        {
+          "label": "Sales Qualified Lead",
+          "value": "salesqualifiedlead"
+        },
+        {
+          "label": "Opportunity",
+          "value": "opportunity"
+        },
+        {
+          "label": "Customer",
+          "value": "customer"
+        },
+        {
+          "label": "Evangelist",
+          "value": "evangelist"
+        },
+        {
+          "label": "Other",
+          "value": "other"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "select",
+      "label": "Lead source",
+      "name": "lead_source",
+      "options": [
+        {
+          "label": "Paid Search",
+          "value": "paid_search"
+        },
+        {
+          "label": "Paid Social",
+          "value": "paid_social"
+        },
+        {
+          "label": "Organic Search",
+          "value": "organic_search"
+        },
+        {
+          "label": "Event",
+          "value": "event"
+        },
+        {
+          "label": "Webinar",
+          "value": "webinar"
+        },
+        {
+          "label": "Partner Referral",
+          "value": "partner_referral"
+        },
+        {
+          "label": "Direct",
+          "value": "direct"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "select",
+      "label": "Industry",
+      "name": "industry",
+      "options": [
+        {
+          "label": "Software",
+          "value": "software"
+        },
+        {
+          "label": "Financial Services",
+          "value": "financial_services"
+        },
+        {
+          "label": "Healthcare",
+          "value": "healthcare"
+        },
+        {
+          "label": "Manufacturing",
+          "value": "manufacturing"
+        },
+        {
+          "label": "Retail",
+          "value": "retail"
+        },
+        {
+          "label": "Education",
+          "value": "education"
+        },
+        {
+          "label": "Professional Services",
+          "value": "professional_services"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "number",
+      "label": "Annual revenue",
+      "name": "annual_revenue",
+      "type": "number"
+    },
+    {
+      "field_type": "number",
+      "label": "Number of employees",
+      "name": "numemployees",
+      "type": "number"
+    },
+    {
+      "field_type": "date",
+      "label": "Event attended date",
+      "name": "event_attended_date",
+      "type": "date"
+    },
+    {
+      "field_type": "select",
+      "label": "Marketing consent",
+      "name": "marketing_consent",
+      "options": [
+        {
+          "label": "Granted",
+          "value": "granted"
+        },
+        {
+          "label": "Not granted",
+          "value": "not_granted"
+        },
+        {
+          "label": "Withdrawn",
+          "value": "withdrawn"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "text",
+      "label": "Consent source",
+      "name": "consent_source",
+      "type": "string"
+    },
+    {
+      "field_type": "checkbox",
+      "label": "Product interest",
+      "name": "product_interest",
+      "options": [
+        {
+          "label": "Analytics",
+          "value": "analytics"
+        },
+        {
+          "label": "Automation",
+          "value": "automation"
+        },
+        {
+          "label": "Integrations",
+          "value": "integrations"
+        },
+        {
+          "label": "Reporting",
+          "value": "reporting"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "textarea",
+      "label": "Notes",
+      "name": "notes",
+      "type": "string"
+    },
+    {
+      "field_type": "select",
+      "label": "Region",
+      "name": "region",
+      "options": [
+        {
+          "label": "EMEA",
+          "value": "emea"
+        },
+        {
+          "label": "North America",
+          "value": "na"
+        },
+        {
+          "label": "APAC",
+          "value": "apac"
+        },
+        {
+          "label": "LATAM",
+          "value": "latam"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "select",
+      "label": "Lead status",
+      "name": "hs_lead_status",
+      "options": [
+        {
+          "label": "New",
+          "value": "new"
+        },
+        {
+          "label": "Open",
+          "value": "open"
+        },
+        {
+          "label": "In progress",
+          "value": "in_progress"
+        },
+        {
+          "label": "Attempted to contact",
+          "value": "attempted_to_contact"
+        },
+        {
+          "label": "Connected",
+          "value": "connected"
+        },
+        {
+          "label": "Unqualified",
+          "value": "unqualified"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "text",
+      "label": "Legacy campaign code",
+      "name": "legacy_campaign_code",
+      "type": "string"
+    }
+  ],
+  "records": {
+    "amara.okafor@northwind.example.com": {
+      "company": "Northwind Analytics",
+      "consent_source": "Webinar registration form",
+      "country": "united_kingdom",
+      "email": "amara.okafor@northwind.example.com",
+      "firstname": "Amara",
+      "hs_lead_status": "new",
+      "industry": "software",
+      "lastname": "Okafor",
+      "lead_source": "paid_search",
+      "legacy_campaign_code": "Q3-OLD",
+      "lifecyclestage": "subscriber",
+      "marketing_consent": "granted",
+      "region": "emea"
+    },
+    "aoife.byrne@northwind.example.com": {
+      "company": "Northwind Analytics",
+      "consent_source": "",
+      "country": "united_kingdom",
+      "email": "aoife.byrne@northwind.example.com",
+      "firstname": "Aoife",
+      "hs_lead_status": "new",
+      "industry": "software",
+      "lastname": "Byrne",
+      "lead_source": "paid_search",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "subscriber",
+      "marketing_consent": "not_granted",
+      "region": "emea"
+    },
+    "chen.wei@bluefin.example.com": {
+      "company": "Bluefin Bank",
+      "consent_source": "",
+      "country": "ireland",
+      "email": "chen.wei@bluefin.example.com",
+      "firstname": "Chen",
+      "hs_lead_status": "open",
+      "industry": "financial_services",
+      "lastname": "Wei",
+      "lead_source": "paid_social",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "lead",
+      "marketing_consent": "withdrawn",
+      "region": "emea"
+    },
+    "daniel.clarke@harbour.example.com": {
+      "company": "Harbour Learning",
+      "consent_source": "",
+      "country": "united_states",
+      "email": "daniel.clarke@harbour.example.com",
+      "firstname": "Daniel",
+      "hs_lead_status": "open",
+      "industry": "education",
+      "lastname": "Clarke",
+      "lead_source": "partner_referral",
+      "legacy_campaign_code": "Q3-OLD",
+      "lifecyclestage": "customer",
+      "marketing_consent": "granted",
+      "region": "na"
+    },
+    "elena.rossi@kestrel.example.com": {
+      "company": "Kestrel Health",
+      "consent_source": "",
+      "country": "germany",
+      "email": "elena.rossi@kestrel.example.com",
+      "firstname": "Elena",
+      "hs_lead_status": "open",
+      "industry": "healthcare",
+      "lastname": "Rossi",
+      "lead_source": "organic_search",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "marketingqualifiedlead",
+      "marketing_consent": "not_granted",
+      "region": "emea"
+    },
+    "felix.braun@bluefin.example.com": {
+      "company": "Bluefin Bank",
+      "consent_source": "",
+      "country": "ireland",
+      "email": "felix.braun@bluefin.example.com",
+      "firstname": "Felix",
+      "hs_lead_status": "open",
+      "industry": "financial_services",
+      "lastname": "Braun",
+      "lead_source": "paid_social",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "lead",
+      "marketing_consent": "withdrawn",
+      "region": "emea"
+    },
+    "grace.mensah@northwind.example.com": {
+      "company": "Northwind Analytics",
+      "consent_source": "Webinar registration form",
+      "country": "united_kingdom",
+      "email": "grace.mensah@northwind.example.com",
+      "firstname": "Grace",
+      "hs_lead_status": "new",
+      "industry": "software",
+      "lastname": "Mensah",
+      "lead_source": "paid_search",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "subscriber",
+      "marketing_consent": "granted",
+      "region": "emea"
+    },
+    "hannah.weber@lumen.example.com": {
+      "company": "Lumen Retail",
+      "consent_source": "Webinar registration form",
+      "country": "spain",
+      "email": "hannah.weber@lumen.example.com",
+      "firstname": "Hannah",
+      "hs_lead_status": "open",
+      "industry": "retail",
+      "lastname": "Weber",
+      "lead_source": "webinar",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "opportunity",
+      "marketing_consent": "granted",
+      "region": "emea"
+    },
+    "ibrahim.khan@bluefin.example.com": {
+      "company": "Bluefin Bank",
+      "consent_source": "",
+      "country": "ireland",
+      "email": "ibrahim.khan@bluefin.example.com",
+      "firstname": "Ibrahim",
+      "hs_lead_status": "open",
+      "industry": "financial_services",
+      "lastname": "Khan",
+      "lead_source": "paid_social",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "lead",
+      "marketing_consent": "granted",
+      "region": "emea"
+    },
+    "isla.murray@lumen.example.com": {
+      "company": "Lumen Retail",
+      "consent_source": "",
+      "country": "spain",
+      "email": "isla.murray@lumen.example.com",
+      "firstname": "Isla",
+      "hs_lead_status": "open",
+      "industry": "retail",
+      "lastname": "Murray",
+      "lead_source": "webinar",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "opportunity",
+      "marketing_consent": "not_granted",
+      "region": "emea"
+    },
+    "jack.turner@ironoak.example.com": {
+      "company": "Iron Oak Manufacturing",
+      "consent_source": "",
+      "country": "netherlands",
+      "email": "jack.turner@ironoak.example.com",
+      "firstname": "Jack",
+      "hs_lead_status": "new",
+      "industry": "manufacturing",
+      "lastname": "Turner",
+      "lead_source": "event",
+      "legacy_campaign_code": "Q3-OLD",
+      "lifecyclestage": "salesqualifiedlead",
+      "marketing_consent": "withdrawn",
+      "region": "emea"
+    },
+    "kofi.asante@ironoak.example.com": {
+      "company": "Iron Oak Manufacturing",
+      "consent_source": "",
+      "country": "netherlands",
+      "email": "kofi.asante@ironoak.example.com",
+      "firstname": "Kofi",
+      "hs_lead_status": "new",
+      "industry": "manufacturing",
+      "lastname": "Asante",
+      "lead_source": "event",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "salesqualifiedlead",
+      "marketing_consent": "granted",
+      "region": "emea"
+    },
+    "lukas.fischer@ironoak.example.com": {
+      "company": "Iron Oak Manufacturing",
+      "consent_source": "",
+      "country": "netherlands",
+      "email": "lukas.fischer@ironoak.example.com",
+      "firstname": "Lukas",
+      "hs_lead_status": "new",
+      "industry": "manufacturing",
+      "lastname": "Fischer",
+      "lead_source": "event",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "salesqualifiedlead",
+      "marketing_consent": "withdrawn",
+      "region": "emea"
+    },
+    "marta.nowak@kestrel.example.com": {
+      "company": "Kestrel Health",
+      "consent_source": "Webinar registration form",
+      "country": "germany",
+      "email": "marta.nowak@kestrel.example.com",
+      "firstname": "Marta",
+      "hs_lead_status": "open",
+      "industry": "healthcare",
+      "lastname": "Nowak",
+      "lead_source": "organic_search",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "marketingqualifiedlead",
+      "marketing_consent": "granted",
+      "region": "emea"
+    },
+    "mateo.garcia@harbour.example.com": {
+      "company": "Harbour Learning",
+      "consent_source": "",
+      "country": "united_states",
+      "email": "mateo.garcia@harbour.example.com",
+      "firstname": "Mateo",
+      "hs_lead_status": "open",
+      "industry": "education",
+      "lastname": "Garcia",
+      "lead_source": "partner_referral",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "customer",
+      "marketing_consent": "granted",
+      "region": "na"
+    },
+    "nadia.haddad@lumen.example.com": {
+      "company": "Lumen Retail",
+      "consent_source": "",
+      "country": "spain",
+      "email": "nadia.haddad@lumen.example.com",
+      "firstname": "Nadia",
+      "hs_lead_status": "open",
+      "industry": "retail",
+      "lastname": "Haddad",
+      "lead_source": "webinar",
+      "legacy_campaign_code": "Q3-OLD",
+      "lifecyclestage": "opportunity",
+      "marketing_consent": "not_granted",
+      "region": "emea"
+    },
+    "owen.hughes@ironoak.example.com": {
+      "company": "Iron Oak Manufacturing",
+      "consent_source": "",
+      "country": "netherlands",
+      "email": "owen.hughes@ironoak.example.com",
+      "firstname": "Owen",
+      "hs_lead_status": "new",
+      "industry": "manufacturing",
+      "lastname": "Hughes",
+      "lead_source": "event",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "salesqualifiedlead",
+      "marketing_consent": "granted",
+      "region": "emea"
+    },
+    "pieter.devries@harbour.example.com": {
+      "company": "Harbour Learning",
+      "consent_source": "",
+      "country": "united_states",
+      "email": "pieter.devries@harbour.example.com",
+      "firstname": "Pieter",
+      "hs_lead_status": "open",
+      "industry": "education",
+      "lastname": "de Vries",
+      "lead_source": "partner_referral",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "customer",
+      "marketing_consent": "withdrawn",
+      "region": "na"
+    },
+    "priya.shah@kestrel.example.com": {
+      "company": "Kestrel Health",
+      "consent_source": "",
+      "country": "germany",
+      "email": "priya.shah@kestrel.example.com",
+      "firstname": "Priya",
+      "hs_lead_status": "open",
+      "industry": "healthcare",
+      "lastname": "Shah",
+      "lead_source": "organic_search",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "marketingqualifiedlead",
+      "marketing_consent": "not_granted",
+      "region": "emea"
+    },
+    "ravi.patel@harbour.example.com": {
+      "company": "Harbour Learning",
+      "consent_source": "",
+      "country": "united_states",
+      "email": "ravi.patel@harbour.example.com",
+      "firstname": "Ravi",
+      "hs_lead_status": "open",
+      "industry": "education",
+      "lastname": "Patel",
+      "lead_source": "partner_referral",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "customer",
+      "marketing_consent": "withdrawn",
+      "region": "na"
+    },
+    "ruth.evans@kestrel.example.com": {
+      "company": "Kestrel Health",
+      "consent_source": "Webinar registration form",
+      "country": "germany",
+      "email": "ruth.evans@kestrel.example.com",
+      "firstname": "Ruth",
+      "hs_lead_status": "open",
+      "industry": "healthcare",
+      "lastname": "Evans",
+      "lead_source": "organic_search",
+      "legacy_campaign_code": "Q3-OLD",
+      "lifecyclestage": "marketingqualifiedlead",
+      "marketing_consent": "granted",
+      "region": "emea"
+    },
+    "sofia.romero@lumen.example.com": {
+      "company": "Lumen Retail",
+      "consent_source": "Webinar registration form",
+      "country": "spain",
+      "email": "sofia.romero@lumen.example.com",
+      "firstname": "Sofia",
+      "hs_lead_status": "open",
+      "industry": "retail",
+      "lastname": "Romero",
+      "lead_source": "webinar",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "opportunity",
+      "marketing_consent": "granted",
+      "region": "emea"
+    },
+    "tom.bennett@bluefin.example.com": {
+      "company": "Bluefin Bank",
+      "consent_source": "",
+      "country": "ireland",
+      "email": "tom.bennett@bluefin.example.com",
+      "firstname": "Tom",
+      "hs_lead_status": "open",
+      "industry": "financial_services",
+      "lastname": "Bennett",
+      "lead_source": "paid_social",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "lead",
+      "marketing_consent": "granted",
+      "region": "emea"
+    },
+    "zara.ahmed@northwind.example.com": {
+      "company": "Northwind Analytics",
+      "consent_source": "",
+      "country": "united_kingdom",
+      "email": "zara.ahmed@northwind.example.com",
+      "firstname": "Zara",
+      "hs_lead_status": "new",
+      "industry": "software",
+      "lastname": "Ahmed",
+      "lead_source": "paid_search",
+      "legacy_campaign_code": "",
+      "lifecyclestage": "subscriber",
+      "marketing_consent": "not_granted",
+      "region": "emea"
+    }
+  }
+}

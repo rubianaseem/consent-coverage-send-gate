@@ -1,0 +1,19 @@
+# SYNTHETIC DATA. No real people or companies (.example domains). ESP member status export (generic ESP, codes illustrative). Edge cases: a complaint the CRM never saw (C104), a newer 'subscribed' row after a CRM opt-out (C111), one contact missing (C112).
+email,status,updated_at
+amira.khan@brightwave.example,subscribed,2026-11-20T10:00:00Z
+liam.byrne@harbourledger.example,subscribed,2026-11-20T10:00:00Z
+priya.shah@brightwave.example,subscribed,2026-11-20T10:00:00Z
+tom.reilly@harbourledger.example,spam_complaint,2026-11-20T10:00:00Z
+sofia.marin@copperleaf.example,subscribed,2026-11-20T10:00:00Z
+noah.white@tidepool.example,subscribed,2026-11-20T10:00:00Z
+maya.osei@quarrylane.example,subscribed,2026-11-20T10:00:00Z
+owen.price@fernhill.example,subscribed,2026-11-20T10:00:00Z
+lena.vogel@ostara.example,subscribed,2026-11-20T10:00:00Z
+ravi.patel@brightwave.example,subscribed,2026-11-20T10:00:00Z
+chloe.martin@copperleaf.example,subscribed,2026-11-25T10:00:00Z
+zara.ahmed@quarrylane.example,subscribed,2026-11-20T10:00:00Z
+ivan.petrov@fernhill.example,subscribed,2026-11-20T10:00:00Z
+hana.sato@ostara.example,subscribed,2026-11-20T10:00:00Z
+jonas.berg@harbourledger.example,subscribed,2026-11-20T10:00:00Z
+nadia.rahman@brightwave.example,subscribed,2026-11-20T10:00:00Z
+eli.cohen@copperleaf.example,subscribed,2026-11-20T10:00:00Z

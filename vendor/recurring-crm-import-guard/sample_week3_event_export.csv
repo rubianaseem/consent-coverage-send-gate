@@ -1,0 +1,8 @@
+# SYNTHETIC DATA. Week 3 export: same headers, but the 'Newsletter edition' column now holds yes/no answers. No real people.
+Email,First name,Last name,Company,Job title,Country,Sales Zone,Biz Sector,Rev band GBP,Newsletter edition,Dietary needs,Staff notes
+quinn.silva@fernhill.example.com,Quinn,Silva,Fernhill,Marketing Manager,Eire,EMEA,Software,250000,Yes,none,
+rosa.tan@fernhill.example.com,Rosa,Tan,Fernhill,CMO,United Kingdom,N. America,Fin Services,1200000,No,none,
+sami.usman@quayside.example.com,Sami,Usman,Quayside,RevOps Analyst,Germany,North America,Retail,90000,Yes,halal,
+tara.vance@quayside.example.com,Tara,Vance,Quayside,Events Lead,France,EMEA,Healthcare,5000000,No,none,Booth visitor
+umar.webb@brightwater.example.com,Umar,Webb,Brightwater,Marketing Ops Specialist,Spain,LATAM,Education,90000,Yes,none,
+vera.young@brightwater.example.com,Vera,Young,Brightwater,Head of Demand Gen,Netherlands,EMEA,Manufacturing,250000,Yes,vegan,

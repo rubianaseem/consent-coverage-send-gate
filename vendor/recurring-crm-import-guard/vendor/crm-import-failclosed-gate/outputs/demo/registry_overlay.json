@@ -1,0 +1,15 @@
+{
+  "applied_diffs": [
+    "ebded884dd8002d68d9b3ede3232d3df36aae85d6f81600e3a6b2a9efdee4f9f"
+  ],
+  "entries": [
+    {
+      "approved_by": "rubia",
+      "diff_sha256": "ebded884dd8002d68d9b3ede3232d3df36aae85d6f81600e3a6b2a9efdee4f9f",
+      "key": "u.k.",
+      "option": "united_kingdom",
+      "prop": "country",
+      "source": "reviewer:rubia:2026-11-29"
+    }
+  ]
+}

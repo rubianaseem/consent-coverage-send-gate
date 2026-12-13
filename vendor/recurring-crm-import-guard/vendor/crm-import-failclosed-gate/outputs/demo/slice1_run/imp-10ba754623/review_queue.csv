@@ -1,0 +1,10 @@
+change_id,row,record,property,code,severity,detail
+imp-10ba754623,2,noor.qureshi@alder.example.com,country,UNKNOWN_PICKLIST_VALUE,high,"'U.K.' is not an option, label or approved alias; held (fail closed)"
+imp-10ba754623,2,noor.qureshi@alder.example.com,marketing_consent,UNKNOWN_PICKLIST_VALUE,high,"'yes' is not an option, label or approved alias; held (fail closed)"
+imp-10ba754623,3,tariq.ng@quillon.example.com,country,UNKNOWN_PICKLIST_VALUE,high,"'Norway' is not an option, label or approved alias; held (fail closed)"
+imp-10ba754623,4,greta.lindgren@pinecrest.example.com,lead_source,UNKNOWN_PICKLIST_VALUE,high,"'Social' is not an option, label or approved alias; held (fail closed)"
+imp-10ba754623,6,daniel.clarke@harbour.example.com,lifecyclestage,LIFECYCLE_REGRESSION,high,customer -> lead moves backwards
+imp-10ba754623,6,daniel.clarke@harbour.example.com,lead_source,PROTECTED_OVERWRITE,medium,would overwrite partner_referral with event
+imp-10ba754623,8,mei.tan@quillon.example.com,lifecyclestage,UNKNOWN_PICKLIST_VALUE,high,"'Prospect' is not an option, label or approved alias; held (fail closed)"
+imp-10ba754623,8,mei.tan@quillon.example.com,notes,PII_IN_FREE_TEXT,high,phone in free text; redacted: 'Call [phone] after 5'
+imp-10ba754623,9,sana.adeyemi@pinecrest.example.com,lead_source,UNKNOWN_PICKLIST_VALUE,high,"'Email' is not an option, label or approved alias; held (fail closed)"

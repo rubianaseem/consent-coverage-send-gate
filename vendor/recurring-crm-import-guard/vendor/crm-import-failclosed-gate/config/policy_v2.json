@@ -1,0 +1,15 @@
+{
+  "_note": "Slice 2 policy. Slice 1's slice1/config/policy.json is used unchanged for everything it already covers.",
+  "consent_type_properties": ["marketing_consent", "hs_email_optout"],
+  "optout_property": "hs_email_optout",
+  "free_text_scan_properties": ["notes", "jobtitle", "company", "firstname", "lastname", "consent_source"],
+  "dropped_consent_header_hints": ["consent", "optin", "optout", "subscribe", "unsub", "gdpr", "marketing", "newsletter", "permission", "dnc", "donotcontact", "donotemail", "emailsok", "emailok", "contactable"],
+  "dropped_consent_value_tokens": ["yes", "no", "y", "n", "true", "false", "1", "0", "optedin", "optedout", "optin", "optout", "subscribed", "unsubscribed", "granted", "denied", "withdrawn", "notgranted", "agree", "agreed", "accept", "accepted", "decline", "declined"],
+  "dropped_min_fit": 0.8,
+  "dropped_min_distinct": 2,
+  "vocab_min_value_fit": 0.8,
+  "model_confidence_cap": 0.8,
+  "customer_stage": "customer",
+  "approval_ttl_hours": 24,
+  "registry_diff_ttl_hours": 24
+}

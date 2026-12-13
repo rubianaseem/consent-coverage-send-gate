@@ -1,0 +1,2 @@
+# Only needed if you set ANTHROPIC_API_KEY to get model-proposed alias mappings (never applied automatically).
+anthropic>=0.40,<1

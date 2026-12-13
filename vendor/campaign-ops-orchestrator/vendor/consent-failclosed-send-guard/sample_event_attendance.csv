@@ -1,0 +1,7 @@
+# SYNTHETIC DATA. No real people or companies (.example domains). Event registrations; mixed-case statuses.
+contact_id,event_id,status,registered_at
+C101,EV-2026-10-ATTR,attended,2026-10-01
+C104,EV-2026-10-ATTR,Attended,2026-10-02
+C109,EV-2026-10-ATTR,No Show,2026-10-02
+C113,EV-2026-10-ATTR,registered,2026-10-03
+C117,EV-2026-10-ATTR,attended,2026-10-03

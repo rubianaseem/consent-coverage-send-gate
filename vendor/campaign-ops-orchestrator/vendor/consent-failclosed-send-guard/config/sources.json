@@ -1,0 +1,25 @@
+{
+ "_note": "Source contracts for cross-system reconciliation. A campaign cannot be approved or sent if any required source sync is missing, unparseable, future-dated beyond the skew allowance or older than max_age_hours. Values are my cautious defaults, not legal advice.",
+ "sources": {
+  "crm": {
+   "label": "HubSpot-style contacts, subscription and suppression exports",
+   "max_age_hours": 24,
+   "required": true,
+   "coverage_required": true
+  },
+  "esp": {
+   "label": "ESP member status export",
+   "max_age_hours": 24,
+   "required": true,
+   "coverage_required": true
+  },
+  "salesforce": {
+   "label": "Salesforce-style Email Opt Out export",
+   "max_age_hours": 24,
+   "required": true,
+   "coverage_required": false
+  }
+ },
+ "future_skew_minutes": 10,
+ "recheck_at_send": true
+}

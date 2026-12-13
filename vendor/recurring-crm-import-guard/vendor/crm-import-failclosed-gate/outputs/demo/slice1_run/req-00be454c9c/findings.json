@@ -1,0 +1,16 @@
+[
+  {
+    "code": "LIFECYCLE_FORWARD_RULE",
+    "detail": "any -> lead",
+    "property": "lifecyclestage",
+    "row": null,
+    "severity": "low"
+  },
+  {
+    "code": "DOWNSTREAM_IMPACT",
+    "detail": "report rp-202 'Lifecycle funnel'",
+    "property": "lifecyclestage",
+    "row": null,
+    "severity": "low"
+  }
+]

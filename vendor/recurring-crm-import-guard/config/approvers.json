@@ -1,0 +1,8 @@
+{
+  "_note": "Named humans who may approve a slice 3 plan or a mapping-memory diff, and the highest risk tier each may approve. Agent, model and service identities are always refused. Blocked plans cannot be approved by anyone.",
+  "approvers": {
+    "rubia": {"name": "Rubia Naseem", "max_tier": "high"},
+    "mops-admin": {"name": "Marketing Ops admin (example)", "max_tier": "medium"}
+  },
+  "blocked_identities": ["agent", "recurring-crm-import-guard", "rig", "cig", "ccp", "claude", "anthropic", "model", "llm", "bot", "service", "system", "automation", "integration", "api", "workflow", "grok", "codex", "cursor", "copilot", "gpt"]
+}

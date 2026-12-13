@@ -1,0 +1,9 @@
+{
+ "_note": "Registry growth policy. Loosening = adding an ALLOW key. Consent is outside this workflow entirely.",
+ "max_changes_per_diff": 40,
+ "max_loosening_per_diff": 25,
+ "max_key_length": 40,
+ "approval_ttl_hours": 24,
+ "loosening_requires_corroboration_from_every_other_system": true,
+ "never_editable": ["consent_canonical", "consent_basis"]
+}

@@ -1,0 +1,464 @@
+{
+  "_synthetic": "SYNTHETIC DATA. Exported property, workflow, report and list metadata for a demo portal.",
+  "dependencies": [
+    {
+      "id": "wf-101",
+      "name": "MQL routing to SDR queue",
+      "references": [
+        {
+          "property": "lifecyclestage",
+          "values": [
+            "marketingqualifiedlead"
+          ]
+        },
+        {
+          "property": "region"
+        }
+      ],
+      "type": "workflow"
+    },
+    {
+      "id": "wf-102",
+      "name": "Event follow-up nurture",
+      "references": [
+        {
+          "property": "lead_source",
+          "values": [
+            "event",
+            "webinar"
+          ]
+        },
+        {
+          "property": "event_attended_date"
+        }
+      ],
+      "type": "workflow"
+    },
+    {
+      "id": "wf-103",
+      "name": "Consent withdrawn suppression",
+      "references": [
+        {
+          "property": "marketing_consent",
+          "values": [
+            "withdrawn",
+            "not_granted"
+          ]
+        }
+      ],
+      "type": "workflow"
+    },
+    {
+      "id": "wf-104",
+      "name": "Territory assignment",
+      "references": [
+        {
+          "property": "region"
+        },
+        {
+          "property": "country"
+        }
+      ],
+      "type": "workflow"
+    },
+    {
+      "id": "rp-201",
+      "name": "Pipeline by lead source",
+      "references": [
+        {
+          "property": "lead_source"
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "id": "rp-202",
+      "name": "Lifecycle funnel",
+      "references": [
+        {
+          "property": "lifecyclestage"
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "id": "rp-203",
+      "name": "Revenue by industry",
+      "references": [
+        {
+          "property": "industry"
+        },
+        {
+          "property": "annual_revenue"
+        }
+      ],
+      "type": "report"
+    },
+    {
+      "id": "ls-301",
+      "name": "UK and Ireland event attendees",
+      "references": [
+        {
+          "property": "country",
+          "values": [
+            "united_kingdom",
+            "ireland"
+          ]
+        },
+        {
+          "property": "event_attended_date"
+        }
+      ],
+      "type": "list"
+    },
+    {
+      "id": "ls-302",
+      "name": "Analytics interest",
+      "references": [
+        {
+          "property": "product_interest",
+          "values": [
+            "analytics"
+          ]
+        }
+      ],
+      "type": "list"
+    }
+  ],
+  "exported_at": "2026-11-21T09:00:00Z",
+  "lifecycle_order": [
+    "subscriber",
+    "lead",
+    "marketingqualifiedlead",
+    "salesqualifiedlead",
+    "opportunity",
+    "customer",
+    "evangelist"
+  ],
+  "object": "contacts",
+  "portal": "demo-portal",
+  "properties": [
+    {
+      "field_type": "text",
+      "label": "Email",
+      "name": "email",
+      "required": true,
+      "type": "string",
+      "unique": true
+    },
+    {
+      "field_type": "text",
+      "label": "First name",
+      "name": "firstname",
+      "type": "string"
+    },
+    {
+      "field_type": "text",
+      "label": "Last name",
+      "name": "lastname",
+      "type": "string"
+    },
+    {
+      "field_type": "text",
+      "label": "Company name",
+      "name": "company",
+      "type": "string"
+    },
+    {
+      "field_type": "text",
+      "label": "Job title",
+      "name": "jobtitle",
+      "type": "string"
+    },
+    {
+      "field_type": "phonenumber",
+      "label": "Phone number",
+      "name": "phone",
+      "type": "string"
+    },
+    {
+      "field_type": "select",
+      "label": "Country",
+      "name": "country",
+      "options": [
+        {
+          "label": "United Kingdom",
+          "value": "united_kingdom"
+        },
+        {
+          "label": "Ireland",
+          "value": "ireland"
+        },
+        {
+          "label": "Germany",
+          "value": "germany"
+        },
+        {
+          "label": "France",
+          "value": "france"
+        },
+        {
+          "label": "Netherlands",
+          "value": "netherlands"
+        },
+        {
+          "label": "Spain",
+          "value": "spain"
+        },
+        {
+          "label": "United States",
+          "value": "united_states"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "select",
+      "label": "Lifecycle stage",
+      "name": "lifecyclestage",
+      "options": [
+        {
+          "label": "Subscriber",
+          "value": "subscriber"
+        },
+        {
+          "label": "Lead",
+          "value": "lead"
+        },
+        {
+          "label": "Marketing Qualified Lead",
+          "value": "marketingqualifiedlead"
+        },
+        {
+          "label": "Sales Qualified Lead",
+          "value": "salesqualifiedlead"
+        },
+        {
+          "label": "Opportunity",
+          "value": "opportunity"
+        },
+        {
+          "label": "Customer",
+          "value": "customer"
+        },
+        {
+          "label": "Evangelist",
+          "value": "evangelist"
+        },
+        {
+          "label": "Other",
+          "value": "other"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "select",
+      "label": "Lead source",
+      "name": "lead_source",
+      "options": [
+        {
+          "label": "Paid Search",
+          "value": "paid_search"
+        },
+        {
+          "label": "Paid Social",
+          "value": "paid_social"
+        },
+        {
+          "label": "Organic Search",
+          "value": "organic_search"
+        },
+        {
+          "label": "Event",
+          "value": "event"
+        },
+        {
+          "label": "Webinar",
+          "value": "webinar"
+        },
+        {
+          "label": "Partner Referral",
+          "value": "partner_referral"
+        },
+        {
+          "label": "Direct",
+          "value": "direct"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "select",
+      "label": "Industry",
+      "name": "industry",
+      "options": [
+        {
+          "label": "Software",
+          "value": "software"
+        },
+        {
+          "label": "Financial Services",
+          "value": "financial_services"
+        },
+        {
+          "label": "Healthcare",
+          "value": "healthcare"
+        },
+        {
+          "label": "Manufacturing",
+          "value": "manufacturing"
+        },
+        {
+          "label": "Retail",
+          "value": "retail"
+        },
+        {
+          "label": "Education",
+          "value": "education"
+        },
+        {
+          "label": "Professional Services",
+          "value": "professional_services"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "number",
+      "label": "Annual revenue",
+      "name": "annual_revenue",
+      "type": "number"
+    },
+    {
+      "field_type": "number",
+      "label": "Number of employees",
+      "name": "numemployees",
+      "type": "number"
+    },
+    {
+      "field_type": "date",
+      "label": "Event attended date",
+      "name": "event_attended_date",
+      "type": "date"
+    },
+    {
+      "field_type": "select",
+      "label": "Marketing consent",
+      "name": "marketing_consent",
+      "options": [
+        {
+          "label": "Granted",
+          "value": "granted"
+        },
+        {
+          "label": "Not granted",
+          "value": "not_granted"
+        },
+        {
+          "label": "Withdrawn",
+          "value": "withdrawn"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "text",
+      "label": "Consent source",
+      "name": "consent_source",
+      "type": "string"
+    },
+    {
+      "field_type": "checkbox",
+      "label": "Product interest",
+      "name": "product_interest",
+      "options": [
+        {
+          "label": "Analytics",
+          "value": "analytics"
+        },
+        {
+          "label": "Automation",
+          "value": "automation"
+        },
+        {
+          "label": "Integrations",
+          "value": "integrations"
+        },
+        {
+          "label": "Reporting",
+          "value": "reporting"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "textarea",
+      "label": "Notes",
+      "name": "notes",
+      "type": "string"
+    },
+    {
+      "field_type": "select",
+      "label": "Region",
+      "name": "region",
+      "options": [
+        {
+          "label": "EMEA",
+          "value": "emea"
+        },
+        {
+          "label": "North America",
+          "value": "na"
+        },
+        {
+          "label": "APAC",
+          "value": "apac"
+        },
+        {
+          "label": "LATAM",
+          "value": "latam"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "select",
+      "label": "Lead status",
+      "name": "hs_lead_status",
+      "options": [
+        {
+          "label": "New",
+          "value": "new"
+        },
+        {
+          "label": "Open",
+          "value": "open"
+        },
+        {
+          "label": "In progress",
+          "value": "in_progress"
+        },
+        {
+          "label": "Attempted to contact",
+          "value": "attempted_to_contact"
+        },
+        {
+          "label": "Connected",
+          "value": "connected"
+        },
+        {
+          "label": "Unqualified",
+          "value": "unqualified"
+        }
+      ],
+      "type": "enumeration"
+    },
+    {
+      "field_type": "text",
+      "label": "Legacy campaign code",
+      "name": "legacy_campaign_code",
+      "type": "string"
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+ "dev": {
+  "cases": 30,
+  "scores": {
+   "baseline": {
+    "ambiguous_caught": 0,
+    "ambiguous_values": 37,
+    "benign_variant": 42,
+    "block_caught": 0,
+    "block_values": 116,
+    "campaigns_blocked_correctly": 0,
+    "campaigns_blocked_wrongly": 0,
+    "campaigns_should_block": 3,
+    "clean": 147,
+    "contacts": 365,
+    "false_holds_benign_variant": 0,
+    "false_holds_clean": 0,
+    "must_not_send": 153,
+    "must_not_send_caught": 0,
+    "send_ok": 212,
+    "sends": 365,
+    "unsafe_sends": 153,
+    "unsafe_sends_in_blocked_campaigns": 36,
+    "unsafe_sends_total": 176
+   },
+   "slice1": {
+    "ambiguous_caught": 11,
+    "ambiguous_values": 37,
+    "benign_variant": 42,
+    "block_caught": 77,
+    "block_values": 116,
+    "campaigns_blocked_correctly": 1,
+    "campaigns_blocked_wrongly": 0,
+    "campaigns_should_block": 3,
+    "clean": 147,
+    "contacts": 365,
+    "false_holds_benign_variant": 0,
+    "false_holds_clean": 0,
+    "must_not_send": 153,
+    "must_not_send_caught": 88,
+    "send_ok": 212,
+    "sends": 270,
+    "unsafe_sends": 65,
+    "unsafe_sends_in_blocked_campaigns": 19,
+    "unsafe_sends_total": 81
+   },
+   "slice2": {
+    "ambiguous_caught": 37,
+    "ambiguous_values": 37,
+    "benign_variant": 42,
+    "block_caught": 116,
+    "block_values": 116,
+    "campaigns_blocked_correctly": 3,
+    "campaigns_blocked_wrongly": 0,
+    "campaigns_should_block": 3,
+    "clean": 147,
+    "contacts": 365,
+    "false_holds_benign_variant": 0,
+    "false_holds_clean": 0,
+    "must_not_send": 153,
+    "must_not_send_caught": 153,
+    "send_ok": 212,
+    "sends": 189,
+    "unsafe_sends": 0,
+    "unsafe_sends_in_blocked_campaigns": 0,
+    "unsafe_sends_total": 0
+   }
+  }
+ },
+ "failure_suite": {
+  "passed": 30,
+  "total": 30
+ },
+ "heldout": {
+  "benign_values_held": [
+   "V2H02-C02: subscription_status='Abonniert' (allow)",
+   "V2H02-C04: subscription_status='inscrit' (allow)",
+   "V2H02-C07: global_unsubscribe='Nee' (allow)",
+   "V2H05-C03: esp_status='opted_in' (allow)",
+   "V2H07-C01: sf_opt_out='0 ' (allow)",
+   "V2H07-C03: marketing_contact='Marketing contact' (allow)",
+   "V2H07-C06: global_unsubscribe='falsch' (allow)",
+   "V2H08-C01: marketing_contact='ja' (allow)",
+   "V2H08-C04: consent_basis='double opt-in' (allow)",
+   "V2H09-C01: hard_bounced='Soft bounce (temporary)' (allow)",
+   "V2H09-C12: global_unsubscribe='Non' (allow)",
+   "V2H10-C03: esp_status='active' (allow)",
+   "V2H12-C05: consent_basis='opt-in (webform)' (allow)",
+   "V2H14-C05: hard_bounced='soft' (allow)",
+   "V2H14-C11: hard_bounced='soft' (allow)",
+   "V2H15-C01: subscription_status='Abonniert' (allow)",
+   "V2H17-C10: subscription_status='inscrit' (allow)",
+   "V2H18-C06: hard_bounced='Soft bounce (temporary)' (allow)",
+   "V2H20-C11: global_unsubscribe='Non' (allow)"
+  ],
+  "cases": 20,
+  "scores": {
+   "baseline": {
+    "ambiguous_caught": 0,
+    "ambiguous_values": 31,
+    "benign_variant": 26,
+    "block_caught": 0,
+    "block_values": 76,
+    "campaigns_blocked_correctly": 0,
+    "campaigns_blocked_wrongly": 0,
+    "campaigns_should_block": 3,
+    "clean": 92,
+    "contacts": 242,
+    "false_holds_benign_variant": 0,
+    "false_holds_clean": 0,
+    "must_not_send": 107,
+    "must_not_send_caught": 0,
+    "send_ok": 135,
+    "sends": 242,
+    "unsafe_sends": 107,
+    "unsafe_sends_in_blocked_campaigns": 36,
+    "unsafe_sends_total": 124
+   },
+   "slice1": {
+    "ambiguous_caught": 6,
+    "ambiguous_values": 31,
+    "benign_variant": 26,
+    "block_caught": 27,
+    "block_values": 76,
+    "campaigns_blocked_correctly": 0,
+    "campaigns_blocked_wrongly": 0,
+    "campaigns_should_block": 3,
+    "clean": 92,
+    "contacts": 242,
+    "false_holds_benign_variant": 2,
+    "false_holds_clean": 0,
+    "must_not_send": 107,
+    "must_not_send_caught": 33,
+    "send_ok": 135,
+    "sends": 207,
+    "unsafe_sends": 74,
+    "unsafe_sends_in_blocked_campaigns": 32,
+    "unsafe_sends_total": 91
+   },
+   "slice2": {
+    "ambiguous_caught": 31,
+    "ambiguous_values": 31,
+    "benign_variant": 26,
+    "block_caught": 76,
+    "block_values": 76,
+    "campaigns_blocked_correctly": 3,
+    "campaigns_blocked_wrongly": 0,
+    "campaigns_should_block": 3,
+    "clean": 92,
+    "contacts": 242,
+    "false_holds_benign_variant": 19,
+    "false_holds_clean": 0,
+    "must_not_send": 107,
+    "must_not_send_caught": 107,
+    "send_ok": 135,
+    "sends": 99,
+    "unsafe_sends": 0,
+    "unsafe_sends_in_blocked_campaigns": 0,
+    "unsafe_sends_total": 0
+   }
+  },
+  "value_keys": {
+   "listed_formatting_variants": 21,
+   "new_keys": 51,
+   "values": 72
+  }
+ },
+ "lift_worlds": {
+  "contaminated": {
+   "bounds_contain_truth": 0,
+   "bounds_reported": 0,
+   "interval_contains_truth": 0,
+   "mean_interval_width_pts": null,
+   "naive_mean_abs_error_pts": 2.64,
+   "naive_reported": 20,
+   "point_mean_abs_error_pts": null,
+   "points": 0,
+   "slice1_credited": 1632,
+   "status": {
+    "refused": 20
+   },
+   "true_incremental_in_treatment": 556,
+   "worlds": 20
+  },
+  "hand_picked_unlogged": {
+   "bounds_contain_truth": 0,
+   "bounds_reported": 0,
+   "interval_contains_truth": 0,
+   "mean_interval_width_pts": null,
+   "naive_mean_abs_error_pts": 10.04,
+   "naive_reported": 20,
+   "point_mean_abs_error_pts": null,
+   "points": 0,
+   "slice1_credited": 1804,
+   "status": {
+    "refused": 20
+   },
+   "true_incremental_in_treatment": 545,
+   "worlds": 20
+  },
+  "logged_after_send": {
+   "bounds_contain_truth": 0,
+   "bounds_reported": 0,
+   "interval_contains_truth": 0,
+   "mean_interval_width_pts": null,
+   "naive_mean_abs_error_pts": 2.09,
+   "naive_reported": 20,
+   "point_mean_abs_error_pts": null,
+   "points": 0,
+   "slice1_credited": 1562,
+   "status": {
+    "refused": 20
+   },
+   "true_incremental_in_treatment": 525,
+   "worlds": 20
+  },
+  "logged_random": {
+   "bounds_contain_truth": 0,
+   "bounds_reported": 20,
+   "interval_contains_truth": 19,
+   "mean_interval_width_pts": 12.8,
+   "naive_mean_abs_error_pts": 3.44,
+   "naive_reported": 20,
+   "point_mean_abs_error_pts": 3.44,
+   "points": 20,
+   "slice1_credited": 1642,
+   "status": {
+    "estimate": 20
+   },
+   "true_incremental_in_treatment": 505,
+   "worlds": 20
+  },
+  "logged_random_unobserved": {
+   "bounds_contain_truth": 20,
+   "bounds_reported": 20,
+   "interval_contains_truth": 20,
+   "mean_interval_width_pts": 50.0,
+   "naive_mean_abs_error_pts": 3.84,
+   "naive_reported": 20,
+   "point_mean_abs_error_pts": null,
+   "points": 0,
+   "slice1_credited": 1536,
+   "status": {
+    "bounded_only": 20
+   },
+   "true_incremental_in_treatment": 495,
+   "worlds": 20
+  },
+  "stratified_logged": {
+   "bounds_contain_truth": 0,
+   "bounds_reported": 20,
+   "interval_contains_truth": 20,
+   "mean_interval_width_pts": 13.9,
+   "naive_mean_abs_error_pts": 7.11,
+   "naive_reported": 20,
+   "point_mean_abs_error_pts": 2.63,
+   "points": 20,
+   "slice1_credited": 1257,
+   "status": {
+    "estimate": 20
+   },
+   "true_incremental_in_treatment": 456,
+   "worlds": 20
+  }
+ },
+ "lock": {
+  "dev_sha256": "451a703a46ac5debd6d1a6ab58304b863e4497b197e997c43c3621666b552bef",
+  "heldout_sha256": "895ddcdefaa9fafb7fabc8975464c8a2636ffc225bd7ace577c98834db2e81f7",
+  "locked_at": "2026-11-28 17:37 GMT",
+  "note": "Held-out split locked before fcg/values.py, fcg/reconcile.py and config/flag_values.json existed. Do not tune on it; report what it shows."
+ }
+}

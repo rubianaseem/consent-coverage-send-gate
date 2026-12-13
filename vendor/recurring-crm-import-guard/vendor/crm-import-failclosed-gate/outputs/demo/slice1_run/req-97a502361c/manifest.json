@@ -1,0 +1,11 @@
+{
+  "bundle_sha256": "c19616afc200e2e505540c0f42a3746818b53032d86aed291915b7aba270d76b",
+  "created_at": "2026-11-29T10:00:00Z",
+  "exported_at": "2026-11-29T09:00:00Z",
+  "input_sha256": "55f845c75755ff971f6a1d9db44bb84408add501d8a885c61b53737b8e30ee4c",
+  "kind": "request",
+  "plan_text_source": "template",
+  "risk_tier": "low",
+  "run_id": "req-97a502361c",
+  "snapshot_fingerprint": "09ee565776cd3e2788c7d780380b1be96760fb6fbe0988c6d46ecded6b66292e"
+}

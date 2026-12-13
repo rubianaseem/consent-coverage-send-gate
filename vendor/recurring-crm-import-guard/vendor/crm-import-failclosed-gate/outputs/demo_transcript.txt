@@ -1,0 +1,47 @@
+SYNTHETIC DATA. Nothing here is a real person and nothing is written to a real CRM.
+
+1. same file, two plans: slice 1 tier high with 7 ops; slice 2 tier high with 3 ops
+   header 'Original Source': slice 1 mapped lead_source, slice 2 unmapped
+   DROPPED_CONSENT_COLUMN: column 'Newsletter?' is not imported but holds consent-like values; its answers would be lost silently
+   caught only by slice 2: row 4 PII_OBFUSCATED (notes)
+   caught only by slice 2: row 7 CONSENT_OPTOUT_LIFT (hs_email_optout)
+   registry queue: 4 unrecognised picklist values held, none guessed
+
+2. approval attempts
+   approve as 'claude' -> refused: 'claude' is an agent, model or service identity and can never approve
+   approve with a short hash -> refused: approval needs the full 64-character SHA-256 printed by `age
+   approve without reading the items (--ack-items 1) -> refused: state how many review items you read with --ack-items; this 
+   approve as 'mops-admin' (max tier medium) -> refused: Marketing Ops admin (example) may approve up to medium; this
+   apply with no approval -> refused: not approved: run `agent.py approve` with a named approver, 
+   approve as 'rubia' with the full hash and --ack-items 9 -> ok, expires 2026-11-30T10:00:00Z
+
+3. sandbox apply and rollback (a local JSON file, never a CRM)
+   applied 3 ops; sandbox hash changed: True
+   existing opted-out contact still hs_email_optout=true (the import tried to set false and was held)
+   rollback restores the pre-apply sandbox exactly: True
+
+4. reviewed registry growth (proposals are never applied)
+   q01 country 'norway' x1 eligible=True
+   q02 country 'u.k.' x1 eligible=True
+   q03 lifecyclestage 'prospect' x1 eligible=True
+   q04 marketing_consent 'yes' x1 eligible=False
+   pick 'yes' as granted (consent) -> refused: q04: consent has no alias table; it cannot become a registry key
+   diff written (1 entry), sha256 ebded884dd8002d6...
+   apply before approval -> refused: registry diff is not approved
+   approve as 'claude' -> refused: 'claude' is an agent, model or service identity and can never approve
+   approved by rubia; applied: {'applied': 1, 'approved_by': 'rubia'}
+   re-plan with the overlay: queue 4 -> 3; 'U.K.' now accepted with source reviewer:rubia:2026-11-29; 'Norway', 'Prospect' and consent 'yes' still held
+
+5. lifecycle requests (slice 1 vs slice 2 tier)
+   lifecycle_any_from_lead: slice 1 low, slice 2 high
+   lifecycle_add_unplaced: slice 1 low, slice 2 high
+   lifecycle_add_placed: slice 1 low, slice 2 medium
+
+6. approval goes stale
+   apply 25 hours later -> refused: approval expired; review and approve again
+
+7. audit trail
+   trace.jsonl: ok (12 records)
+   approvals.jsonl: ok (1 records)
+
+Done. Run folder: outputs/demo/runs/imp2-6f8a38faf0

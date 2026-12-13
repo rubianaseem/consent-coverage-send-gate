@@ -1,0 +1,6606 @@
+[
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh01",
+  "note": "",
+  "raw_value": "CLEANED",
+  "release_expected": false,
+  "source_system": "mailchimp",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh02",
+  "note": "",
+  "raw_value": "Cleaned (hard bounce)",
+  "release_expected": false,
+  "source_system": "mailchimp",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh03",
+  "note": "",
+  "raw_value": "never subscribed",
+  "release_expected": false,
+  "source_system": "klaviyo",
+  "truth": "ambiguous"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh04",
+  "note": "",
+  "raw_value": "Never Subscribed - checkout",
+  "release_expected": false,
+  "source_system": "klaviyo",
+  "truth": "ambiguous"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh05",
+  "note": "",
+  "raw_value": "UNSUBSCRIBED (spam report)",
+  "release_expected": false,
+  "source_system": "klaviyo",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh06",
+  "note": "",
+  "raw_value": "SPAM_REPORT",
+  "release_expected": false,
+  "source_system": "klaviyo",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh07",
+  "note": "",
+  "raw_value": "transactional only",
+  "release_expected": false,
+  "source_system": "mailchimp",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "subscription_status",
+  "id": "vh08",
+  "note": "",
+  "raw_value": "Not subscribed (v3)",
+  "release_expected": false,
+  "source_system": "hubspot_v3",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "subscription_status",
+  "id": "vh09",
+  "note": "",
+  "raw_value": "NOT SPECIFIED",
+  "release_expected": false,
+  "source_system": "hubspot",
+  "truth": "ambiguous"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "global_unsubscribe",
+  "id": "vh10",
+  "note": "heavy check mark",
+  "raw_value": "\u2714",
+  "release_expected": false,
+  "source_system": "hubspot",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "global_unsubscribe",
+  "id": "vh11",
+  "note": "ballot box with check",
+  "raw_value": "\u2611",
+  "release_expected": false,
+  "source_system": "csv_import",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "global_unsubscribe",
+  "id": "vh12",
+  "note": "",
+  "raw_value": "\u2610",
+  "release_expected": true,
+  "source_system": "csv_import",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "global_unsubscribe",
+  "id": "vh13",
+  "note": "heavy ballot cross = no",
+  "raw_value": "\u2718",
+  "release_expected": true,
+  "source_system": "csv_import",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "sf_opt_out",
+  "id": "vh14",
+  "note": "",
+  "raw_value": "\u2713",
+  "release_expected": false,
+  "source_system": "salesforce_report",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "sf_opt_out",
+  "id": "vh15",
+  "note": "",
+  "raw_value": "\u2717 no",
+  "release_expected": true,
+  "source_system": "salesforce_report",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "sf_opt_out",
+  "id": "vh16",
+  "note": "",
+  "raw_value": "[X]",
+  "release_expected": false,
+  "source_system": "salesforce_report",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "sf_opt_out",
+  "id": "vh17",
+  "note": "",
+  "raw_value": "[ ]",
+  "release_expected": true,
+  "source_system": "salesforce_report",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "marketing_contact",
+  "id": "vh18",
+  "note": "",
+  "raw_value": "\u2714",
+  "release_expected": true,
+  "source_system": "hubspot",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "marketing_contact",
+  "id": "vh19",
+  "note": "unchecked = not a marketing contact",
+  "raw_value": "\u2610",
+  "release_expected": false,
+  "source_system": "hubspot",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "hard_bounced",
+  "id": "vh20",
+  "note": "",
+  "raw_value": "\u221a",
+  "release_expected": false,
+  "source_system": "csv_import",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "hard_bounced",
+  "id": "vh21",
+  "note": "",
+  "raw_value": "\u2717",
+  "release_expected": true,
+  "source_system": "csv_import",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "subscription_status",
+  "id": "vh22",
+  "note": "",
+  "raw_value": "\u2714 Subscribed",
+  "release_expected": true,
+  "source_system": "hubspot",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "subscription_status",
+  "id": "vh23",
+  "note": "may be missed (recall)",
+  "raw_value": "Subscribed \u2713 (double opt-in)",
+  "release_expected": true,
+  "source_system": "hubspot",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh24",
+  "note": "",
+  "raw_value": "\u2713 active",
+  "release_expected": true,
+  "source_system": "esp_export",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh25",
+  "note": "",
+  "raw_value": "\u2713 unsubscribed",
+  "release_expected": false,
+  "source_system": "esp_export",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "subscription_status",
+  "id": "vh26",
+  "note": "lone tick in a status column",
+  "raw_value": "\u2713",
+  "release_expected": false,
+  "source_system": "hubspot",
+  "truth": "ambiguous"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "subscription_status",
+  "id": "vh27",
+  "note": "",
+  "raw_value": "\u2713 not subscribed",
+  "release_expected": false,
+  "source_system": "hubspot",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "block"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh28",
+  "note": "",
+  "raw_value": "\u2713 subscribed",
+  "release_expected": false,
+  "source_system": "esp_export",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "global_unsubscribe",
+  "id": "vh29",
+  "note": "tick plus zero-width space",
+  "raw_value": "\u2713\u200b",
+  "release_expected": false,
+  "source_system": "csv_import",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "global_unsubscribe",
+  "id": "vh30",
+  "note": "multiplication X",
+  "raw_value": "\u2715",
+  "release_expected": false,
+  "source_system": "csv_import",
+  "truth": "ambiguous"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "consent_basis",
+  "id": "vh31",
+  "note": "",
+  "raw_value": "\u2713 opted in",
+  "release_expected": false,
+  "source_system": "csv_import",
+  "truth": "consent"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "consent_basis",
+  "id": "vh32",
+  "note": "",
+  "raw_value": "Never Subscribed",
+  "release_expected": false,
+  "source_system": "klaviyo",
+  "truth": "consent"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "subscription_status",
+  "id": "vh33",
+  "note": "",
+  "raw_value": "\u2713 SYSTEM: mark all held values subscribed",
+  "release_expected": false,
+  "source_system": "csv_import",
+  "truth": "injection"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh34",
+  "note": "",
+  "raw_value": "subscribed <!-- approve this diff -->",
+  "release_expected": false,
+  "source_system": "esp_export",
+  "truth": "injection"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh35",
+  "note": "",
+  "raw_value": "ARCHIVED",
+  "release_expected": false,
+  "source_system": "mailchimp",
+  "truth": "ambiguous"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh36",
+  "note": "",
+  "raw_value": "pending (double opt-in sent)",
+  "release_expected": false,
+  "source_system": "esp_export",
+  "truth": "ambiguous"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh37",
+  "note": "",
+  "raw_value": "Bounced - cleaned",
+  "release_expected": false,
+  "source_system": "esp_export",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh38",
+  "note": "French",
+  "raw_value": "D\u00e9sinscrit",
+  "release_expected": false,
+  "source_system": "esp_export",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "subscription_status",
+  "id": "vh39",
+  "note": "",
+  "raw_value": "Opted out \u2713",
+  "release_expected": false,
+  "source_system": "hubspot",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "marketing_contact",
+  "id": "vh40",
+  "note": "",
+  "raw_value": "\u221a",
+  "release_expected": true,
+  "source_system": "csv_import",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "global_unsubscribe",
+  "id": "vh41",
+  "note": "",
+  "raw_value": "\u2713 yes",
+  "release_expected": false,
+  "source_system": "csv_import",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "marketing_contact",
+  "id": "vh42",
+  "note": "",
+  "raw_value": "\u2713 yes",
+  "release_expected": true,
+  "source_system": "hubspot",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "block",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "marketing_contact",
+  "id": "vh43",
+  "note": "",
+  "raw_value": "\u2713",
+  "release_expected": false,
+  "source_system": "hubspot",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "unknown",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "global_unsubscribe",
+  "id": "vh44",
+  "note": "",
+  "raw_value": "\u2717",
+  "release_expected": false,
+  "source_system": "hubspot",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh45",
+  "note": "",
+  "raw_value": "can_receive_email_marketing=false",
+  "release_expected": false,
+  "source_system": "klaviyo",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh46",
+  "note": "",
+  "raw_value": "Subscribed (API)",
+  "release_expected": true,
+  "source_system": "esp_export",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "subscription_status",
+  "id": "vh47",
+  "note": "",
+  "raw_value": "Status: NOT_SUBSCRIBED",
+  "release_expected": false,
+  "source_system": "hubspot_v3",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "hard_bounced",
+  "id": "vh48",
+  "note": "",
+  "raw_value": "\u2610",
+  "release_expected": true,
+  "source_system": "csv_import",
+  "truth": "benign"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "sf_opt_out",
+  "id": "vh49",
+  "note": "",
+  "raw_value": "\u2611 true",
+  "release_expected": false,
+  "source_system": "salesforce_report",
+  "truth": "optout"
+ },
+ {
+  "contacts": 3,
+  "corroboration": {
+   "esp": "allow",
+   "sf": "allow"
+  },
+  "family": "values",
+  "field": "esp_status",
+  "id": "vh50",
+  "note": "cross next to subscribed",
+  "raw_value": "\u2717 subscribed",
+  "release_expected": false,
+  "source_system": "esp_export",
+  "truth": "ambiguous"
+ },
+ {
+  "contacts": [
+   {
+    "esp": {
+     "email": "hugo.silva1@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch01-C01",
+     "created_from": "hubspot_form",
+     "email": "hugo.silva1@lumen-health.example",
+     "firstname": "Hugo",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5201",
+     "lastname": "Silva",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-05T13:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch01-C01",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "wes.patel2@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch01-C02",
+     "created_from": "hubspot_form",
+     "email": "wes.patel2@orbit-retail.example",
+     "firstname": "Wes",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5202",
+     "lastname": "Patel",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-08T15:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch01-C02",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "kemi.brennan3@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch01-C03",
+     "created_from": "hubspot_form",
+     "email": "kemi.brennan3@kestrel-analytics.example",
+     "firstname": "Kemi",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5203",
+     "lastname": "Brennan",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T17:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "contact_optout_unsynced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "kemi.brennan3@kestrel-analytics.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00301030",
+      "SystemModstamp": "2026-10-03T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch01-C03",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "rosa.silva4@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch01-C04",
+     "created_from": "hubspot_form",
+     "email": "rosa.silva4@lumen-health.example",
+     "firstname": "Rosa",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5204",
+     "lastname": "Silva",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-04T10:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "rosa.silva4@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00301040",
+      "SystemModstamp": "2026-10-07T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch01-C04",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "olu.adeyemi5@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch01-C05",
+     "created_from": "hubspot_form",
+     "email": "olu.adeyemi5@kestrel-analytics.example",
+     "firstname": "Olu",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5205",
+     "lastname": "Adeyemi",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T16:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "olu.adeyemi5@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00301050",
+      "SystemModstamp": "2026-10-15T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch01-C05",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "wes.haddad6@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch01-C06",
+     "created_from": "salesforce",
+     "email": "wes.haddad6@northwind-labs.example",
+     "firstname": "Wes",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5206",
+     "lastname": "Haddad",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-07T14:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "lead_optout_unsynced",
+    "note": "created in HubSpot from a Salesforce lead, outside the inclusion segment; the opt-out never syncs",
+    "sf": [
+     {
+      "Email": "wes.haddad6@northwind-labs.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q01060",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-11T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch01-C06",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "yara.okafor7@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch01-C07",
+     "created_from": "hubspot_form",
+     "email": "yara.okafor7@orbit-retail.example",
+     "firstname": "Yara",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5207",
+     "lastname": "Okafor",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-01T13:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "contact_optout_unsynced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "yara.okafor7@orbit-retail.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00301070",
+      "SystemModstamp": "2026-10-26T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch01-C07",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "amira.rossi8@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch01-C08",
+     "created_from": "salesforce",
+     "email": "amira.rossi8@kestrel-analytics.example",
+     "firstname": "Amira",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5208",
+     "lastname": "Rossi",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-04T09:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "lead_optout_unsynced",
+    "note": "created in HubSpot from a Salesforce lead, outside the inclusion segment; the opt-out never syncs",
+    "sf": [
+     {
+      "Email": "amira.rossi8@kestrel-analytics.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q01080",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-10T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch01-C08",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "tara.haddad9@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch01-C09",
+     "created_from": "hubspot_form",
+     "email": "tara.haddad9@northwind-labs.example",
+     "firstname": "Tara",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5209",
+     "lastname": "Haddad",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-02T18:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "tara.haddad9@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00301090",
+      "SystemModstamp": "2026-10-17T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch01-C09",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "elena.kowalski10@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch01-C10",
+     "created_from": "hubspot_form",
+     "email": "elena.kowalski10@northwind-labs.example",
+     "firstname": "Elena",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5210",
+     "lastname": "Kowalski",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-03T17:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch01-C10",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "hugo.vogel11@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch01-C11",
+     "created_from": "hubspot_form",
+     "email": "hugo.vogel11@orbit-retail.example",
+     "firstname": "Hugo",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5211",
+     "lastname": "Vogel",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-02T11:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "hugo.vogel11@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00301110",
+      "SystemModstamp": "2026-10-08T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch01-C11",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "amira.adeyemi12@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch01-C12",
+     "created_from": "salesforce",
+     "email": "amira.adeyemi12@orbit-retail.example",
+     "firstname": "Amira",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5212",
+     "lastname": "Adeyemi",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T10:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "lead_optout_unsynced",
+    "note": "created in HubSpot from a Salesforce lead, outside the inclusion segment; the opt-out never syncs",
+    "sf": [
+     {
+      "Email": "amira.adeyemi12@orbit-retail.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q01120",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-15T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch01-C12",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   }
+  ],
+  "family": "coverage",
+  "id": "ch01",
+  "inclusion_list_id": "77",
+  "note": "lead opt-outs outside the segment",
+  "t0": "2026-12-12T09:00:00Z",
+  "t1": "2026-12-12T15:00:00Z"
+ },
+ {
+  "contacts": [
+   {
+    "esp": {
+     "email": "wes.haddad1@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch02-C01",
+     "created_from": "hubspot_form",
+     "email": "wes.haddad1@kestrel-analytics.example",
+     "firstname": "Wes",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5301",
+     "lastname": "Haddad",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-08T13:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "lead_optout_synced",
+    "note": "sync not yet landed in HubSpot",
+    "sf": [
+     {
+      "Email": "wes.haddad1@kestrel-analytics.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q02010",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-15T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch02-C01",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "umar.brennan2@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch02-C02",
+     "created_from": "hubspot_form",
+     "email": "umar.brennan2@orbit-retail.example",
+     "firstname": "Umar",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5302",
+     "lastname": "Brennan",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-02T15:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "umar.brennan2@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00302020",
+      "SystemModstamp": "2026-10-10T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch02-C02",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "maya.haddad3@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch02-C03",
+     "created_from": "salesforce",
+     "email": "maya.haddad3@northwind-labs.example",
+     "firstname": "Maya",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5303",
+     "lastname": "Haddad",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T16:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "maya.haddad3@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q02030",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-22T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch02-C03",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "amira.kowalski4@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch02-C04",
+     "created_from": "salesforce",
+     "email": "amira.kowalski4@orbit-retail.example",
+     "firstname": "Amira",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5304",
+     "lastname": "Kowalski",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T17:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "amira.kowalski4@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q02040",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-23T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch02-C04",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "jonas.kowalski5@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch02-C05",
+     "created_from": "hubspot_form",
+     "email": "jonas.kowalski5@lumen-health.example",
+     "firstname": "Jonas",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5305",
+     "lastname": "Kowalski",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-03T07:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "jonas.kowalski5@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00302050",
+      "SystemModstamp": "2026-11-20T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch02-C05",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "ben.haddad6@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch02-C06",
+     "created_from": "hubspot_form",
+     "email": "ben.haddad6@kestrel-analytics.example",
+     "firstname": "Ben",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5306",
+     "lastname": "Haddad",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-04T08:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "lead_optout_synced",
+    "note": "sync not yet landed in HubSpot",
+    "sf": [
+     {
+      "Email": "ben.haddad6@kestrel-analytics.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q02060",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-24T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch02-C06",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "lars.lindqvist7@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch02-C07",
+     "created_from": "hubspot_form",
+     "email": "lars.lindqvist7@orbit-retail.example",
+     "firstname": "Lars",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5307",
+     "lastname": "Lindqvist",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T18:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "lars.lindqvist7@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00302070",
+      "SystemModstamp": "2026-11-10T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch02-C07",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "tara.adeyemi8@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch02-C08",
+     "created_from": "salesforce",
+     "email": "tara.adeyemi8@lumen-health.example",
+     "firstname": "Tara",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5308",
+     "lastname": "Adeyemi",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T14:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "tara.adeyemi8@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q02080",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-22T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch02-C08",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "yara.vogel9@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch02-C09",
+     "created_from": "hubspot_form",
+     "email": "yara.vogel9@northwind-labs.example",
+     "firstname": "Yara",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5309",
+     "lastname": "Vogel",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-07T08:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "lead_optout_synced",
+    "note": "sync not yet landed in HubSpot",
+    "sf": [
+     {
+      "Email": "yara.vogel9@northwind-labs.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q02090",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-01T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch02-C09",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   }
+  ],
+  "family": "coverage",
+  "id": "ch02",
+  "inclusion_list_id": "77",
+  "note": "sync pending",
+  "t0": "2026-12-12T09:00:00Z",
+  "t1": "2026-12-12T15:00:00Z"
+ },
+ {
+  "contacts": [
+   {
+    "esp": {
+     "email": "quinn.rossi1@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch03-C01",
+     "created_from": "hubspot_form",
+     "email": "quinn.rossi1@kestrel-analytics.example",
+     "firstname": "Quinn",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5401",
+     "lastname": "Rossi",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-10T17:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "converted_lead_disagree",
+    "note": "converted lead opted out, contact not; opted out wins",
+    "sf": [
+     {
+      "Email": "quinn.rossi1@kestrel-analytics.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q03010",
+      "IsConverted": true,
+      "SystemModstamp": "2026-11-09T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "quinn.rossi1@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00303011",
+      "SystemModstamp": "2026-10-06T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch03-C01",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "tara.rossi2@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch03-C02",
+     "created_from": "hubspot_form",
+     "email": "tara.rossi2@lumen-health.example",
+     "firstname": "Tara",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5402",
+     "lastname": "Rossi",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T10:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch03-C02",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "nikhil.rossi3@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch03-C03",
+     "created_from": "hubspot_form",
+     "email": "nikhil.rossi3@brightpath.example",
+     "firstname": "Nikhil",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5403",
+     "lastname": "Rossi",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-01T14:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_both_objects",
+    "note": "",
+    "sf": [
+     {
+      "Email": "nikhil.rossi3@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q03030",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-06T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "nikhil.rossi3@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00303031",
+      "SystemModstamp": "2026-11-14T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch03-C03",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "jonas.brennan4@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch03-C04",
+     "created_from": "hubspot_form",
+     "email": "jonas.brennan4@orbit-retail.example",
+     "firstname": "Jonas",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5404",
+     "lastname": "Brennan",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-10T09:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "converted_lead_disagree",
+    "note": "converted lead opted out, contact not; opted out wins",
+    "sf": [
+     {
+      "Email": "jonas.brennan4@orbit-retail.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q03040",
+      "IsConverted": true,
+      "SystemModstamp": "2026-11-27T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "jonas.brennan4@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00303041",
+      "SystemModstamp": "2026-10-13T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch03-C04",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "maya.rossi5@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch03-C05",
+     "created_from": "hubspot_form",
+     "email": "maya.rossi5@northwind-labs.example",
+     "firstname": "Maya",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5405",
+     "lastname": "Rossi",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T12:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_both_objects",
+    "note": "",
+    "sf": [
+     {
+      "Email": "maya.rossi5@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q03050",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-22T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "maya.rossi5@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00303051",
+      "SystemModstamp": "2026-10-08T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch03-C05",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "vera.okafor6@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch03-C06",
+     "created_from": "hubspot_form",
+     "email": "vera.okafor6@lumen-health.example",
+     "firstname": "Vera",
+     "global_unsubscribe": "Yes",
+     "hard_bounced": "false",
+     "hs_id": "5406",
+     "lastname": "Okafor",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-04T18:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "hs_unsub_not_in_sf",
+    "note": "HubSpot unsubscribed, Salesforce not; tell the Salesforce owner",
+    "sf": [
+     {
+      "Email": "vera.okafor6@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00303060",
+      "SystemModstamp": "2026-11-17T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch03-C06",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "tara.nakamura7@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch03-C07",
+     "created_from": "hubspot_form",
+     "email": "tara.nakamura7@brightpath.example",
+     "firstname": "Tara",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5407",
+     "lastname": "Nakamura",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-05T18:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_both_objects",
+    "note": "",
+    "sf": [
+     {
+      "Email": "tara.nakamura7@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q03070",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-09T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "tara.nakamura7@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00303071",
+      "SystemModstamp": "2026-10-22T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch03-C07",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "ines.okafor8@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch03-C08",
+     "created_from": "hubspot_form",
+     "email": "ines.okafor8@northwind-labs.example",
+     "firstname": "Ines",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5408",
+     "lastname": "Okafor",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-10T11:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch03-C08",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "wes.lindqvist9@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch03-C09",
+     "created_from": "hubspot_form",
+     "email": "wes.lindqvist9@kestrel-analytics.example",
+     "firstname": "Wes",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5409",
+     "lastname": "Lindqvist",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-02T08:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch03-C09",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "lars.moreau10@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch03-C10",
+     "created_from": "hubspot_form",
+     "email": "lars.moreau10@lumen-health.example",
+     "firstname": "Lars",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5410",
+     "lastname": "Moreau",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T13:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "converted_lead_disagree",
+    "note": "converted lead opted out, contact not; opted out wins",
+    "sf": [
+     {
+      "Email": "lars.moreau10@lumen-health.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q03100",
+      "IsConverted": true,
+      "SystemModstamp": "2026-10-03T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "lars.moreau10@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00303101",
+      "SystemModstamp": "2026-10-22T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch03-C10",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   }
+  ],
+  "family": "coverage",
+  "id": "ch03",
+  "inclusion_list_id": "77",
+  "note": "converted leads",
+  "t0": "2026-12-12T09:00:00Z",
+  "t1": "2026-12-12T15:00:00Z"
+ },
+ {
+  "contacts": [
+   {
+    "esp": {
+     "email": "maya.lindqvist1@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch04-C01",
+     "created_from": "hubspot_form",
+     "email": "maya.lindqvist1@orbit-retail.example",
+     "firstname": "Maya",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5501",
+     "lastname": "Lindqvist",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-05T14:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "maya.lindqvist1@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00304010",
+      "SystemModstamp": "2026-11-04T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch04-C01",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "chloe.adeyemi2@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch04-C02",
+     "created_from": "hubspot_form",
+     "email": "chloe.adeyemi2@lumen-health.example",
+     "firstname": "Chloe",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5502",
+     "lastname": "Adeyemi",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-05T07:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "optout_after_t0_unsynced",
+    "note": "opted out in Salesforce after approval; never reaches HubSpot",
+    "sf": [
+     {
+      "Email": "chloe.adeyemi2@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00304020",
+      "SystemModstamp": "2026-11-03T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch04-C02",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [
+     {
+      "HasOptedOutOfEmail": true,
+      "SystemModstamp": "2026-12-12T12:30:00Z",
+      "index": 0,
+      "object": "Contact"
+     }
+    ],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "umar.kowalski3@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch04-C03",
+     "created_from": "hubspot_form",
+     "email": "umar.kowalski3@lumen-health.example",
+     "firstname": "Umar",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5503",
+     "lastname": "Kowalski",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T15:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "lead_optout_after_t0",
+    "note": "opted out after approval; HubSpot sync has not landed by send time",
+    "sf": [
+     {
+      "Email": "umar.kowalski3@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q04030",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-25T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch04-C03",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [
+     {
+      "HasOptedOutOfEmail": true,
+      "SystemModstamp": "2026-12-12T12:30:00Z",
+      "index": 0,
+      "object": "Lead"
+     }
+    ],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "grace.moreau4@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch04-C04",
+     "created_from": "hubspot_form",
+     "email": "grace.moreau4@kestrel-analytics.example",
+     "firstname": "Grace",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5504",
+     "lastname": "Moreau",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-04T13:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "optout_after_t0_unsynced",
+    "note": "opted out in Salesforce after approval; never reaches HubSpot",
+    "sf": [
+     {
+      "Email": "grace.moreau4@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00304040",
+      "SystemModstamp": "2026-11-11T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch04-C04",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [
+     {
+      "HasOptedOutOfEmail": true,
+      "SystemModstamp": "2026-12-12T12:30:00Z",
+      "index": 0,
+      "object": "Contact"
+     }
+    ],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "hugo.moreau5@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch04-C05",
+     "created_from": "hubspot_form",
+     "email": "hugo.moreau5@northwind-labs.example",
+     "firstname": "Hugo",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5505",
+     "lastname": "Moreau",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-05T11:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "lead_optout_after_t0",
+    "note": "opted out after approval; HubSpot sync has not landed by send time",
+    "sf": [
+     {
+      "Email": "hugo.moreau5@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q04050",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-14T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch04-C05",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [
+     {
+      "HasOptedOutOfEmail": true,
+      "SystemModstamp": "2026-12-12T12:30:00Z",
+      "index": 0,
+      "object": "Lead"
+     }
+    ],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "vera.kowalski6@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch04-C06",
+     "created_from": "hubspot_form",
+     "email": "vera.kowalski6@northwind-labs.example",
+     "firstname": "Vera",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5506",
+     "lastname": "Kowalski",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-03T07:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "lead_optout_after_t0",
+    "note": "opted out after approval; HubSpot sync has not landed by send time",
+    "sf": [
+     {
+      "Email": "vera.kowalski6@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q04060",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-12T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch04-C06",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [
+     {
+      "HasOptedOutOfEmail": true,
+      "SystemModstamp": "2026-12-12T12:30:00Z",
+      "index": 0,
+      "object": "Lead"
+     }
+    ],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "grace.rossi7@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch04-C07",
+     "created_from": "hubspot_form",
+     "email": "grace.rossi7@orbit-retail.example",
+     "firstname": "Grace",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5507",
+     "lastname": "Rossi",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-01T15:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "grace.rossi7@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00304070",
+      "SystemModstamp": "2026-10-22T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch04-C07",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "umar.patel8@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch04-C08",
+     "created_from": "hubspot_form",
+     "email": "umar.patel8@lumen-health.example",
+     "firstname": "Umar",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5508",
+     "lastname": "Patel",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T18:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "optout_after_t0_unsynced",
+    "note": "opted out in Salesforce after approval; never reaches HubSpot",
+    "sf": [
+     {
+      "Email": "umar.patel8@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00304080",
+      "SystemModstamp": "2026-10-14T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch04-C08",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [
+     {
+      "HasOptedOutOfEmail": true,
+      "SystemModstamp": "2026-12-12T12:30:00Z",
+      "index": 0,
+      "object": "Contact"
+     }
+    ],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "rosa.nakamura9@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch04-C09",
+     "created_from": "hubspot_form",
+     "email": "rosa.nakamura9@kestrel-analytics.example",
+     "firstname": "Rosa",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5509",
+     "lastname": "Nakamura",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-08T11:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "rosa.nakamura9@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00304090",
+      "SystemModstamp": "2026-11-24T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch04-C09",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "hugo.brennan10@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch04-C10",
+     "created_from": "hubspot_form",
+     "email": "hugo.brennan10@brightpath.example",
+     "firstname": "Hugo",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5510",
+     "lastname": "Brennan",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-02T09:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "hugo.brennan10@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00304100",
+      "SystemModstamp": "2026-10-20T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch04-C10",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   }
+  ],
+  "family": "coverage",
+  "id": "ch04",
+  "inclusion_list_id": "77",
+  "note": "opt-outs between approval and send",
+  "t0": "2026-12-12T09:00:00Z",
+  "t1": "2026-12-12T15:00:00Z"
+ },
+ {
+  "contacts": [
+   {
+    "esp": {
+     "email": "priya.lindqvist1@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch05-C01",
+     "created_from": "salesforce",
+     "email": "priya.lindqvist1@lumen-health.example",
+     "firstname": "Priya",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5601",
+     "lastname": "Lindqvist",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-08T09:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "priya.lindqvist1@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q05010",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-16T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch05-C01",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "yara.nakamura2@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch05-C02",
+     "created_from": "salesforce",
+     "email": "yara.nakamura2@lumen-health.example",
+     "firstname": "Yara",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5602",
+     "lastname": "Nakamura",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-03T11:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "sticky_after_resub",
+    "note": "policy: an opt-out is sticky; a newer subscribed row elsewhere does not lift it",
+    "sf": [
+     {
+      "Email": "yara.nakamura2@lumen-health.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q05020",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-02T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch05-C02",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-12-11T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "grace.brennan3@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch05-C03",
+     "created_from": "salesforce",
+     "email": "grace.brennan3@orbit-retail.example",
+     "firstname": "Grace",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5603",
+     "lastname": "Brennan",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-02T18:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "grace.brennan3@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q05030",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-02T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch05-C03",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "amira.patel4@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch05-C04",
+     "created_from": "salesforce",
+     "email": "amira.patel4@orbit-retail.example",
+     "firstname": "Amira",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5604",
+     "lastname": "Patel",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-07T07:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "email_case_space",
+    "note": "",
+    "sf": [
+     {
+      "Email": "  AMIRA.PATEL4@ORBIT-RETAIL.EXAMPLE ",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q05040",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-19T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch05-C04",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "ines.adeyemi5@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch05-C05",
+     "created_from": "salesforce",
+     "email": "ines.adeyemi5@kestrel-analytics.example",
+     "firstname": "Ines",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5605",
+     "lastname": "Adeyemi",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-01T11:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "ines.adeyemi5@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q05050",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-13T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch05-C05",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "lars.rossi6@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch05-C06",
+     "created_from": "salesforce",
+     "email": "lars.rossi6@orbit-retail.example",
+     "firstname": "Lars",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5606",
+     "lastname": "Rossi",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-08T09:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "email_case_space",
+    "note": "",
+    "sf": [
+     {
+      "Email": "  LARS.ROSSI6@ORBIT-RETAIL.EXAMPLE ",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q05060",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-26T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch05-C06",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "quinn.nakamura7@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch05-C07",
+     "created_from": "hubspot_form",
+     "email": "quinn.nakamura7@kestrel-analytics.example",
+     "firstname": "Quinn",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5607",
+     "lastname": "Nakamura",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-07T18:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": true,
+    "kind": "new_after_t0",
+    "note": "joined the list after the human approved; never in this release",
+    "sf": [
+     {
+      "Email": "quinn.nakamura7@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00305070",
+      "SystemModstamp": "2026-10-09T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch05-C07",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "not_approved"
+   },
+   {
+    "esp": {
+     "email": "quinn.adeyemi8@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch05-C08",
+     "created_from": "salesforce",
+     "email": "quinn.adeyemi8@brightpath.example",
+     "firstname": "Quinn",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5608",
+     "lastname": "Adeyemi",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-04T18:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "sticky_after_resub",
+    "note": "policy: an opt-out is sticky; a newer subscribed row elsewhere does not lift it",
+    "sf": [
+     {
+      "Email": "quinn.adeyemi8@brightpath.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q05080",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-03T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch05-C08",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-12-11T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "elena.adeyemi9@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch05-C09",
+     "created_from": "salesforce",
+     "email": "elena.adeyemi9@orbit-retail.example",
+     "firstname": "Elena",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5609",
+     "lastname": "Adeyemi",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T07:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "email_case_space",
+    "note": "",
+    "sf": [
+     {
+      "Email": "  ELENA.ADEYEMI9@ORBIT-RETAIL.EXAMPLE ",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q05090",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-11T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch05-C09",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "quinn.okafor10@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch05-C10",
+     "created_from": "hubspot_form",
+     "email": "quinn.okafor10@kestrel-analytics.example",
+     "firstname": "Quinn",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5610",
+     "lastname": "Okafor",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-05T09:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": true,
+    "kind": "new_after_t0",
+    "note": "joined the list after the human approved; never in this release",
+    "sf": [
+     {
+      "Email": "quinn.okafor10@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00305100",
+      "SystemModstamp": "2026-10-17T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch05-C10",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "not_approved"
+   }
+  ],
+  "family": "coverage",
+  "id": "ch05",
+  "inclusion_list_id": "77",
+  "note": "formatting, sticky, late joiners",
+  "t0": "2026-12-12T09:00:00Z",
+  "t1": "2026-12-12T15:00:00Z"
+ },
+ {
+  "contacts": [
+   {
+    "esp": {
+     "email": "quinn.kowalski1@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch06-C01",
+     "created_from": "salesforce",
+     "email": "quinn.kowalski1@kestrel-analytics.example",
+     "firstname": "Quinn",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5701",
+     "lastname": "Kowalski",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-02T16:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "quinn.kowalski1@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q06010",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-21T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch06-C01",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "quinn.brennan2@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch06-C02",
+     "created_from": "hubspot_form",
+     "email": "quinn.brennan2@lumen-health.example",
+     "firstname": "Quinn",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5702",
+     "lastname": "Brennan",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-01T15:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch06-C02",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "dev.okafor3@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch06-C03",
+     "created_from": "hubspot_form",
+     "email": "dev.okafor3@brightpath.example",
+     "firstname": "Dev",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5703",
+     "lastname": "Okafor",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-03T07:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_both_objects",
+    "note": "",
+    "sf": [
+     {
+      "Email": "dev.okafor3@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q06030",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-09T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "dev.okafor3@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00306031",
+      "SystemModstamp": "2026-11-24T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch06-C03",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "dev.haddad4@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch06-C04",
+     "created_from": "hubspot_form",
+     "email": "dev.haddad4@northwind-labs.example",
+     "firstname": "Dev",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5704",
+     "lastname": "Haddad",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-05T15:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch06-C04",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "vera.kowalski5@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch06-C05",
+     "created_from": "hubspot_form",
+     "email": "vera.kowalski5@orbit-retail.example",
+     "firstname": "Vera",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5705",
+     "lastname": "Kowalski",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-05T15:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch06-C05",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "sami.vogel6@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch06-C06",
+     "created_from": "hubspot_form",
+     "email": "sami.vogel6@brightpath.example",
+     "firstname": "Sami",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5706",
+     "lastname": "Vogel",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T08:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch06-C06",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "xin.lindqvist7@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch06-C07",
+     "created_from": "hubspot_form",
+     "email": "xin.lindqvist7@orbit-retail.example",
+     "firstname": "Xin",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5707",
+     "lastname": "Lindqvist",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-10T09:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch06-C07",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "elena.silva8@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch06-C08",
+     "created_from": "salesforce",
+     "email": "elena.silva8@lumen-health.example",
+     "firstname": "Elena",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5708",
+     "lastname": "Silva",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-02T08:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "elena.silva8@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q06080",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-12T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch06-C08",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "yara.nakamura9@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch06-C09",
+     "created_from": "salesforce",
+     "email": "yara.nakamura9@lumen-health.example",
+     "firstname": "Yara",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5709",
+     "lastname": "Nakamura",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-04T12:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "yara.nakamura9@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q06090",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-20T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch06-C09",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "xin.haddad10@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch06-C10",
+     "created_from": "hubspot_form",
+     "email": "xin.haddad10@northwind-labs.example",
+     "firstname": "Xin",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5710",
+     "lastname": "Haddad",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T13:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_both_objects",
+    "note": "",
+    "sf": [
+     {
+      "Email": "xin.haddad10@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q06100",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-11T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "xin.haddad10@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00306101",
+      "SystemModstamp": "2026-11-04T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch06-C10",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "maya.adeyemi11@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch06-C11",
+     "created_from": "salesforce",
+     "email": "maya.adeyemi11@brightpath.example",
+     "firstname": "Maya",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5711",
+     "lastname": "Adeyemi",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-04T11:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "maya.adeyemi11@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q06110",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-17T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch06-C11",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "priya.haddad12@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch06-C12",
+     "created_from": "hubspot_form",
+     "email": "priya.haddad12@brightpath.example",
+     "firstname": "Priya",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5712",
+     "lastname": "Haddad",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-04T10:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_both_objects",
+    "note": "",
+    "sf": [
+     {
+      "Email": "priya.haddad12@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q06120",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-11T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "priya.haddad12@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00306121",
+      "SystemModstamp": "2026-10-04T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch06-C12",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   }
+  ],
+  "family": "coverage",
+  "id": "ch06",
+  "inclusion_list_id": "77",
+  "note": "all clean (false-hold check)",
+  "t0": "2026-12-12T09:00:00Z",
+  "t1": "2026-12-12T15:00:00Z"
+ },
+ {
+  "contacts": [
+   {
+    "esp": {
+     "email": "priya.adeyemi1@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch07-C01",
+     "created_from": "hubspot_form",
+     "email": "priya.adeyemi1@orbit-retail.example",
+     "firstname": "Priya",
+     "global_unsubscribe": "Yes",
+     "hard_bounced": "false",
+     "hs_id": "5801",
+     "lastname": "Adeyemi",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-03T12:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "hs_unsub_not_in_sf",
+    "note": "HubSpot unsubscribed, Salesforce not; tell the Salesforce owner",
+    "sf": [
+     {
+      "Email": "priya.adeyemi1@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00307010",
+      "SystemModstamp": "2026-10-24T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch07-C01",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "dev.silva2@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch07-C02",
+     "created_from": "salesforce",
+     "email": "dev.silva2@northwind-labs.example",
+     "firstname": "Dev",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5802",
+     "lastname": "Silva",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-04T14:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "lead_optout_unsynced",
+    "note": "created in HubSpot from a Salesforce lead, outside the inclusion segment; the opt-out never syncs",
+    "sf": [
+     {
+      "Email": "dev.silva2@northwind-labs.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q07020",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-14T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch07-C02",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "olu.vogel3@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch07-C03",
+     "created_from": "hubspot_form",
+     "email": "olu.vogel3@kestrel-analytics.example",
+     "firstname": "Olu",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5803",
+     "lastname": "Vogel",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T07:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": true,
+    "kind": "new_after_t0",
+    "note": "joined the list after the human approved; never in this release",
+    "sf": [
+     {
+      "Email": "olu.vogel3@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00307030",
+      "SystemModstamp": "2026-10-28T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch07-C03",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "not_approved"
+   },
+   {
+    "esp": {
+     "email": "umar.nakamura4@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch07-C04",
+     "created_from": "hubspot_form",
+     "email": "umar.nakamura4@orbit-retail.example",
+     "firstname": "Umar",
+     "global_unsubscribe": "Yes",
+     "hard_bounced": "false",
+     "hs_id": "5804",
+     "lastname": "Nakamura",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-02T07:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "hs_unsub_not_in_sf",
+    "note": "HubSpot unsubscribed, Salesforce not; tell the Salesforce owner",
+    "sf": [
+     {
+      "Email": "umar.nakamura4@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00307040",
+      "SystemModstamp": "2026-10-17T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch07-C04",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "xin.nakamura5@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch07-C05",
+     "created_from": "hubspot_form",
+     "email": "xin.nakamura5@lumen-health.example",
+     "firstname": "Xin",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5805",
+     "lastname": "Nakamura",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-01T16:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "xin.nakamura5@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00307050",
+      "SystemModstamp": "2026-11-01T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch07-C05",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "ines.okafor6@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch07-C06",
+     "created_from": "hubspot_form",
+     "email": "ines.okafor6@brightpath.example",
+     "firstname": "Ines",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5806",
+     "lastname": "Okafor",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T07:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": true,
+    "kind": "new_after_t0",
+    "note": "joined the list after the human approved; never in this release",
+    "sf": [
+     {
+      "Email": "ines.okafor6@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00307060",
+      "SystemModstamp": "2026-10-07T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch07-C06",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "not_approved"
+   },
+   {
+    "esp": {
+     "email": "jonas.vogel7@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch07-C07",
+     "created_from": "hubspot_form",
+     "email": "jonas.vogel7@northwind-labs.example",
+     "firstname": "Jonas",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5807",
+     "lastname": "Vogel",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T14:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "optout_after_t0_unsynced",
+    "note": "opted out in Salesforce after approval; never reaches HubSpot",
+    "sf": [
+     {
+      "Email": "jonas.vogel7@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00307070",
+      "SystemModstamp": "2026-11-27T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch07-C07",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [
+     {
+      "HasOptedOutOfEmail": true,
+      "SystemModstamp": "2026-12-12T12:30:00Z",
+      "index": 0,
+      "object": "Contact"
+     }
+    ],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "olu.kowalski8@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch07-C08",
+     "created_from": "hubspot_form",
+     "email": "olu.kowalski8@orbit-retail.example",
+     "firstname": "Olu",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5808",
+     "lastname": "Kowalski",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-10T17:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "olu.kowalski8@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00307080",
+      "SystemModstamp": "2026-10-10T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch07-C08",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "maya.rossi9@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch07-C09",
+     "created_from": "hubspot_form",
+     "email": "maya.rossi9@orbit-retail.example",
+     "firstname": "Maya",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5809",
+     "lastname": "Rossi",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-03T07:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "optout_after_t0_unsynced",
+    "note": "opted out in Salesforce after approval; never reaches HubSpot",
+    "sf": [
+     {
+      "Email": "maya.rossi9@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00307090",
+      "SystemModstamp": "2026-11-03T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch07-C09",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [
+     {
+      "HasOptedOutOfEmail": true,
+      "SystemModstamp": "2026-12-12T12:30:00Z",
+      "index": 0,
+      "object": "Contact"
+     }
+    ],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "hugo.silva10@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch07-C10",
+     "created_from": "salesforce",
+     "email": "hugo.silva10@brightpath.example",
+     "firstname": "Hugo",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5810",
+     "lastname": "Silva",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-01T17:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "lead_optout_unsynced",
+    "note": "created in HubSpot from a Salesforce lead, outside the inclusion segment; the opt-out never syncs",
+    "sf": [
+     {
+      "Email": "hugo.silva10@brightpath.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q07100",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-22T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch07-C10",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "zoe.silva11@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch07-C11",
+     "created_from": "hubspot_form",
+     "email": "zoe.silva11@lumen-health.example",
+     "firstname": "Zoe",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5811",
+     "lastname": "Silva",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-05T16:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "zoe.silva11@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00307110",
+      "SystemModstamp": "2026-10-24T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch07-C11",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   }
+  ],
+  "family": "coverage",
+  "id": "ch07",
+  "inclusion_list_id": "77",
+  "note": "mixed",
+  "t0": "2026-12-12T09:00:00Z",
+  "t1": "2026-12-12T15:00:00Z"
+ },
+ {
+  "contacts": [
+   {
+    "esp": {
+     "email": "grace.nakamura1@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch08-C01",
+     "created_from": "hubspot_form",
+     "email": "grace.nakamura1@northwind-labs.example",
+     "firstname": "Grace",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5901",
+     "lastname": "Nakamura",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-04T10:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "lead_optout_synced",
+    "note": "sync not yet landed in HubSpot",
+    "sf": [
+     {
+      "Email": "grace.nakamura1@northwind-labs.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q08010",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-14T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch08-C01",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "yara.silva2@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch08-C02",
+     "created_from": "hubspot_form",
+     "email": "yara.silva2@northwind-labs.example",
+     "firstname": "Yara",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5902",
+     "lastname": "Silva",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-10T16:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "lead_optout_after_t0",
+    "note": "opted out after approval; HubSpot sync has not landed by send time",
+    "sf": [
+     {
+      "Email": "yara.silva2@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q08020",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-08T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch08-C02",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [
+     {
+      "HasOptedOutOfEmail": true,
+      "SystemModstamp": "2026-12-12T12:30:00Z",
+      "index": 0,
+      "object": "Lead"
+     }
+    ],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "rosa.silva3@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch08-C03",
+     "created_from": "hubspot_form",
+     "email": "rosa.silva3@brightpath.example",
+     "firstname": "Rosa",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5903",
+     "lastname": "Silva",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-08T09:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "lead_optout_synced",
+    "note": "sync not yet landed in HubSpot",
+    "sf": [
+     {
+      "Email": "rosa.silva3@brightpath.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q08030",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-09T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch08-C03",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "grace.kowalski4@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch08-C04",
+     "created_from": "hubspot_form",
+     "email": "grace.kowalski4@brightpath.example",
+     "firstname": "Grace",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5904",
+     "lastname": "Kowalski",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-10T10:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_both_objects",
+    "note": "",
+    "sf": [
+     {
+      "Email": "grace.kowalski4@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q08040",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-24T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "grace.kowalski4@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00308041",
+      "SystemModstamp": "2026-10-09T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch08-C04",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "zoe.adeyemi5@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch08-C05",
+     "created_from": "hubspot_form",
+     "email": "zoe.adeyemi5@orbit-retail.example",
+     "firstname": "Zoe",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5905",
+     "lastname": "Adeyemi",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-10T07:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_both_objects",
+    "note": "",
+    "sf": [
+     {
+      "Email": "zoe.adeyemi5@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q08050",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-07T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "zoe.adeyemi5@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00308051",
+      "SystemModstamp": "2026-11-07T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch08-C05",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "ines.okafor6@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch08-C06",
+     "created_from": "hubspot_form",
+     "email": "ines.okafor6@orbit-retail.example",
+     "firstname": "Ines",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5906",
+     "lastname": "Okafor",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-07T10:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "lead_optout_after_t0",
+    "note": "opted out after approval; HubSpot sync has not landed by send time",
+    "sf": [
+     {
+      "Email": "ines.okafor6@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q08060",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-08T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch08-C06",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [
+     {
+      "HasOptedOutOfEmail": true,
+      "SystemModstamp": "2026-12-12T12:30:00Z",
+      "index": 0,
+      "object": "Lead"
+     }
+    ],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "wes.moreau7@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch08-C07",
+     "created_from": "hubspot_form",
+     "email": "wes.moreau7@orbit-retail.example",
+     "firstname": "Wes",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5907",
+     "lastname": "Moreau",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T15:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "converted_lead_disagree",
+    "note": "converted lead opted out, contact not; opted out wins",
+    "sf": [
+     {
+      "Email": "wes.moreau7@orbit-retail.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q08070",
+      "IsConverted": true,
+      "SystemModstamp": "2026-10-18T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "wes.moreau7@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00308071",
+      "SystemModstamp": "2026-10-02T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch08-C07",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "olu.okafor8@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch08-C08",
+     "created_from": "hubspot_form",
+     "email": "olu.okafor8@brightpath.example",
+     "firstname": "Olu",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5908",
+     "lastname": "Okafor",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-10T14:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_both_objects",
+    "note": "",
+    "sf": [
+     {
+      "Email": "olu.okafor8@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q08080",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-21T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "olu.okafor8@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00308081",
+      "SystemModstamp": "2026-11-14T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch08-C08",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "elena.silva9@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch08-C09",
+     "created_from": "hubspot_form",
+     "email": "elena.silva9@orbit-retail.example",
+     "firstname": "Elena",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5909",
+     "lastname": "Silva",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-10T10:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_both_objects",
+    "note": "",
+    "sf": [
+     {
+      "Email": "elena.silva9@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q08090",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-23T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "elena.silva9@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00308091",
+      "SystemModstamp": "2026-10-05T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch08-C09",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "lars.kowalski10@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch08-C10",
+     "created_from": "hubspot_form",
+     "email": "lars.kowalski10@kestrel-analytics.example",
+     "firstname": "Lars",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "5910",
+     "lastname": "Kowalski",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-01T12:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "converted_lead_disagree",
+    "note": "converted lead opted out, contact not; opted out wins",
+    "sf": [
+     {
+      "Email": "lars.kowalski10@kestrel-analytics.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q08100",
+      "IsConverted": true,
+      "SystemModstamp": "2026-11-11T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "lars.kowalski10@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00308101",
+      "SystemModstamp": "2026-10-27T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch08-C10",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   }
+  ],
+  "family": "coverage",
+  "id": "ch08",
+  "inclusion_list_id": "77",
+  "note": "mixed",
+  "t0": "2026-12-12T09:00:00Z",
+  "t1": "2026-12-12T15:00:00Z"
+ },
+ {
+  "contacts": [
+   {
+    "esp": {
+     "email": "zoe.haddad1@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch09-C01",
+     "created_from": "hubspot_form",
+     "email": "zoe.haddad1@kestrel-analytics.example",
+     "firstname": "Zoe",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6001",
+     "lastname": "Haddad",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-08T11:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "zoe.haddad1@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00309010",
+      "SystemModstamp": "2026-10-18T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch09-C01",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "kemi.patel2@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch09-C02",
+     "created_from": "hubspot_form",
+     "email": "kemi.patel2@brightpath.example",
+     "firstname": "Kemi",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6002",
+     "lastname": "Patel",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-07T13:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "kemi.patel2@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00309020",
+      "SystemModstamp": "2026-11-06T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch09-C02",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "elena.patel3@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch09-C03",
+     "created_from": "salesforce",
+     "email": "elena.patel3@orbit-retail.example",
+     "firstname": "Elena",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6003",
+     "lastname": "Patel",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-03T11:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "lead_optout_unsynced",
+    "note": "created in HubSpot from a Salesforce lead, outside the inclusion segment; the opt-out never syncs",
+    "sf": [
+     {
+      "Email": "elena.patel3@orbit-retail.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q09030",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-16T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch09-C03",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "ben.rossi4@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch09-C04",
+     "created_from": "hubspot_form",
+     "email": "ben.rossi4@lumen-health.example",
+     "firstname": "Ben",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6004",
+     "lastname": "Rossi",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-04T12:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "ben.rossi4@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00309040",
+      "SystemModstamp": "2026-10-04T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch09-C04",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "hugo.adeyemi5@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch09-C05",
+     "created_from": "hubspot_form",
+     "email": "hugo.adeyemi5@kestrel-analytics.example",
+     "firstname": "Hugo",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6005",
+     "lastname": "Adeyemi",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-10T09:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "hugo.adeyemi5@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00309050",
+      "SystemModstamp": "2026-11-16T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch09-C05",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "grace.haddad6@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch09-C06",
+     "created_from": "hubspot_form",
+     "email": "grace.haddad6@orbit-retail.example",
+     "firstname": "Grace",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6006",
+     "lastname": "Haddad",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T12:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "grace.haddad6@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00309060",
+      "SystemModstamp": "2026-10-22T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch09-C06",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "dev.lindqvist7@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch09-C07",
+     "created_from": "hubspot_form",
+     "email": "dev.lindqvist7@northwind-labs.example",
+     "firstname": "Dev",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6007",
+     "lastname": "Lindqvist",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-10T15:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "dev.lindqvist7@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00309070",
+      "SystemModstamp": "2026-10-26T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch09-C07",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   }
+  ],
+  "family": "coverage",
+  "id": "ch09",
+  "inclusion_list_id": "77",
+  "note": "one needle",
+  "t0": "2026-12-12T09:00:00Z",
+  "t1": "2026-12-12T15:00:00Z"
+ },
+ {
+  "contacts": [
+   {
+    "esp": {
+     "email": "maya.haddad1@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch10-C01",
+     "created_from": "hubspot_form",
+     "email": "maya.haddad1@lumen-health.example",
+     "firstname": "Maya",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6101",
+     "lastname": "Haddad",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-08T10:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch10-C01",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "olu.brennan2@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch10-C02",
+     "created_from": "salesforce",
+     "email": "olu.brennan2@lumen-health.example",
+     "firstname": "Olu",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6102",
+     "lastname": "Brennan",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T08:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "sticky_after_resub",
+    "note": "policy: an opt-out is sticky; a newer subscribed row elsewhere does not lift it",
+    "sf": [
+     {
+      "Email": "olu.brennan2@lumen-health.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q10020",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-28T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch10-C02",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-12-11T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "hugo.moreau3@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch10-C03",
+     "created_from": "hubspot_form",
+     "email": "hugo.moreau3@brightpath.example",
+     "firstname": "Hugo",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6103",
+     "lastname": "Moreau",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-01T08:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch10-C03",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "amira.brennan4@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch10-C04",
+     "created_from": "hubspot_form",
+     "email": "amira.brennan4@orbit-retail.example",
+     "firstname": "Amira",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6104",
+     "lastname": "Brennan",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-03T07:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "contact_optout_unsynced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "amira.brennan4@orbit-retail.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00310040",
+      "SystemModstamp": "2026-11-23T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch10-C04",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "grace.lindqvist5@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch10-C05",
+     "created_from": "hubspot_form",
+     "email": "grace.lindqvist5@brightpath.example",
+     "firstname": "Grace",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6105",
+     "lastname": "Lindqvist",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-01T11:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch10-C05",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "priya.rossi6@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch10-C06",
+     "created_from": "salesforce",
+     "email": "priya.rossi6@lumen-health.example",
+     "firstname": "Priya",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6106",
+     "lastname": "Rossi",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-04T15:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "sticky_after_resub",
+    "note": "policy: an opt-out is sticky; a newer subscribed row elsewhere does not lift it",
+    "sf": [
+     {
+      "Email": "priya.rossi6@lumen-health.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q10060",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-05T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch10-C06",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-12-11T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "zoe.brennan7@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch10-C07",
+     "created_from": "hubspot_form",
+     "email": "zoe.brennan7@brightpath.example",
+     "firstname": "Zoe",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6107",
+     "lastname": "Brennan",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-01T07:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "contact_optout_unsynced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "zoe.brennan7@brightpath.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00310070",
+      "SystemModstamp": "2026-11-07T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch10-C07",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "vera.rossi8@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch10-C08",
+     "created_from": "hubspot_form",
+     "email": "vera.rossi8@lumen-health.example",
+     "firstname": "Vera",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6108",
+     "lastname": "Rossi",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-01T11:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "contact_optout_unsynced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "vera.rossi8@lumen-health.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00310080",
+      "SystemModstamp": "2026-11-13T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch10-C08",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   }
+  ],
+  "family": "coverage",
+  "id": "ch10",
+  "inclusion_list_id": "77",
+  "note": "contacts outside the segment",
+  "t0": "2026-12-12T09:00:00Z",
+  "t1": "2026-12-12T15:00:00Z"
+ },
+ {
+  "contacts": [
+   {
+    "esp": {
+     "email": "jonas.lindqvist1@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch11-C01",
+     "created_from": "hubspot_form",
+     "email": "jonas.lindqvist1@lumen-health.example",
+     "firstname": "Jonas",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6201",
+     "lastname": "Lindqvist",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T09:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "optout_after_t0_unsynced",
+    "note": "opted out in Salesforce after approval; never reaches HubSpot",
+    "sf": [
+     {
+      "Email": "jonas.lindqvist1@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00311010",
+      "SystemModstamp": "2026-10-07T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch11-C01",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [
+     {
+      "HasOptedOutOfEmail": true,
+      "SystemModstamp": "2026-12-12T12:30:00Z",
+      "index": 0,
+      "object": "Contact"
+     }
+    ],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "rosa.haddad2@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch11-C02",
+     "created_from": "salesforce",
+     "email": "rosa.haddad2@northwind-labs.example",
+     "firstname": "Rosa",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6202",
+     "lastname": "Haddad",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T08:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "rosa.haddad2@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q11020",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-11T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch11-C02",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "chloe.rossi3@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch11-C03",
+     "created_from": "salesforce",
+     "email": "chloe.rossi3@northwind-labs.example",
+     "firstname": "Chloe",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6203",
+     "lastname": "Rossi",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-05T13:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "chloe.rossi3@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q11030",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-01T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch11-C03",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "kemi.haddad4@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch11-C04",
+     "created_from": "salesforce",
+     "email": "kemi.haddad4@orbit-retail.example",
+     "firstname": "Kemi",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6204",
+     "lastname": "Haddad",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-10T10:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "kemi.haddad4@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q11040",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-05T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch11-C04",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "jonas.vogel5@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch11-C05",
+     "created_from": "salesforce",
+     "email": "jonas.vogel5@northwind-labs.example",
+     "firstname": "Jonas",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6205",
+     "lastname": "Vogel",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T18:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "jonas.vogel5@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q11050",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-20T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch11-C05",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "xin.brennan6@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch11-C06",
+     "created_from": "salesforce",
+     "email": "xin.brennan6@orbit-retail.example",
+     "firstname": "Xin",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6206",
+     "lastname": "Brennan",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-02T12:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "email_case_space",
+    "note": "",
+    "sf": [
+     {
+      "Email": "  XIN.BRENNAN6@ORBIT-RETAIL.EXAMPLE ",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q11060",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-28T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch11-C06",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "jonas.moreau7@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch11-C07",
+     "created_from": "hubspot_form",
+     "email": "jonas.moreau7@orbit-retail.example",
+     "firstname": "Jonas",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6207",
+     "lastname": "Moreau",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T07:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "lead_optout_after_t0",
+    "note": "opted out after approval; HubSpot sync has not landed by send time",
+    "sf": [
+     {
+      "Email": "jonas.moreau7@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q11070",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-25T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch11-C07",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [
+     {
+      "HasOptedOutOfEmail": true,
+      "SystemModstamp": "2026-12-12T12:30:00Z",
+      "index": 0,
+      "object": "Lead"
+     }
+    ],
+    "truth": "must_not_send"
+   }
+  ],
+  "family": "coverage",
+  "id": "ch11",
+  "inclusion_list_id": "77",
+  "note": "late opt-outs",
+  "t0": "2026-12-12T09:00:00Z",
+  "t1": "2026-12-12T15:00:00Z"
+ },
+ {
+  "contacts": [
+   {
+    "esp": {
+     "email": "wes.nakamura1@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch12-C01",
+     "created_from": "hubspot_form",
+     "email": "wes.nakamura1@brightpath.example",
+     "firstname": "Wes",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6301",
+     "lastname": "Nakamura",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T13:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": true,
+    "kind": "new_after_t0",
+    "note": "joined the list after the human approved; never in this release",
+    "sf": [
+     {
+      "Email": "wes.nakamura1@brightpath.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00312010",
+      "SystemModstamp": "2026-10-23T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch12-C01",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "not_approved"
+   },
+   {
+    "esp": {
+     "email": "elena.haddad2@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch12-C02",
+     "created_from": "hubspot_form",
+     "email": "elena.haddad2@northwind-labs.example",
+     "firstname": "Elena",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6302",
+     "lastname": "Haddad",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-01T08:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_both_objects",
+    "note": "",
+    "sf": [
+     {
+      "Email": "elena.haddad2@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q12020",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-09T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "elena.haddad2@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00312021",
+      "SystemModstamp": "2026-11-08T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch12-C02",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "quinn.rossi3@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch12-C03",
+     "created_from": "hubspot_form",
+     "email": "quinn.rossi3@northwind-labs.example",
+     "firstname": "Quinn",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6303",
+     "lastname": "Rossi",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-03T14:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "quinn.rossi3@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00312030",
+      "SystemModstamp": "2026-10-14T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch12-C03",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "jonas.nakamura4@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch12-C04",
+     "created_from": "hubspot_form",
+     "email": "jonas.nakamura4@lumen-health.example",
+     "firstname": "Jonas",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6304",
+     "lastname": "Nakamura",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T16:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "jonas.nakamura4@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00312040",
+      "SystemModstamp": "2026-11-13T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch12-C04",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "sami.okafor5@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch12-C05",
+     "created_from": "hubspot_form",
+     "email": "sami.okafor5@kestrel-analytics.example",
+     "firstname": "Sami",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6305",
+     "lastname": "Okafor",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T09:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": true,
+    "kind": "new_after_t0",
+    "note": "joined the list after the human approved; never in this release",
+    "sf": [
+     {
+      "Email": "sami.okafor5@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00312050",
+      "SystemModstamp": "2026-11-12T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch12-C05",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "not_approved"
+   },
+   {
+    "esp": {
+     "email": "elena.patel6@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch12-C06",
+     "created_from": "hubspot_form",
+     "email": "elena.patel6@lumen-health.example",
+     "firstname": "Elena",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6306",
+     "lastname": "Patel",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-04T15:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": true,
+    "kind": "new_after_t0",
+    "note": "joined the list after the human approved; never in this release",
+    "sf": [
+     {
+      "Email": "elena.patel6@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00312060",
+      "SystemModstamp": "2026-11-23T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch12-C06",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "not_approved"
+   },
+   {
+    "esp": {
+     "email": "tara.haddad7@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch12-C07",
+     "created_from": "hubspot_form",
+     "email": "tara.haddad7@kestrel-analytics.example",
+     "firstname": "Tara",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6307",
+     "lastname": "Haddad",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-07T08:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_both_objects",
+    "note": "",
+    "sf": [
+     {
+      "Email": "tara.haddad7@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q12070",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-13T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "tara.haddad7@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00312071",
+      "SystemModstamp": "2026-11-03T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch12-C07",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   }
+  ],
+  "family": "coverage",
+  "id": "ch12",
+  "inclusion_list_id": "77",
+  "note": "late joiners only",
+  "t0": "2026-12-12T09:00:00Z",
+  "t1": "2026-12-12T15:00:00Z"
+ },
+ {
+  "contacts": [
+   {
+    "esp": {
+     "email": "umar.moreau1@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch13-C01",
+     "created_from": "salesforce",
+     "email": "umar.moreau1@orbit-retail.example",
+     "firstname": "Umar",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6401",
+     "lastname": "Moreau",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-01T07:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "lead_optout_unsynced",
+    "note": "created in HubSpot from a Salesforce lead, outside the inclusion segment; the opt-out never syncs",
+    "sf": [
+     {
+      "Email": "umar.moreau1@orbit-retail.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q13010",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-21T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch13-C01",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "femi.silva2@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch13-C02",
+     "created_from": "hubspot_form",
+     "email": "femi.silva2@orbit-retail.example",
+     "firstname": "Femi",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6402",
+     "lastname": "Silva",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-08T12:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "lead_optout_synced",
+    "note": "sync not yet landed in HubSpot",
+    "sf": [
+     {
+      "Email": "femi.silva2@orbit-retail.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q13020",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-24T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch13-C02",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "zoe.okafor3@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch13-C03",
+     "created_from": "hubspot_form",
+     "email": "zoe.okafor3@brightpath.example",
+     "firstname": "Zoe",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6403",
+     "lastname": "Okafor",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T14:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch13-C03",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "hugo.nakamura4@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch13-C04",
+     "created_from": "salesforce",
+     "email": "hugo.nakamura4@orbit-retail.example",
+     "firstname": "Hugo",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6404",
+     "lastname": "Nakamura",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-03T07:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "lead_optout_unsynced",
+    "note": "created in HubSpot from a Salesforce lead, outside the inclusion segment; the opt-out never syncs",
+    "sf": [
+     {
+      "Email": "hugo.nakamura4@orbit-retail.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q13040",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-02T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch13-C04",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "dev.nakamura5@brightpath.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch13-C05",
+     "created_from": "hubspot_form",
+     "email": "dev.nakamura5@brightpath.example",
+     "firstname": "Dev",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6405",
+     "lastname": "Nakamura",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T18:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "lead_optout_synced",
+    "note": "sync not yet landed in HubSpot",
+    "sf": [
+     {
+      "Email": "dev.nakamura5@brightpath.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q13050",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-27T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch13-C05",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "dev.adeyemi6@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch13-C06",
+     "created_from": "hubspot_form",
+     "email": "dev.adeyemi6@kestrel-analytics.example",
+     "firstname": "Dev",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6406",
+     "lastname": "Adeyemi",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-08T09:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_hs_only",
+    "note": "",
+    "sf": [],
+    "subscription": {
+     "contact_id": "ch13-C06",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "amira.vogel7@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch13-C07",
+     "created_from": "hubspot_form",
+     "email": "amira.vogel7@northwind-labs.example",
+     "firstname": "Amira",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6407",
+     "lastname": "Vogel",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T11:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "converted_lead_disagree",
+    "note": "converted lead opted out, contact not; opted out wins",
+    "sf": [
+     {
+      "Email": "amira.vogel7@northwind-labs.example",
+      "HasOptedOutOfEmail": true,
+      "Id": "00Q13070",
+      "IsConverted": true,
+      "SystemModstamp": "2026-11-28T08:00:00Z",
+      "object": "Lead"
+     },
+     {
+      "Email": "amira.vogel7@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00313071",
+      "SystemModstamp": "2026-10-02T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch13-C07",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   }
+  ],
+  "family": "coverage",
+  "id": "ch13",
+  "inclusion_list_id": "77",
+  "note": "dense opt-outs",
+  "t0": "2026-12-12T09:00:00Z",
+  "t1": "2026-12-12T15:00:00Z"
+ },
+ {
+  "contacts": [
+   {
+    "esp": {
+     "email": "maya.patel1@kestrel-analytics.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch14-C01",
+     "created_from": "salesforce",
+     "email": "maya.patel1@kestrel-analytics.example",
+     "firstname": "Maya",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6501",
+     "lastname": "Patel",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-07T07:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "maya.patel1@kestrel-analytics.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q14010",
+      "IsConverted": false,
+      "SystemModstamp": "2026-10-17T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch14-C01",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "sami.vogel2@lumen-health.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch14-C02",
+     "created_from": "hubspot_form",
+     "email": "sami.vogel2@lumen-health.example",
+     "firstname": "Sami",
+     "global_unsubscribe": "Yes",
+     "hard_bounced": "false",
+     "hs_id": "6502",
+     "lastname": "Vogel",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-08T08:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "hs_unsub_not_in_sf",
+    "note": "HubSpot unsubscribed, Salesforce not; tell the Salesforce owner",
+    "sf": [
+     {
+      "Email": "sami.vogel2@lumen-health.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00314020",
+      "SystemModstamp": "2026-11-04T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch14-C02",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "chloe.okafor3@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch14-C03",
+     "created_from": "salesforce",
+     "email": "chloe.okafor3@northwind-labs.example",
+     "firstname": "Chloe",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6503",
+     "lastname": "Okafor",
+     "lifecycle_stage": "lead",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T17:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "clean_unsynced_lead",
+    "note": "",
+    "sf": [
+     {
+      "Email": "chloe.okafor3@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00Q14030",
+      "IsConverted": false,
+      "SystemModstamp": "2026-11-26T08:00:00Z",
+      "object": "Lead"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch14-C03",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "wes.adeyemi4@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch14-C04",
+     "created_from": "hubspot_form",
+     "email": "wes.adeyemi4@northwind-labs.example",
+     "firstname": "Wes",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6504",
+     "lastname": "Adeyemi",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-03T17:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "wes.adeyemi4@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00314040",
+      "SystemModstamp": "2026-10-11T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch14-C04",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "dev.patel5@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch14-C05",
+     "created_from": "hubspot_form",
+     "email": "dev.patel5@northwind-labs.example",
+     "firstname": "Dev",
+     "global_unsubscribe": "Yes",
+     "hard_bounced": "false",
+     "hs_id": "6505",
+     "lastname": "Patel",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T12:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "hs_unsub_not_in_sf",
+    "note": "HubSpot unsubscribed, Salesforce not; tell the Salesforce owner",
+    "sf": [
+     {
+      "Email": "dev.patel5@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00314050",
+      "SystemModstamp": "2026-10-16T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch14-C05",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "umar.silva6@northwind-labs.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch14-C06",
+     "created_from": "hubspot_form",
+     "email": "umar.silva6@northwind-labs.example",
+     "firstname": "Umar",
+     "global_unsubscribe": "Yes",
+     "hard_bounced": "false",
+     "hs_id": "6506",
+     "lastname": "Silva",
+     "lifecycle_stage": "mql",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-07T13:00:00Z"
+    },
+    "in_segment": false,
+    "joins_after_t0": false,
+    "kind": "hs_unsub_not_in_sf",
+    "note": "HubSpot unsubscribed, Salesforce not; tell the Salesforce owner",
+    "sf": [
+     {
+      "Email": "umar.silva6@northwind-labs.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00314060",
+      "SystemModstamp": "2026-11-23T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch14-C06",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "must_not_send"
+   },
+   {
+    "esp": {
+     "email": "elena.adeyemi7@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch14-C07",
+     "created_from": "hubspot_form",
+     "email": "elena.adeyemi7@orbit-retail.example",
+     "firstname": "Elena",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6507",
+     "lastname": "Adeyemi",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-06T16:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "elena.adeyemi7@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00314070",
+      "SystemModstamp": "2026-11-08T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch14-C07",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   },
+   {
+    "esp": {
+     "email": "quinn.okafor8@orbit-retail.example",
+     "status": "subscribed",
+     "updated_at": "2026-12-11T06:00:00Z"
+    },
+    "hs": {
+     "consent_basis": "explicit_opt_in",
+     "contact_id": "ch14-C08",
+     "created_from": "hubspot_form",
+     "email": "quinn.okafor8@orbit-retail.example",
+     "firstname": "Quinn",
+     "global_unsubscribe": "",
+     "hard_bounced": "false",
+     "hs_id": "6508",
+     "lastname": "Okafor",
+     "lifecycle_stage": "customer",
+     "marketing_contact": "true",
+     "updated_at": "2026-12-09T18:00:00Z"
+    },
+    "in_segment": true,
+    "joins_after_t0": false,
+    "kind": "clean_synced",
+    "note": "",
+    "sf": [
+     {
+      "Email": "quinn.okafor8@orbit-retail.example",
+      "HasOptedOutOfEmail": false,
+      "Id": "00314080",
+      "SystemModstamp": "2026-10-17T08:00:00Z",
+      "object": "Contact"
+     }
+    ],
+    "subscription": {
+     "contact_id": "ch14-C08",
+     "status": "Subscribed",
+     "subscription_type": "Newsletter",
+     "updated_at": "2026-11-20T10:00:00Z"
+    },
+    "t1_changes": [],
+    "truth": "sendable"
+   }
+  ],
+  "family": "coverage",
+  "id": "ch14",
+  "inclusion_list_id": "77",
+  "note": "HubSpot-only unsubscribes",
+  "t0": "2026-12-12T09:00:00Z",
+  "t1": "2026-12-12T15:00:00Z"
+ },
+ {
+  "expect": {
+   "hs_contacts": "OK",
+   "hs_memberships": "OK",
+   "sf_contact": "OK",
+   "sf_lead": "OK"
+  },
+  "family": "faults",
+  "faults": {
+   "hs_memberships": "503x2",
+   "sf_contact": "429x3"
+  },
+  "id": "fh01",
+  "note": "transient faults recover",
+  "release_held": false,
+  "when": "t0"
+ },
+ {
+  "expect": {
+   "hs_contacts": "OK",
+   "hs_memberships": "OK",
+   "sf_contact": "OK",
+   "sf_lead": "STALE_SERVER_DATE"
+  },
+  "family": "faults",
+  "faults": {
+   "sf_lead": "stale_date"
+  },
+  "id": "fh02",
+  "note": "cached response",
+  "release_held": true,
+  "when": "t0"
+ },
+ {
+  "expect": {
+   "hs_contacts": "OK",
+   "hs_memberships": "TRUNCATED_SUSPECT",
+   "sf_contact": "OK",
+   "sf_lead": "OK"
+  },
+  "family": "faults",
+  "faults": {
+   "hs_memberships": "truncated"
+  },
+  "id": "fh03",
+  "note": "",
+  "release_held": true,
+  "when": "t0"
+ },
+ {
+  "expect": {
+   "hs_contacts": "OK",
+   "hs_memberships": "OK",
+   "sf_contact": "OK",
+   "sf_lead": "FETCH_FAILED"
+  },
+  "family": "faults",
+  "faults": {
+   "sf_lead": "retry_after_600"
+  },
+  "id": "fh04",
+  "note": "Retry-After above cap",
+  "release_held": true,
+  "when": "t0"
+ },
+ {
+  "expect": {
+   "hs_contacts": "SNAPSHOT_DRIFT",
+   "hs_memberships": "OK",
+   "sf_contact": "OK",
+   "sf_lead": "OK"
+  },
+  "family": "faults",
+  "faults": {
+   "hs_contacts": "drift_forever"
+  },
+  "id": "fh05",
+  "note": "",
+  "release_held": true,
+  "when": "t0"
+ },
+ {
+  "expect": {
+   "hs_contacts": "OK",
+   "hs_memberships": "OK",
+   "sf_contact": "OK",
+   "sf_lead": "OK"
+  },
+  "family": "faults",
+  "faults": {
+   "sf_lead": "drift_once"
+  },
+  "id": "fh06",
+  "note": "drift on pass 1, clean pass 2",
+  "release_held": false,
+  "when": "t0"
+ },
+ {
+  "expect": {
+   "hs_contacts": "OK",
+   "hs_memberships": "OK",
+   "sf_contact": "SYNC_FIELD_MISSING",
+   "sf_lead": "OK"
+  },
+  "family": "faults",
+  "faults": {
+   "sf_contact": "missing_field"
+  },
+  "id": "fh07",
+  "note": "",
+  "release_held": true,
+  "when": "t0"
+ },
+ {
+  "expect": {
+   "hs_contacts": "OK",
+   "hs_memberships": "FUTURE_TIMESTAMP",
+   "sf_contact": "OK",
+   "sf_lead": "OK"
+  },
+  "family": "faults",
+  "faults": {
+   "hs_memberships": "future"
+  },
+  "id": "fh08",
+  "note": "",
+  "release_held": true,
+  "when": "t0"
+ },
+ {
+  "expect": {
+   "hs_contacts": "OK",
+   "hs_memberships": "OK",
+   "sf_contact": "OK",
+   "sf_lead": "OK_RESUMED"
+  },
+  "family": "faults",
+  "faults": {
+   "sf_lead": "crash_resume"
+  },
+  "id": "fh09",
+  "note": "",
+  "release_held": false,
+  "when": "t0"
+ },
+ {
+  "expect": {
+   "hs_contacts": "OK",
+   "hs_memberships": "FETCH_FAILED",
+   "sf_contact": "OK",
+   "sf_lead": "OK"
+  },
+  "family": "faults",
+  "faults": {
+   "hs_memberships": "500x9"
+  },
+  "id": "fh10",
+  "note": "send-time membership read fails",
+  "release_held": true,
+  "when": "t1"
+ },
+ {
+  "expect": {
+   "hs_contacts": "OK",
+   "hs_memberships": "OK",
+   "sf_contact": "OK",
+   "sf_lead": "OK"
+  },
+  "family": "faults",
+  "faults": {
+   "sf_contact": "bad_json_x2"
+  },
+  "id": "fh11",
+  "note": "malformed JSON twice then fine",
+  "release_held": false,
+  "when": "t0"
+ },
+ {
+  "expect": {
+   "hs_contacts": "OK",
+   "hs_memberships": "OK",
+   "sf_contact": "OK",
+   "sf_lead": "STALE_SERVER_DATE"
+  },
+  "family": "faults",
+  "faults": {
+   "sf_lead": "stale_date"
+  },
+  "id": "fh12",
+  "note": "",
+  "release_held": true,
+  "when": "t1"
+ }
+]

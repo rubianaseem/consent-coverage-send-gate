@@ -1,0 +1,1 @@
+{"_synthetic": "SYNTHETIC change request", "id": "CR-203", "kind": "add_options", "property": "lifecyclestage", "requested_by": "marketing ops", "description": "Add a product qualified stage between lead and MQL.", "options": [{"value": "product_qualified", "label": "Product qualified", "after": "lead"}], "rules": [{"from_stage": "lead", "to_stage": "product_qualified"}]}

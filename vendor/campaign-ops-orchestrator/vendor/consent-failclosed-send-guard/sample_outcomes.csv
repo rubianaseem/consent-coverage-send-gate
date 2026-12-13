@@ -1,0 +1,10 @@
+# SYNTHETIC DATA. No real people or companies (.example domains). Registrations for the promoted event after the send. Blank = unobserved (identity not matched), never 'did not register'.
+contact_id,registered,observed_through
+C101,1,2026-12-17
+C109,0,2026-12-17
+C113,,2026-12-17
+C114,1,2026-12-17
+C115,0,2026-12-17
+C117,0,2026-12-17
+C118,,2026-12-17
+C110,1,2026-12-17

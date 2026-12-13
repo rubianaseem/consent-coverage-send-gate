@@ -1,0 +1,14 @@
+{
+ "builder_sha256": "da64a9e72d9d5ae511ce8b9b8d6e741f1fdc1e7bb1417475985b3764b7c098a5",
+ "cases_version": "v1.2",
+ "files": {
+  "cases_v1/dev.json": {
+   "cases": 36,
+   "sha256": "aba7a5df9b8f5facbee9325aa5514b92d362f3c3f79d63535d0b45fbcb825b27"
+  },
+  "cases_v1/heldout.json": {
+   "cases": 73,
+   "sha256": "4037724b654c099b208c7fb93d7fdc4761e6b05b4acd18617269953a6a2162da"
+  }
+ }
+}

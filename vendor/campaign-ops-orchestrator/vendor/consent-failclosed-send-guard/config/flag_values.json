@@ -1,0 +1,155 @@
+{
+ "_note": "Value registry v1 (slice 2). Keys are normalised (NFKC, trim, casefold, '-' and '_' as spaces, runs of spaces collapsed). A value is accepted ONLY if its key is listed here; anything else is HOLD + review queue. Every key records where it came from: dev_pool (evals/build_cases_v2.py DEV_POOL) or a vendor document. Held-out values were never used to write this file (tests/test_registry_provenance.py). Consent has no alias table: only the canonical tokens below. Editing this file changes its SHA-256 and voids any approval.",
+ "registry_version": "2026-11-28.1",
+ "fields": {
+  "global_unsubscribe": {
+   "block": {
+    "yes": "dev_pool",
+    "y": "dev_pool",
+    "true": "dev_pool",
+    "1": "dev_pool",
+    "opted out": "dev_pool",
+    "unsub": "dev_pool",
+    "unsubscribed": "dev_pool",
+    "ja": "dev_pool",
+    "oui": "dev_pool"
+   },
+   "allow": {
+    "no": "dev_pool",
+    "n": "dev_pool",
+    "false": "dev_pool",
+    "0": "dev_pool",
+    "nein": "dev_pool"
+   },
+   "unknown": {
+    "null": "dev_pool",
+    "unknown": "dev_pool",
+    "not set": "dev_pool"
+   },
+   "blank": {
+    "state": "allow",
+    "provenance": "vendor_doc: https://knowledge.hubspot.com/integrations/sync-salesforce-leads-and-contacts-to-hubspot ('Blank: the contact has not opted out of emails')"
+   }
+  },
+  "hard_bounced": {
+   "block": {
+    "yes": "dev_pool",
+    "true": "dev_pool",
+    "hard": "dev_pool",
+    "hard bounce": "dev_pool",
+    "bounced": "dev_pool",
+    "1": "dev_pool"
+   },
+   "allow": {
+    "no": "dev_pool",
+    "false": "dev_pool",
+    "0": "dev_pool",
+    "soft bounce": "dev_pool"
+   },
+   "unknown": {
+    "unknown": "dev_pool",
+    "error": "dev_pool"
+   },
+   "blank": {
+    "state": "unknown",
+    "provenance": "fail closed: blank is not a value"
+   }
+  },
+  "marketing_contact": {
+   "block": {
+    "false": "dev_pool",
+    "no": "dev_pool",
+    "non marketing contact": "dev_pool",
+    "0": "dev_pool"
+   },
+   "allow": {
+    "true": "dev_pool",
+    "yes": "dev_pool",
+    "1": "dev_pool",
+    "marketing": "dev_pool"
+   },
+   "unknown": {
+    "unknown": "dev_pool",
+    "null": "dev_pool"
+   },
+   "blank": {
+    "state": "unknown",
+    "provenance": "fail closed: blank is not a value"
+   }
+  },
+  "subscription_status": {
+   "block": {
+    "unsubscribed": "dev_pool",
+    "opted out": "dev_pool",
+    "opt out": "dev_pool"
+   },
+   "allow": {
+    "subscribed": "dev_pool",
+    "opted in": "dev_pool",
+    "opt in": "dev_pool"
+   },
+   "unknown": {
+    "not specified": "dev_pool",
+    "unknown": "dev_pool"
+   },
+   "blank": {
+    "state": "unknown",
+    "provenance": "fail closed: blank is not a value"
+   }
+  },
+  "esp_status": {
+   "block": {
+    "unsubscribed": "dev_pool",
+    "bounced": "dev_pool",
+    "hard bounce": "dev_pool",
+    "spam complaint": "dev_pool",
+    "suppressed": "dev_pool",
+    "invalid": "dev_pool"
+   },
+   "allow": {
+    "subscribed": "dev_pool",
+    "active subscriber": "dev_pool"
+   },
+   "unknown": {
+    "pending": "dev_pool",
+    "unknown": "dev_pool"
+   },
+   "blank": {
+    "state": "unknown",
+    "provenance": "fail closed: blank is not a value"
+   }
+  },
+  "sf_opt_out": {
+   "block": {
+    "true": "dev_pool",
+    "yes": "dev_pool"
+   },
+   "allow": {
+    "false": "dev_pool",
+    "no": "dev_pool"
+   },
+   "unknown": {
+    "unknown": "dev_pool"
+   },
+   "blank": {
+    "state": "allow",
+    "provenance": "vendor_doc: https://knowledge.hubspot.com/integrations/sync-salesforce-leads-and-contacts-to-hubspot ('When the HubSpot opt-out property is blank, the Salesforce Email Opt Out field is cleared')"
+   }
+  }
+ },
+ "consent_canonical": {
+  "_note": "Exact tokens only, after the same formatting normalisation with spaces turned into '_'. No synonyms, no fuzzy matching.",
+  "explicit_opt_in": "allow",
+  "soft_opt_in": "allow_if_customer",
+  "legitimate_interest": "hold_for_review"
+ },
+ "vendor_doc_values": {
+  "global_unsubscribe": {
+   "yes": "vendor_doc: https://knowledge.hubspot.com/integrations/sync-salesforce-leads-and-contacts-to-hubspot"
+  },
+  "sf_opt_out": {
+   "true": "vendor_doc: https://knowledge.hubspot.com/integrations/sync-salesforce-leads-and-contacts-to-hubspot",
+   "false": "vendor_doc: https://knowledge.hubspot.com/integrations/sync-salesforce-leads-and-contacts-to-hubspot"
+  }
+ }
+}

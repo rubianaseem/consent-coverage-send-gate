@@ -1,0 +1,22 @@
+{
+  "_note": "Curated header synonyms per property. Compared after normalisation (lowercase, alphanumerics only). Add entries here rather than loosening matching.",
+  "email": ["email", "emailaddress", "workemail", "businessemail", "contactemail", "e-mail", "mail"],
+  "firstname": ["firstname", "first", "givenname", "forename", "fname"],
+  "lastname": ["lastname", "last", "surname", "familyname", "lname"],
+  "company": ["company", "companyname", "organisation", "organization", "account", "accountname", "employer"],
+  "jobtitle": ["jobtitle", "title", "role", "position", "designation"],
+  "phone": ["phone", "phonenumber", "telephone", "tel", "mobile", "mobilephone", "directdial"],
+  "country": ["country", "countryregion", "nation", "countryname"],
+  "lifecyclestage": ["lifecyclestage", "stage", "lifecycle", "funnelstage"],
+  "lead_source": ["leadsource", "source", "originalsource", "channel", "acquisitionchannel"],
+  "industry": ["industry", "sector", "vertical"],
+  "annual_revenue": ["annualrevenue", "revenue", "companyrevenue", "arr"],
+  "numemployees": ["numemployees", "employees", "headcount", "companysize", "numberofemployees", "employeecount"],
+  "event_attended_date": ["eventattendeddate", "attendeddate", "eventdate", "dateattended", "attendancedate"],
+  "marketing_consent": ["marketingconsent", "consent", "emailconsent", "marketingoptin", "consentstatus"],
+  "consent_source": ["consentsource", "consentcapturedvia", "consentorigin", "optinsource"],
+  "product_interest": ["productinterest", "interests", "productsofinterest", "interest"],
+  "notes": ["notes", "comments", "note", "remarks", "boothnotes", "freetext"],
+  "region": ["region", "territory", "salesregion", "geo"],
+  "hs_lead_status": ["leadstatus", "status", "hsleadstatus"]
+}

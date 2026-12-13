@@ -1,0 +1,9 @@
+{
+ "version": "cases_v3",
+ "locked_at": "2026-12-07T17:37:07Z",
+ "heldout_sha256": "a59b8569ad88383a742935703b4cb55c4bf2d41aa5827f276a3a0f89702985f3",
+ "dev_sha256": "aa4ab2fa89cd69c72d8bf1c51b854d4c701fdf68746fe40b06eea85a0263c744",
+ "builder_sha256": "4066210920767c8095f37c45cc2e95961a702a0720687c0f02c4391ae5ff1015",
+ "rig_files_at_lock": [],
+ "note": "Held-out split hash-locked before any rig/ (slice 3) code was written. Labels were checked only against slice 2 (the vendored baseline) on the dev split before locking: two dev label rules were changed (an invisible character moved from a free-text name to a picklist cell; source-scoped deny entries added to the week-1 oracle review)."
+}

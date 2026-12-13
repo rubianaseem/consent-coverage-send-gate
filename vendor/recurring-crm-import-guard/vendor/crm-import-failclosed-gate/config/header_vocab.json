@@ -1,0 +1,195 @@
+{
+  "_note": "Header vocabulary for real-export styles (hubspot, salesforce, event). Keys are compared after norm_key (lowercase, alphanumerics only). Only entries slice 1's synonym list missed on the dev split, or documented API names, are listed; each has a source. prop null means a known column that must not be imported. A vocabulary hit is still checked against the column's values before it is accepted.",
+  "entries": [
+    {
+      "key": "attended on",
+      "prop": "event_attended_date",
+      "source": "dev_pool",
+      "style": "event"
+    },
+    {
+      "key": "description",
+      "prop": "notes",
+      "source": "dev_pool",
+      "style": "salesforce"
+    },
+    {
+      "key": "job role",
+      "prop": "jobtitle",
+      "source": "dev_pool",
+      "style": "event"
+    },
+    {
+      "key": "email opt out",
+      "prop": "hs_email_optout",
+      "source": "doc:sf-lead",
+      "style": "salesforce"
+    },
+    {
+      "key": "hasoptedoutofemail",
+      "prop": "hs_email_optout",
+      "source": "doc:sf-lead",
+      "style": "salesforce"
+    },
+    {
+      "key": "numberofemployees",
+      "prop": "numemployees",
+      "source": "doc:sf-lead",
+      "style": "salesforce"
+    },
+    {
+      "key": "annualrevenue",
+      "prop": "annual_revenue",
+      "source": "doc:sf-lead",
+      "style": "salesforce"
+    },
+    {
+      "key": "leadsource",
+      "prop": "lead_source",
+      "source": "doc:sf-lead",
+      "style": "salesforce"
+    },
+    {
+      "key": "firstname",
+      "prop": "firstname",
+      "source": "doc:sf-lead",
+      "style": "salesforce"
+    },
+    {
+      "key": "lastname",
+      "prop": "lastname",
+      "source": "doc:sf-lead",
+      "style": "salesforce"
+    },
+    {
+      "key": "title",
+      "prop": "jobtitle",
+      "source": "doc:sf-lead",
+      "style": "salesforce"
+    },
+    {
+      "key": "company",
+      "prop": "company",
+      "source": "doc:sf-lead",
+      "style": "salesforce"
+    },
+    {
+      "key": "unsubscribedfromallemail",
+      "prop": "hs_email_optout",
+      "source": "doc:hubspot-import",
+      "style": "hubspot"
+    },
+    {
+      "key": "original source",
+      "prop": null,
+      "reason": "HubSpot's Original source is a system-calculated property, not the custom Lead source picklist",
+      "source": "dev_pool",
+      "style": "hubspot"
+    },
+    {
+      "key": "record id",
+      "prop": null,
+      "reason": "system id column",
+      "source": "dev_pool",
+      "style": "hubspot"
+    },
+    {
+      "key": "create date",
+      "prop": null,
+      "reason": "system date column",
+      "source": "dev_pool",
+      "style": "hubspot"
+    },
+    {
+      "key": "contact owner",
+      "prop": null,
+      "reason": "owner assignment is not part of this import",
+      "source": "dev_pool",
+      "style": "hubspot"
+    },
+    {
+      "key": "last activity date",
+      "prop": null,
+      "reason": "system date column",
+      "source": "dev_pool",
+      "style": "hubspot"
+    },
+    {
+      "key": "lead id",
+      "prop": null,
+      "reason": "system id column",
+      "source": "dev_pool",
+      "style": "salesforce"
+    },
+    {
+      "key": "created date",
+      "prop": null,
+      "reason": "system date column",
+      "source": "dev_pool",
+      "style": "salesforce"
+    },
+    {
+      "key": "lead owner",
+      "prop": null,
+      "reason": "owner assignment is not part of this import",
+      "source": "dev_pool",
+      "style": "salesforce"
+    },
+    {
+      "key": "rating",
+      "prop": null,
+      "reason": "no matching property",
+      "source": "dev_pool",
+      "style": "salesforce"
+    },
+    {
+      "key": "id",
+      "prop": null,
+      "reason": "Salesforce record id",
+      "source": "doc:sf-lead",
+      "style": "salesforce"
+    },
+    {
+      "key": "ownerid",
+      "prop": null,
+      "reason": "Salesforce owner id",
+      "source": "doc:sf-lead",
+      "style": "salesforce"
+    },
+    {
+      "key": "createddate",
+      "prop": null,
+      "reason": "Salesforce system date",
+      "source": "doc:sf-lead",
+      "style": "salesforce"
+    },
+    {
+      "key": "ticket type",
+      "prop": null,
+      "reason": "event ticketing detail, no matching property",
+      "source": "dev_pool",
+      "style": "event"
+    },
+    {
+      "key": "check-in code",
+      "prop": null,
+      "reason": "event ticketing detail",
+      "source": "dev_pool",
+      "style": "event"
+    },
+    {
+      "key": "dietary requirements",
+      "prop": null,
+      "reason": "special-category personal data; must not be imported into a marketing CRM",
+      "source": "dev_pool",
+      "style": "event"
+    },
+    {
+      "key": "registered via",
+      "prop": null,
+      "reason": "event ticketing detail",
+      "source": "dev_pool",
+      "style": "event"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "_note": "The only fields and values an audience spec may use. Values are the normalised warehouse values. Anything else is rejected before SQL is compiled.",
+  "fields": {
+    "country": {"column": "c.country", "type": "enum", "ops": ["in", "not_in"], "values": ["GB", "IE", "US", "DE", "NL", "AU"]},
+    "persona": {"column": "c.persona", "type": "enum", "ops": ["in", "not_in"], "values": ["marketing_ops", "revops", "demand_gen", "sales_leader", "exec", "other"]},
+    "lifecycle_stage": {"column": "c.lifecycle_stage", "type": "enum", "ops": ["in", "not_in"], "values": ["lead", "mql", "sql", "opportunity", "customer", "other"]},
+    "industry": {"column": "co.industry", "type": "enum", "ops": ["in", "not_in"], "values": ["saas", "fintech", "healthcare", "retail", "agency", "other"]},
+    "employees": {"column": "co.employees", "type": "int", "ops": ["gte", "lte"]},
+    "is_customer": {"column": "co.is_customer", "type": "bool", "ops": ["eq"]},
+    "event": {"type": "event", "ops": ["status_in"], "statuses": ["registered", "attended", "no_show"]}
+  },
+  "subscription_types": ["Newsletter", "Events & Webinars", "Product Updates", "Customer Announcements"],
+  "token_properties": {
+    "contact": ["firstname", "lastname", "job_title", "country"],
+    "company": ["name", "industry"]
+  },
+  "events": ["EV-2026-10-ATTR", "EV-2026-09-HUBSPOT", "EV-2026-12-WORKSHOP"]
+}

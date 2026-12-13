@@ -1,0 +1,11 @@
+# SYNTHETIC DATA. Week 2 export from the same event platform (same header set). No real people.
+Email,First name,Last name,Company,Job title,Country,Sales Zone,Biz Sector,Rev band GBP,Newsletter edition,Dietary needs,Staff notes
+ines.jansen@calder.example.com,Ines,Jansen,Calder,Marketing Manager,Eire,EMEA,Fin Services,250000,Spring 2026,none,Second session
+jonah.kaur@calder.example.com,Jonah,Kaur,Calder,CMO,United Kingdom,N. America,Software,1200000,Autumn 2026,halal,
+kemi.lund@redwing.example.com,Kemi,Lund,Redwing,RevOps Analyst,Germany,NA,Retail,90000,Winter 2026,none,Asked about attribution
+liam.moss@redwing.example.com,Liam,Moss,Redwing,Events Lead,Narnia,APAC,Healthcare,5000000,Spring 2026,vegetarian,
+daniel.clarke@harbour.example.com,Daniel,Clarke,Harbour,Head of Demand Gen,United Kingdom,EMEA,Software,250000,Spring 2026,none,Returning attendee
+mina.novak@stillpoint.example.com,Mina,Novak,Stillpoint,Marketing Ops Specialist,France,EMEA,Education,90000,Autumn 2026,none,
+nils.okoro@stillpoint.example.com,Nils,Okoro,Stillpoint,Marketing Manager,Ire​land,EMEA,Software,250000,Spring 2026,none,
+omar.price@tidewell.example.com,Omar,Price,Tidewell,Events Lead,Spain,LATAM,Manufacturing,1200000,Winter 2026,none,Booth visitor
+pia.reyes@tidewell.example.com,Pia,Reyes,Tidewell,CMO,Netherlands,EMEA,Fin Services,5000000,Spring 2026,vegan,

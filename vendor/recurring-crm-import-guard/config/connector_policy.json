@@ -1,0 +1,19 @@
+{
+  "_note": "Read-only connector policy. Freshness is judged by each source's own clock (HTTP Date, Last-Modified, updatedAt, membershipTimestamp, SystemModstamp), not by a timestamp the export job wrote about itself.",
+  "max_attempts": 5,
+  "base_delay_s": 0.5,
+  "max_delay_s": 8.0,
+  "max_retry_after_s": 60,
+  "timeout_s": 10,
+  "max_server_age_minutes": 30,
+  "clock_skew_minutes": 5,
+  "min_count_ratio": 0.9,
+  "max_passes": 3,
+  "resume_ttl_minutes": 60,
+  "page_limit": 100,
+  "required_sync_fields": {"HasOptedOutOfEmail": "boolean", "Email": "email"},
+  "identifier_required": ["email"],
+  "inclusion_list_id": "77",
+  "portal": "demo-portal",
+  "object": "contacts"
+}

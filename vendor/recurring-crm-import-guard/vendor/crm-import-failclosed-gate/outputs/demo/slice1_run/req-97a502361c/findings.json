@@ -1,0 +1,9 @@
+[
+  {
+    "code": "DOWNSTREAM_IMPACT",
+    "detail": "workflow wf-101 'MQL routing to SDR queue'; report rp-202 'Lifecycle funnel'",
+    "property": "lifecyclestage",
+    "row": null,
+    "severity": "low"
+  }
+]

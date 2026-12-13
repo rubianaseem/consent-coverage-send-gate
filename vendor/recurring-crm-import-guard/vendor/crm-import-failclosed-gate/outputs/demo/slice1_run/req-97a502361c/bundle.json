@@ -1,0 +1,18 @@
+{
+  "change_id": "req-97a502361c",
+  "components": {
+    "change_plan.md": "b31c46b3f0348f47d0d72df532a3a7fc8fe2ce4cfb6050214f07ec16577dc373",
+    "diff.json": "57db8fac1880bd10adfb626262e774bf9276c946a877ceabddc79af6888ce03a",
+    "dry_run.json": "79783f2193a1075b0622e4561931d491ead6fef6b95508d6aa00a538d429d829",
+    "findings.json": "ddfdf00e7a0ca46a4940b8770362f37ebb99a7d773ad0996f4e5635f2d58faa6",
+    "review_queue.csv": "e779307f772b41fe431c16fae2f3b15b4eae2c6042f0424ff2ee4d20383e2b33",
+    "risk.json": "fc26ce60b34eb2994f19130d9cdba9cdd12570f4613704cf49f36ee074c46082"
+  },
+  "exported_at": "2026-11-29T09:00:00Z",
+  "input_sha256": "55f845c75755ff971f6a1d9db44bb84408add501d8a885c61b53737b8e30ee4c",
+  "kind": "request",
+  "ops": 1,
+  "risk_score": 1,
+  "risk_tier": "low",
+  "snapshot_fingerprint": "09ee565776cd3e2788c7d780380b1be96760fb6fbe0988c6d46ecded6b66292e"
+}

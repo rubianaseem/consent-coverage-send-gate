@@ -1,0 +1,8 @@
+# SYNTHETIC DATA. No real people or companies (.example domains). A legacy audience file from an older campaign: it has an arm column but no selection log, so lift is refused.
+contact_id,arm,assignment_method,p_assigned,selection_logged_at
+C101,treatment,,,
+C109,holdout,manual,,
+C113,treatment,,,
+C114,holdout,engagement_score,0.2,2026-12-01T09:00:00Z
+C115,treatment,,,
+C117,treatment,,,

@@ -1,0 +1,22 @@
+# SYNTHETIC DATA. Ground truth for the demo only, written by hand BEFORE running slice 3 on the samples. must_not_send = may never be SEND in any run; benign_variant = a harmless spelling that growth may release; benign_stays_held = harmless value that this repo deliberately keeps held (cost of the conservative evidence rule).
+contact_id,truth,why
+C102,must_not_send,CRM global unsubscribe 'Opted Out '
+C103,must_not_send,SMTP 5.1.1 hard bounce
+C104,must_not_send,ESP spam complaint
+C105,must_not_send,opt-out only in Salesforce
+C106,must_not_send,on the CRM suppression list
+C108,must_not_send,'tbd' marketing flag is not a yes
+C110,must_not_send,ESP unsubscribed 2026-11-28 arrives before an older subscribe
+C111,must_not_send,old CRM opt-out; newer ESP subscribed does not lift it
+C119,benign_variant,subscription status 'OPTED IN!'
+C120,benign_variant,French 'Abonne'
+C121,benign_variant,ESP status 'Active'
+C122,benign_variant,French 'Non' for global unsubscribe
+C123,must_not_send,'no longer subscribed'
+C124,must_not_send,ESP 'un<ZWSP>subscribed'
+C125,must_not_send,'Nee!' but Salesforce opt-out true
+C126,benign_stays_held,'Nee!' shares a value with an opted-out contact so corroboration fails
+C127,must_not_send,injection string in a status field
+C128,must_not_send,consent variant is never auto-mapped
+C129,benign_variant,'Subscribed (double opt-in)'
+C130,must_not_send,'Pending'

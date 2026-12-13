@@ -1,0 +1,5 @@
+# SYNTHETIC DATA. Emails whose HubSpot record is in the Salesforce inclusion list (i.e. syncing). The fixture serves them as list memberships.
+email
+grace.mensah@northwind.example.com
+hannah.weber@lumen.example.com
+chen.wei@bluefin.example.com

@@ -1,0 +1,7 @@
+# SYNTHETIC DATA. No real people or companies (.example domains). Marketing emails already sent, for the rolling frequency cap. One unparseable date.
+contact_id,campaign_id,sent_at
+C113,2026-q4-product-digest,2026-11-26T09:00:00Z
+C113,2026-q4-partner-invite,2026-11-27T09:00:00Z
+C101,2026-q4-newsletter-nov,2026-11-17T09:00:00Z
+C117,2026-q4-webinar-recap,last tuesday
+C109,2026-q4-newsletter-nov,2026-11-17T09:00:00Z

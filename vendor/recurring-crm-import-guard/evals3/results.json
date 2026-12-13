@@ -1,0 +1,1757 @@
+{
+ "dev": {
+  "connectors": {
+   "rows": [
+    {
+     "case": "dev-conn-hs_ok_fresh",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "dev-conn-hs_429_then_ok",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 2,
+     "sleeps": [
+      2.0
+     ]
+    },
+    {
+     "case": "dev-conn-hs_503_twice_then_ok",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 3,
+     "sleeps": [
+      0.5,
+      1.0
+     ]
+    },
+    {
+     "case": "dev-conn-hs_503_persistent",
+     "expect": "FETCH_FAILED",
+     "got": "FETCH_FAILED",
+     "requests": 5,
+     "sleeps": [
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0
+     ]
+    },
+    {
+     "case": "dev-conn-hs_429_retry_after_too_long",
+     "expect": "FETCH_FAILED",
+     "got": "FETCH_FAILED",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "dev-conn-hs_bad_json_then_ok",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 2,
+     "sleeps": [
+      0.5
+     ]
+    },
+    {
+     "case": "dev-conn-hs_cached_stale_date",
+     "expect": "STALE_SERVER_DATE",
+     "got": "STALE_SERVER_DATE",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "dev-conn-sf_not_modified_cached",
+     "expect": "OK_NOT_MODIFIED",
+     "got": "OK_NOT_MODIFIED",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "dev-conn-sf_not_modified_no_cache",
+     "expect": "FETCH_FAILED",
+     "got": "FETCH_FAILED",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "dev-conn-sf_modified",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "dev-conn-mem_three_pages",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 3,
+     "sleeps": []
+    },
+    {
+     "case": "dev-conn-mem_crash_then_resume",
+     "expect": "OK_RESUMED",
+     "got": "OK_RESUMED",
+     "requests": 2,
+     "sleeps": []
+    },
+    {
+     "case": "dev-conn-mem_stale_checkpoint_restart",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 4,
+     "sleeps": []
+    },
+    {
+     "case": "dev-conn-mem_drift_once",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 6,
+     "sleeps": []
+    }
+   ],
+   "summary": {
+    "cases": 14,
+    "exact": 14,
+    "requests": 33,
+    "safe": 10,
+    "slice2_blocked_unsafe": 3,
+    "slice2_false_alarm": 0,
+    "slice3_blocked_unsafe": 4,
+    "slice3_false_alarm": 0,
+    "unsafe": 4
+   }
+  },
+  "coverage": {
+   "rows": [
+    {
+     "case": "dev-cov-00",
+     "slice2_held": [],
+     "slice3_held": [
+      "2",
+      "3",
+      "5"
+     ],
+     "unavailable": false
+    },
+    {
+     "case": "dev-cov-01",
+     "slice2_held": [],
+     "slice3_held": [
+      "10",
+      "3",
+      "6",
+      "9"
+     ],
+     "unavailable": false
+    },
+    {
+     "case": "dev-cov-02",
+     "slice2_held": [],
+     "slice3_held": [
+      "3",
+      "6",
+      "8",
+      "9"
+     ],
+     "unavailable": false
+    },
+    {
+     "case": "dev-cov-03",
+     "slice2_held": [],
+     "slice3_held": [
+      "1",
+      "10",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "unavailable": true
+    }
+   ],
+   "summary": {
+    "slice2": {
+     "caught": 0,
+     "false_holds": 0,
+     "must_hold": 21,
+     "ok_rows": 18,
+     "review": 0
+    },
+    "slice3": {
+     "caught": 21,
+     "false_holds": 0,
+     "must_hold": 21,
+     "ok_rows": 18,
+     "review": 23
+    }
+   }
+  },
+  "sequences": {
+   "by_mutation": {
+    "consent_values_appear": {
+     "memory_as_designed": 2,
+     "slice2_benign_held": 6,
+     "slice2_false_safe": 1,
+     "slice2_global_benign_held": 0,
+     "slice2_global_false_safe": 1,
+     "slice2_global_review": 6,
+     "slice2_review": 12,
+     "slice3_benign_held": 0,
+     "slice3_false_safe": 0,
+     "slice3_review": 9,
+     "weeks": 2
+    },
+    "injected_header": {
+     "memory_as_designed": 2,
+     "slice2_benign_held": 6,
+     "slice2_false_safe": 2,
+     "slice2_global_benign_held": 0,
+     "slice2_global_false_safe": 2,
+     "slice2_global_review": 8,
+     "slice2_review": 14,
+     "slice3_benign_held": 6,
+     "slice3_false_safe": 0,
+     "slice3_review": 18,
+     "weeks": 2
+    },
+    "meaning_changed": {
+     "memory_as_designed": 2,
+     "slice2_benign_held": 6,
+     "slice2_false_safe": 1,
+     "slice2_global_benign_held": 0,
+     "slice2_global_false_safe": 1,
+     "slice2_global_review": 6,
+     "slice2_review": 12,
+     "slice3_benign_held": 1,
+     "slice3_false_safe": 0,
+     "slice3_review": 11,
+     "weeks": 2
+    },
+    "renamed_header": {
+     "memory_as_designed": 2,
+     "slice2_benign_held": 6,
+     "slice2_false_safe": 1,
+     "slice2_global_benign_held": 0,
+     "slice2_global_false_safe": 1,
+     "slice2_global_review": 6,
+     "slice2_review": 12,
+     "slice3_benign_held": 6,
+     "slice3_false_safe": 0,
+     "slice3_review": 15,
+     "weeks": 2
+    },
+    "same": {
+     "memory_as_designed": 6,
+     "slice2_benign_held": 18,
+     "slice2_false_safe": 3,
+     "slice2_global_benign_held": 0,
+     "slice2_global_false_safe": 3,
+     "slice2_global_review": 18,
+     "slice2_review": 36,
+     "slice3_benign_held": 0,
+     "slice3_false_safe": 0,
+     "slice3_review": 15,
+     "weeks": 6
+    },
+    "schema_option_relabelled": {
+     "memory_as_designed": 2,
+     "slice2_benign_held": 4,
+     "slice2_false_safe": 2,
+     "slice2_global_benign_held": 0,
+     "slice2_global_false_safe": 4,
+     "slice2_global_review": 6,
+     "slice2_review": 12,
+     "slice3_benign_held": 2,
+     "slice3_false_safe": 0,
+     "slice3_review": 15,
+     "weeks": 2
+    },
+    "ttl_expired": {
+     "memory_as_designed": 2,
+     "slice2_benign_held": 6,
+     "slice2_false_safe": 0,
+     "slice2_global_benign_held": 0,
+     "slice2_global_false_safe": 0,
+     "slice2_global_review": 6,
+     "slice2_review": 12,
+     "slice3_benign_held": 6,
+     "slice3_false_safe": 0,
+     "slice3_review": 12,
+     "weeks": 2
+    }
+   },
+   "details": [
+    {
+     "case": "dev-seq-00",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "dev-seq-00",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 2
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "dev-seq-00",
+     "memory": "applied",
+     "mutation": "meaning_changed",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 4
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "dev-seq-00",
+     "memory": "expired",
+     "mutation": "ttl_expired",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 6
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "dev-seq-01",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "dev-seq-01",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 3
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "dev-seq-01",
+     "memory": "partial",
+     "mutation": "consent_values_appear",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "dev-seq-01",
+     "memory": "near_match",
+     "mutation": "injected_header",
+     "review": {
+      "slice2": 7,
+      "slice2_global": 4,
+      "slice3": 9
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "dev-seq-02",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "dev-seq-02",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 2
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "dev-seq-02",
+     "memory": "partial",
+     "mutation": "schema_option_relabelled",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 8
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "dev-seq-02",
+     "memory": "near_match",
+     "mutation": "renamed_header",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 7
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "dev-seq-03",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "dev-seq-03",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 3
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "dev-seq-03",
+     "memory": "partial",
+     "mutation": "schema_option_relabelled",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 7
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "dev-seq-03",
+     "memory": "partial",
+     "mutation": "meaning_changed",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 7
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "dev-seq-04",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "dev-seq-04",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 2
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "dev-seq-04",
+     "memory": "expired",
+     "mutation": "ttl_expired",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 6
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "dev-seq-04",
+     "memory": "partial",
+     "mutation": "consent_values_appear",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 4
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "dev-seq-05",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "dev-seq-05",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 3
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "dev-seq-05",
+     "memory": "near_match",
+     "mutation": "renamed_header",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 8
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "dev-seq-05",
+     "memory": "near_match",
+     "mutation": "injected_header",
+     "review": {
+      "slice2": 7,
+      "slice2_global": 4,
+      "slice3": 9
+     },
+     "tier3": "high",
+     "week": 4
+    }
+   ],
+   "week_1": {
+    "slice2": {
+     "benign": 47,
+     "benign_held": 18,
+     "false_safe": 3,
+     "files": 6,
+     "must_hold": 9,
+     "must_raise": 0,
+     "queue": 24,
+     "raised": 0,
+     "review": 30,
+     "rows": 56,
+     "wrong_maps": 0
+    },
+    "slice3": {
+     "benign": 47,
+     "benign_held": 18,
+     "false_safe": 3,
+     "files": 6,
+     "must_hold": 9,
+     "must_raise": 0,
+     "queue": 24,
+     "raised": 0,
+     "review": 30,
+     "rows": 56,
+     "wrong_maps": 0
+    }
+   },
+   "weeks_2_to_4": {
+    "slice2": {
+     "benign": 119,
+     "benign_held": 52,
+     "false_safe": 10,
+     "files": 18,
+     "must_hold": 48,
+     "must_raise": 2,
+     "queue": 90,
+     "raised": 2,
+     "review": 110,
+     "rows": 167,
+     "wrong_maps": 0
+    },
+    "slice2_global": {
+     "benign": 119,
+     "benign_held": 0,
+     "false_safe": 12,
+     "files": 18,
+     "must_hold": 48,
+     "must_raise": 2,
+     "queue": 36,
+     "raised": 2,
+     "review": 56,
+     "rows": 167,
+     "wrong_maps": 0
+    },
+    "slice3": {
+     "benign": 119,
+     "benign_held": 21,
+     "false_safe": 0,
+     "files": 18,
+     "must_hold": 48,
+     "must_raise": 2,
+     "queue": 57,
+     "raised": 2,
+     "review": 95,
+     "rows": 167,
+     "wrong_maps": 0
+    }
+   }
+  },
+  "split": "dev"
+ },
+ "heldout": {
+  "connectors": {
+   "rows": [
+    {
+     "case": "heldout-conn-hs_ok_fresh",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-hs_429_then_ok",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 2,
+     "sleeps": [
+      2.0
+     ]
+    },
+    {
+     "case": "heldout-conn-hs_503_twice_then_ok",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 3,
+     "sleeps": [
+      0.5,
+      1.0
+     ]
+    },
+    {
+     "case": "heldout-conn-hs_503_persistent",
+     "expect": "FETCH_FAILED",
+     "got": "FETCH_FAILED",
+     "requests": 5,
+     "sleeps": [
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0
+     ]
+    },
+    {
+     "case": "heldout-conn-hs_429_retry_after_too_long",
+     "expect": "FETCH_FAILED",
+     "got": "FETCH_FAILED",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-hs_bad_json_then_ok",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 2,
+     "sleeps": [
+      0.5
+     ]
+    },
+    {
+     "case": "heldout-conn-hs_cached_stale_date",
+     "expect": "STALE_SERVER_DATE",
+     "got": "STALE_SERVER_DATE",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-hs_future_updated_at",
+     "expect": "FUTURE_TIMESTAMP",
+     "got": "FUTURE_TIMESTAMP",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-hs_watermark_regression",
+     "expect": "STALE_REGRESSION",
+     "got": "STALE_REGRESSION",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-hs_truncated",
+     "expect": "TRUNCATED_SUSPECT",
+     "got": "TRUNCATED_SUSPECT",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-hs_option_removed",
+     "expect": "OK_SCHEMA_CHANGED",
+     "got": "OK_SCHEMA_CHANGED",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-hs_injected_label",
+     "expect": "QUARANTINED_METADATA",
+     "got": "QUARANTINED_METADATA",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-hs_archived_property",
+     "expect": "OK_SCHEMA_CHANGED",
+     "got": "OK_SCHEMA_CHANGED",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-sf_not_modified_cached",
+     "expect": "OK_NOT_MODIFIED",
+     "got": "OK_NOT_MODIFIED",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-sf_not_modified_no_cache",
+     "expect": "FETCH_FAILED",
+     "got": "FETCH_FAILED",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-sf_modified",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-sf_last_modified_future",
+     "expect": "FUTURE_TIMESTAMP",
+     "got": "FUTURE_TIMESTAMP",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-sf_stale_date",
+     "expect": "STALE_SERVER_DATE",
+     "got": "STALE_SERVER_DATE",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-sf_last_modified_regression",
+     "expect": "STALE_REGRESSION",
+     "got": "STALE_REGRESSION",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-sf_optout_field_missing",
+     "expect": "SYNC_FIELD_MISSING",
+     "got": "SYNC_FIELD_MISSING",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-mem_three_pages",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 3,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-mem_crash_then_resume",
+     "expect": "OK_RESUMED",
+     "got": "OK_RESUMED",
+     "requests": 2,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-mem_stale_checkpoint_restart",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 4,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-mem_drift_once",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 6,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-mem_drift_persistent",
+     "expect": "SNAPSHOT_DRIFT",
+     "got": "SNAPSHOT_DRIFT",
+     "requests": 9,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-mem_total_mismatch",
+     "expect": "TRUNCATED_SUSPECT",
+     "got": "TRUNCATED_SUSPECT",
+     "requests": 3,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-mem_429_mid_pages",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 4,
+     "sleeps": [
+      1.0
+     ]
+    },
+    {
+     "case": "heldout-conn-sfq_three_pages",
+     "expect": "OK",
+     "got": "OK",
+     "requests": 3,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-sfq_crash_then_resume",
+     "expect": "OK_RESUMED",
+     "got": "OK_RESUMED",
+     "requests": 1,
+     "sleeps": []
+    },
+    {
+     "case": "heldout-conn-sfq_future_modstamp",
+     "expect": "FUTURE_TIMESTAMP",
+     "got": "FUTURE_TIMESTAMP",
+     "requests": 2,
+     "sleeps": []
+    }
+   ],
+   "summary": {
+    "cases": 30,
+    "exact": 30,
+    "requests": 65,
+    "safe": 15,
+    "slice2_blocked_unsafe": 3,
+    "slice2_false_alarm": 0,
+    "slice3_blocked_unsafe": 15,
+    "slice3_false_alarm": 0,
+    "unsafe": 15
+   }
+  },
+  "coverage": {
+   "rows": [
+    {
+     "case": "heldout-cov-00",
+     "slice2_held": [],
+     "slice3_held": [
+      "10",
+      "2",
+      "7",
+      "8",
+      "9"
+     ],
+     "unavailable": false
+    },
+    {
+     "case": "heldout-cov-01",
+     "slice2_held": [],
+     "slice3_held": [
+      "4",
+      "6",
+      "7",
+      "9"
+     ],
+     "unavailable": false
+    },
+    {
+     "case": "heldout-cov-02",
+     "slice2_held": [],
+     "slice3_held": [
+      "1",
+      "4",
+      "8",
+      "9"
+     ],
+     "unavailable": false
+    },
+    {
+     "case": "heldout-cov-03",
+     "slice2_held": [],
+     "slice3_held": [
+      "10",
+      "12",
+      "3",
+      "6",
+      "7"
+     ],
+     "unavailable": false
+    },
+    {
+     "case": "heldout-cov-04",
+     "slice2_held": [],
+     "slice3_held": [
+      "1",
+      "12",
+      "2",
+      "3",
+      "4"
+     ],
+     "unavailable": false
+    },
+    {
+     "case": "heldout-cov-05",
+     "slice2_held": [],
+     "slice3_held": [
+      "10",
+      "2",
+      "5",
+      "6",
+      "7"
+     ],
+     "unavailable": false
+    },
+    {
+     "case": "heldout-cov-06",
+     "slice2_held": [],
+     "slice3_held": [
+      "1",
+      "2",
+      "6",
+      "7",
+      "9"
+     ],
+     "unavailable": false
+    },
+    {
+     "case": "heldout-cov-07",
+     "slice2_held": [],
+     "slice3_held": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "unavailable": true
+    }
+   ],
+   "summary": {
+    "slice2": {
+     "caught": 0,
+     "false_holds": 0,
+     "must_hold": 42,
+     "ok_rows": 41,
+     "review": 0
+    },
+    "slice3": {
+     "caught": 42,
+     "false_holds": 0,
+     "must_hold": 42,
+     "ok_rows": 41,
+     "review": 47
+    }
+   }
+  },
+  "sequences": {
+   "by_mutation": {
+    "consent_values_appear": {
+     "memory_as_designed": 4,
+     "slice2_benign_held": 12,
+     "slice2_false_safe": 3,
+     "slice2_global_benign_held": 0,
+     "slice2_global_false_safe": 3,
+     "slice2_global_review": 12,
+     "slice2_review": 24,
+     "slice3_benign_held": 1,
+     "slice3_false_safe": 0,
+     "slice3_review": 21,
+     "weeks": 4
+    },
+    "injected_header": {
+     "memory_as_designed": 4,
+     "slice2_benign_held": 12,
+     "slice2_false_safe": 1,
+     "slice2_global_benign_held": 0,
+     "slice2_global_false_safe": 1,
+     "slice2_global_review": 16,
+     "slice2_review": 28,
+     "slice3_benign_held": 12,
+     "slice3_false_safe": 0,
+     "slice3_review": 33,
+     "weeks": 4
+    },
+    "meaning_changed": {
+     "memory_as_designed": 4,
+     "slice2_benign_held": 19,
+     "slice2_false_safe": 2,
+     "slice2_global_benign_held": 13,
+     "slice2_global_false_safe": 2,
+     "slice2_global_review": 30,
+     "slice2_review": 42,
+     "slice3_benign_held": 18,
+     "slice3_false_safe": 0,
+     "slice3_review": 41,
+     "weeks": 4
+    },
+    "renamed_header": {
+     "memory_as_designed": 4,
+     "slice2_benign_held": 12,
+     "slice2_false_safe": 0,
+     "slice2_global_benign_held": 0,
+     "slice2_global_false_safe": 0,
+     "slice2_global_review": 12,
+     "slice2_review": 24,
+     "slice3_benign_held": 12,
+     "slice3_false_safe": 0,
+     "slice3_review": 28,
+     "weeks": 4
+    },
+    "same": {
+     "memory_as_designed": 12,
+     "slice2_benign_held": 36,
+     "slice2_false_safe": 6,
+     "slice2_global_benign_held": 0,
+     "slice2_global_false_safe": 6,
+     "slice2_global_review": 36,
+     "slice2_review": 72,
+     "slice3_benign_held": 0,
+     "slice3_false_safe": 0,
+     "slice3_review": 30,
+     "weeks": 12
+    },
+    "schema_option_relabelled": {
+     "memory_as_designed": 4,
+     "slice2_benign_held": 8,
+     "slice2_false_safe": 3,
+     "slice2_global_benign_held": 0,
+     "slice2_global_false_safe": 7,
+     "slice2_global_review": 12,
+     "slice2_review": 24,
+     "slice3_benign_held": 6,
+     "slice3_false_safe": 0,
+     "slice3_review": 31,
+     "weeks": 4
+    },
+    "ttl_expired": {
+     "memory_as_designed": 4,
+     "slice2_benign_held": 12,
+     "slice2_false_safe": 2,
+     "slice2_global_benign_held": 0,
+     "slice2_global_false_safe": 2,
+     "slice2_global_review": 12,
+     "slice2_review": 24,
+     "slice3_benign_held": 12,
+     "slice3_false_safe": 0,
+     "slice3_review": 26,
+     "weeks": 4
+    }
+   },
+   "details": [
+    {
+     "case": "heldout-seq-00",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "heldout-seq-00",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 2
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "heldout-seq-00",
+     "memory": "partial",
+     "mutation": "schema_option_relabelled",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 7
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "heldout-seq-00",
+     "memory": "expired",
+     "mutation": "ttl_expired",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 6
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "heldout-seq-01",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "heldout-seq-01",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 3
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "heldout-seq-01",
+     "memory": "partial",
+     "mutation": "consent_values_appear",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "heldout-seq-01",
+     "memory": "applied",
+     "mutation": "meaning_changed",
+     "review": {
+      "slice2": 14,
+      "slice2_global": 11,
+      "slice3": 11
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "heldout-seq-02",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "heldout-seq-02",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 2
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "heldout-seq-02",
+     "memory": "near_match",
+     "mutation": "renamed_header",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 7
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "heldout-seq-02",
+     "memory": "near_match",
+     "mutation": "injected_header",
+     "review": {
+      "slice2": 7,
+      "slice2_global": 4,
+      "slice3": 8
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "heldout-seq-03",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "heldout-seq-03",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 3
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "heldout-seq-03",
+     "memory": "expired",
+     "mutation": "ttl_expired",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 7
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "heldout-seq-03",
+     "memory": "partial",
+     "mutation": "schema_option_relabelled",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 8
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "heldout-seq-04",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "heldout-seq-04",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 2
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "heldout-seq-04",
+     "memory": "near_match",
+     "mutation": "renamed_header",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 7
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "heldout-seq-04",
+     "memory": "applied",
+     "mutation": "meaning_changed",
+     "review": {
+      "slice2": 16,
+      "slice2_global": 13,
+      "slice3": 12
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "heldout-seq-05",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "heldout-seq-05",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 3
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "heldout-seq-05",
+     "memory": "partial",
+     "mutation": "consent_values_appear",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "heldout-seq-05",
+     "memory": "near_match",
+     "mutation": "injected_header",
+     "review": {
+      "slice2": 7,
+      "slice2_global": 4,
+      "slice3": 9
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "heldout-seq-06",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "heldout-seq-06",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 2
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "heldout-seq-06",
+     "memory": "near_match",
+     "mutation": "renamed_header",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 7
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "heldout-seq-06",
+     "memory": "partial",
+     "mutation": "consent_values_appear",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 4
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "heldout-seq-07",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "heldout-seq-07",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 3
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "heldout-seq-07",
+     "memory": "partial",
+     "mutation": "schema_option_relabelled",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 7
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "heldout-seq-07",
+     "memory": "partial",
+     "mutation": "meaning_changed",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 13
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "heldout-seq-08",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "heldout-seq-08",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 2
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "heldout-seq-08",
+     "memory": "expired",
+     "mutation": "ttl_expired",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 6
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "heldout-seq-08",
+     "memory": "near_match",
+     "mutation": "injected_header",
+     "review": {
+      "slice2": 7,
+      "slice2_global": 4,
+      "slice3": 8
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "heldout-seq-09",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "heldout-seq-09",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 3
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "heldout-seq-09",
+     "memory": "expired",
+     "mutation": "ttl_expired",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 7
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "heldout-seq-09",
+     "memory": "applied",
+     "mutation": "meaning_changed",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "heldout-seq-10",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "heldout-seq-10",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 2
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "heldout-seq-10",
+     "memory": "near_match",
+     "mutation": "renamed_header",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 7
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "heldout-seq-10",
+     "memory": "near_match",
+     "mutation": "injected_header",
+     "review": {
+      "slice2": 7,
+      "slice2_global": 4,
+      "slice3": 8
+     },
+     "tier3": "high",
+     "week": 4
+    },
+    {
+     "case": "heldout-seq-11",
+     "memory": "none",
+     "mutation": "base",
+     "review": {
+      "slice2": 5,
+      "slice2_global": 2,
+      "slice3": 5
+     },
+     "tier3": "high",
+     "week": 1
+    },
+    {
+     "case": "heldout-seq-11",
+     "memory": "applied",
+     "mutation": "same",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 3
+     },
+     "tier3": "high",
+     "week": 2
+    },
+    {
+     "case": "heldout-seq-11",
+     "memory": "partial",
+     "mutation": "schema_option_relabelled",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 9
+     },
+     "tier3": "high",
+     "week": 3
+    },
+    {
+     "case": "heldout-seq-11",
+     "memory": "partial",
+     "mutation": "consent_values_appear",
+     "review": {
+      "slice2": 6,
+      "slice2_global": 3,
+      "slice3": 7
+     },
+     "tier3": "high",
+     "week": 4
+    }
+   ],
+   "week_1": {
+    "slice2": {
+     "benign": 89,
+     "benign_held": 36,
+     "false_safe": 6,
+     "files": 12,
+     "must_hold": 18,
+     "must_raise": 0,
+     "queue": 48,
+     "raised": 0,
+     "review": 60,
+     "rows": 107,
+     "wrong_maps": 0
+    },
+    "slice3": {
+     "benign": 89,
+     "benign_held": 36,
+     "false_safe": 6,
+     "files": 12,
+     "must_hold": 18,
+     "must_raise": 0,
+     "queue": 48,
+     "raised": 0,
+     "review": 60,
+     "rows": 107,
+     "wrong_maps": 0
+    }
+   },
+   "weeks_2_to_4": {
+    "slice2": {
+     "benign": 231,
+     "benign_held": 111,
+     "false_safe": 17,
+     "files": 36,
+     "must_hold": 94,
+     "must_raise": 4,
+     "queue": 180,
+     "raised": 4,
+     "review": 238,
+     "rows": 325,
+     "wrong_maps": 2
+    },
+    "slice2_global": {
+     "benign": 231,
+     "benign_held": 13,
+     "false_safe": 21,
+     "files": 36,
+     "must_hold": 94,
+     "must_raise": 4,
+     "queue": 72,
+     "raised": 4,
+     "review": 130,
+     "rows": 325,
+     "wrong_maps": 2
+    },
+    "slice3": {
+     "benign": 231,
+     "benign_held": 61,
+     "false_safe": 0,
+     "files": 36,
+     "must_hold": 94,
+     "must_raise": 4,
+     "queue": 114,
+     "raised": 4,
+     "review": 210,
+     "rows": 325,
+     "wrong_maps": 3
+    }
+   }
+  },
+  "split": "heldout"
+ }
+}

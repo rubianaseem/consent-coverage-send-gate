@@ -1,0 +1,7 @@
+# SYNTHETIC DATA. No real people or companies (.example domains). Internal seed inboxes. The last row is a personal address and is rejected by slice 1.
+email,owner,inbox_type
+seed-gmail@ops-team.example,Rubia,gmail
+seed-outlook@ops-team.example,Rubia,outlook
+seed-mobile@ops-team.example,Rubia,ios_mail
+someone.personal@gmail.com,Unknown,personal
+seed-apple@ops-team.example,Rubia,apple_mail

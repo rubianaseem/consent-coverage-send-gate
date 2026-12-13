@@ -1,0 +1,18 @@
+{
+ "_note": "Versioned lexicon for the OFFLINE proposer. It only ever proposes; a named human approves the resulting registry diff. Words are common export values in a few languages, not a complete list. Consent values are never looked up here.",
+ "lexicon_version": "1",
+ "yes_words": ["yes", "y", "true", "ja", "oui", "si", "sim"],
+ "no_words": ["no", "n", "false", "nein", "non", "nee", "nao"],
+ "subscribed_words": ["subscribed", "opted in", "opt in", "abonne", "abonniert", "suscrito", "inscrit", "ingeschreven"],
+ "esp_extra_subscribed_words": ["active"],
+ "unsubscribed_words": ["unsubscribed", "unsubscribe", "unsub", "unsub d", "opted out", "opt out", "desabonne", "abgemeldet",
+                        "desuscrito", "complained", "complaint", "dnc", "do not contact", "do not email", "stop emailing me",
+                        "stop emailing", "gdpr erasure", "bounced", "hard bounce", "hard bounced", "suppressed"],
+ "qualifiers": ["double opt in", "single opt in", "confirmed", "verified", "via web form", "web form"],
+ "negation_tokens": ["not", "no", "never", "longer", "without", "cannot", "dont", "don", "isnt", "wasnt"],
+ "tense_tokens": ["was", "were", "previously", "formerly", "re", "resubscribed"],
+ "risk_tokens": ["stop", "remove", "withdraw", "withdrawn", "bounce", "bounced", "complaint", "complained", "spam", "dnc", "erasure",
+                 "gdpr", "unsub", "unsubscribe", "unsubscribed", "optout", "out", "cancel", "cancelled", "revoke", "revoked", "pending"],
+ "flag_fields": {"global_unsubscribe": "yes_blocks", "sf_opt_out": "yes_blocks", "hard_bounced": "yes_blocks", "marketing_contact": "yes_allows"},
+ "status_fields": ["subscription_status", "esp_status"]
+}

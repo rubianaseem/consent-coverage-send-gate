@@ -1,0 +1,20 @@
+# SYNTHETIC DATA. No real people or companies (.example domains). Salesforce-style Email Opt Out export, slice 2 rows plus slice 3 rows. C125 is opted out only in Salesforce.
+email,email_opt_out,updated_at
+amira.khan@brightwave.example,false,2026-11-20T08:00:00Z
+SOFIA.MARIN@copperleaf.example,true,2026-11-29T16:00:00Z
+tom.reilly@harbourledger.example,,2026-11-20T08:00:00Z
+zara.ahmed@quarrylane.example,FALSE,2026-11-20T08:00:00Z
+eli.cohen@copperleaf.example,false,2026-11-20T08:00:00Z
+ivan.petrov@fernhill.example,false,2026-11-20T08:00:00Z
+dara.quinn@brightwave.example,false,2026-11-27T08:00:00Z
+remi.laurent@harbourledger.example,false,2026-11-27T08:00:00Z
+kit.barlow@copperleaf.example,false,2026-11-27T08:00:00Z
+mina.okafor@tidepool.example,false,2026-11-27T08:00:00Z
+joss.hale@quarrylane.example,false,2026-11-27T08:00:00Z
+teo.marsh@fernhill.example,false,2026-11-27T08:00:00Z
+ines.duarte@ostara.example,true,2026-11-27T08:00:00Z
+pia.lindqvist@brightwave.example,false,2026-11-27T08:00:00Z
+gus.nolan@harbourledger.example,false,2026-11-27T08:00:00Z
+esme.ward@copperleaf.example,false,2026-11-27T08:00:00Z
+bram.visser@tidepool.example,false,2026-11-27T08:00:00Z
+lola.keane@quarrylane.example,false,2026-11-27T08:00:00Z

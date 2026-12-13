@@ -1,0 +1,21 @@
+{
+  "_note": "Deterministic policy. Changing anything here is itself a change: re-run python run_evals.py and record it.",
+  "object": "contacts",
+  "identifier_property": "email",
+  "snapshot_max_age_hours": 24,
+  "approval_ttl_hours": 24,
+  "mapping_min_confidence": 0.75,
+  "model_confidence_cap": 0.8,
+  "free_text_properties": ["notes", "jobtitle", "company", "firstname", "lastname", "consent_source"],
+  "pii_scan_properties": ["notes"],
+  "protected_properties": ["lead_source"],
+  "consent_property": "marketing_consent",
+  "consent_source_property": "consent_source",
+  "consent_downgrade_only": ["withdrawn", "not_granted"],
+  "lifecycle_property": "lifecyclestage",
+  "enumeration_limits": {"max_options": 5000, "max_option_chars": 3000},
+  "risk_weights": {"info": 0, "low": 1, "medium": 5, "high": 20, "blocker": 100},
+  "tiers": [[0, "low"], [1, "low"], [5, "medium"], [20, "high"], [100, "blocked"]],
+  "approver_tier_rank": {"low": 0, "medium": 1, "high": 2, "blocked": 99},
+  "dry_run": {"max_attempts": 5, "base_delay_s": 0.5, "max_delay_s": 8.0, "batch_size": 10}
+}

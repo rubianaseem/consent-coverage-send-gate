@@ -1,0 +1,32 @@
+{
+ "_note": "Named humans who may approve a guarded send bundle. Agent, model and service identities can never approve.",
+ "approval_ttl_hours": 24,
+ "approvers": {
+  "rubia": {
+   "name": "Rubia Naseem"
+  },
+  "campaign_owner": {
+   "name": "Campaign owner (example)"
+  }
+ },
+ "blocked_identities": [
+  "agent",
+  "claude",
+  "anthropic",
+  "assistant",
+  "system",
+  "bot",
+  "cpo",
+  "fcg",
+  "automation",
+  "service",
+  "llm",
+  "model",
+  "cursor",
+  "codex",
+  "grok",
+  "gpt",
+  "copilot",
+  "ci"
+ ]
+}

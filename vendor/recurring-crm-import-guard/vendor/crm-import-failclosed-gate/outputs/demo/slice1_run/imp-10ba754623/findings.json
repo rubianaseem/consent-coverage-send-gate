@@ -1,0 +1,107 @@
+[
+  {
+    "code": "UNMAPPED_COLUMN",
+    "detail": "column 'Record ID' not imported (no_match)",
+    "property": null,
+    "row": null,
+    "severity": "low"
+  },
+  {
+    "code": "UNMAPPED_COLUMN",
+    "detail": "column 'Newsletter?' not imported (no_match)",
+    "property": null,
+    "row": null,
+    "severity": "low"
+  },
+  {
+    "code": "ALIAS_RESOLVED",
+    "detail": "'mql' -> marketingqualifiedlead",
+    "property": "lifecyclestage",
+    "row": 2,
+    "severity": "info"
+  },
+  {
+    "code": "UNKNOWN_PICKLIST_VALUE",
+    "detail": "'U.K.' is not an option, label or approved alias; held (fail closed)",
+    "property": "country",
+    "row": 2,
+    "severity": "high"
+  },
+  {
+    "code": "UNKNOWN_PICKLIST_VALUE",
+    "detail": "'yes' is not an option, label or approved alias; held (fail closed)",
+    "property": "marketing_consent",
+    "row": 2,
+    "severity": "high"
+  },
+  {
+    "code": "UNKNOWN_PICKLIST_VALUE",
+    "detail": "'Norway' is not an option, label or approved alias; held (fail closed)",
+    "property": "country",
+    "row": 3,
+    "severity": "high"
+  },
+  {
+    "code": "UNKNOWN_PICKLIST_VALUE",
+    "detail": "'Social' is not an option, label or approved alias; held (fail closed)",
+    "property": "lead_source",
+    "row": 4,
+    "severity": "high"
+  },
+  {
+    "code": "ALIAS_RESOLVED",
+    "detail": "'Referral' -> partner_referral",
+    "property": "lead_source",
+    "row": 5,
+    "severity": "info"
+  },
+  {
+    "code": "LIFECYCLE_REGRESSION",
+    "detail": "customer -> lead moves backwards",
+    "property": "lifecyclestage",
+    "row": 6,
+    "severity": "high"
+  },
+  {
+    "code": "PROTECTED_OVERWRITE",
+    "detail": "would overwrite partner_referral with event",
+    "property": "lead_source",
+    "row": 6,
+    "severity": "medium"
+  },
+  {
+    "code": "ALIAS_RESOLVED",
+    "detail": "'Referral' -> partner_referral",
+    "property": "lead_source",
+    "row": 7,
+    "severity": "info"
+  },
+  {
+    "code": "UNKNOWN_PICKLIST_VALUE",
+    "detail": "'Prospect' is not an option, label or approved alias; held (fail closed)",
+    "property": "lifecyclestage",
+    "row": 8,
+    "severity": "high"
+  },
+  {
+    "code": "PII_IN_FREE_TEXT",
+    "detail": "phone in free text; redacted: 'Call [phone] after 5'",
+    "property": "notes",
+    "row": 8,
+    "severity": "high"
+  },
+  {
+    "code": "UNKNOWN_PICKLIST_VALUE",
+    "detail": "'Email' is not an option, label or approved alias; held (fail closed)",
+    "property": "lead_source",
+    "row": 9,
+    "severity": "high"
+  },
+  {
+    "code": "DOWNSTREAM_IMPACT",
+    "detail": "changed properties feed: list ls-301, report rp-201, report rp-202, workflow wf-101, workflow wf-102, workflow wf-103, workflow wf-104, workflow wf-105",
+    "property": null,
+    "row": null,
+    "severity": "low"
+  }
+]

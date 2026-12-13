@@ -1,0 +1,151 @@
+{
+ "_note": "Workflow, report and list dependencies plus lifecycle order. The HubSpot properties API does not return these, so they stay a reviewed local file in this slice (a production gap).",
+ "_synthetic": "SYNTHETIC DATA",
+ "dependencies": [
+  {
+   "id": "wf-101",
+   "name": "MQL routing to SDR queue",
+   "references": [
+    {
+     "property": "lifecyclestage",
+     "values": [
+      "marketingqualifiedlead"
+     ]
+    },
+    {
+     "property": "region"
+    }
+   ],
+   "type": "workflow"
+  },
+  {
+   "id": "wf-102",
+   "name": "Event follow-up nurture",
+   "references": [
+    {
+     "property": "lead_source",
+     "values": [
+      "event",
+      "webinar"
+     ]
+    },
+    {
+     "property": "event_attended_date"
+    }
+   ],
+   "type": "workflow"
+  },
+  {
+   "id": "wf-103",
+   "name": "Consent withdrawn suppression",
+   "references": [
+    {
+     "property": "marketing_consent",
+     "values": [
+      "withdrawn",
+      "not_granted"
+     ]
+    }
+   ],
+   "type": "workflow"
+  },
+  {
+   "id": "wf-104",
+   "name": "Territory assignment",
+   "references": [
+    {
+     "property": "region"
+    },
+    {
+     "property": "country"
+    }
+   ],
+   "type": "workflow"
+  },
+  {
+   "id": "rp-201",
+   "name": "Pipeline by lead source",
+   "references": [
+    {
+     "property": "lead_source"
+    }
+   ],
+   "type": "report"
+  },
+  {
+   "id": "rp-202",
+   "name": "Lifecycle funnel",
+   "references": [
+    {
+     "property": "lifecyclestage"
+    }
+   ],
+   "type": "report"
+  },
+  {
+   "id": "rp-203",
+   "name": "Revenue by industry",
+   "references": [
+    {
+     "property": "industry"
+    },
+    {
+     "property": "annual_revenue"
+    }
+   ],
+   "type": "report"
+  },
+  {
+   "id": "ls-301",
+   "name": "UK and Ireland event attendees",
+   "references": [
+    {
+     "property": "country",
+     "values": [
+      "united_kingdom",
+      "ireland"
+     ]
+    },
+    {
+     "property": "event_attended_date"
+    }
+   ],
+   "type": "list"
+  },
+  {
+   "id": "ls-302",
+   "name": "Analytics interest",
+   "references": [
+    {
+     "property": "product_interest",
+     "values": [
+      "analytics"
+     ]
+    }
+   ],
+   "type": "list"
+  },
+  {
+   "id": "wf-105",
+   "name": "Global opt-out suppression",
+   "references": [
+    {
+     "property": "hs_email_optout",
+     "values": [
+      "true"
+     ]
+    }
+   ],
+   "type": "workflow"
+  }
+ ],
+ "lifecycle_order": [
+  "subscriber",
+  "lead",
+  "marketingqualifiedlead",
+  "salesqualifiedlead",
+  "opportunity",
+  "customer",
+  "evangelist"
+ ]
+}

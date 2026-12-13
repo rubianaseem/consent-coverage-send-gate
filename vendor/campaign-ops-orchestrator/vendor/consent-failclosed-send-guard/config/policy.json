@@ -1,0 +1,33 @@
+{
+  "policy_version": "2026-11-19.1",
+  "_note": "Rubia's cautious defaults for a B2B marketing team. Not legal advice. Sources for externally set rules are in docs/SOURCES.md.",
+  "account_timezone": "Europe/London",
+  "snapshot_max_age_hours": 24,
+  "approval_ttl_hours": 24,
+  "frequency_cap": {"max_marketing_emails": 3, "window_days": 7},
+  "send_window": {"start": "08:00", "end": "18:00", "weekdays_only": true},
+  "seed_list": {"min_seeds": 2, "internal_domains": ["ops-team.example"]},
+  "consent": {
+    "sendable": ["explicit_opt_in"],
+    "soft_opt_in_lifecycle": ["customer"],
+    "hold_for_review": ["legitimate_interest"]
+  },
+  "role_local_parts": ["info", "sales", "admin", "support", "hello", "contact", "office", "marketing", "team", "enquiries", "accounts", "noreply", "no-reply"],
+  "utm": {
+    "required": ["utm_source", "utm_medium", "utm_campaign"],
+    "medium_for_email": "email",
+    "campaign_pattern": "^20[0-9]{2}-q[1-4]-[a-z0-9]+(-[a-z0-9]+)*$",
+    "blocked_hosts": ["localhost", "127.0.0.1", "staging.", "dev.", "preview."],
+    "allowed_link_domains": ["lumenpipeline.example", "events.lumenpipeline.example"]
+  },
+  "attribution": {"window_days": 14},
+  "engagement": {
+    "_note": "Machine-click rules reused from my email-marketing-agent. Opens are never used.",
+    "bot_click_seconds_after_delivery": 10,
+    "bot_click_burst_seconds": 2,
+    "bot_click_burst_links": 3,
+    "scanner_user_agent_markers": ["barracuda", "mimecast", "proofpoint", "safelinks", "bot", "scanner", "python-requests", "curl/"]
+  },
+  "llm": {"attempts": 3, "base_delay_seconds": 1.0, "max_delay_seconds": 20.0},
+  "esp": {"attempts": 5, "base_delay_seconds": 0.5, "max_delay_seconds": 30.0}
+}

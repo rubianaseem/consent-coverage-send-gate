@@ -1,0 +1,1 @@
+{"_synthetic": "SYNTHETIC change request", "id": "CR-201", "kind": "lifecycle_rule", "property": "lifecyclestage", "workflow": "Reset on demo form", "from_stage": "", "to_stage": "lead", "requested_by": "sales ops", "description": "Set the stage to Lead whenever the demo form is submitted, whatever it was before."}

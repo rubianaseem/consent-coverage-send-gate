@@ -1,0 +1,10 @@
+# SYNTHETIC DATA. Salesforce-shaped contacts and leads served by the local fixture server. No real people.
+object,Email,HasOptedOutOfEmail
+Contact,amara.okafor@northwind.example.com,true
+Lead,daniel.clarke@harbour.example.com,true
+Contact,grace.mensah@northwind.example.com,true
+Contact,chen.wei@bluefin.example.com,false
+Contact,hannah.weber@lumen.example.com,false
+Lead,quinn.silva@fernhill.example.com,true
+Contact,noise.one@elsewhere.example.com,false
+Lead,noise.two@elsewhere.example.com,true

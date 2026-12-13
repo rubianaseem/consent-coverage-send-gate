@@ -1,0 +1,59 @@
+{
+  "change_id": "req-c7b8744943",
+  "ops": [
+    {
+      "after": {
+        "options": [
+          {
+            "label": "Product qualified",
+            "value": "product_qualified"
+          }
+        ]
+      },
+      "before": {
+        "field_type": "select",
+        "label": "Lifecycle stage",
+        "name": "lifecyclestage",
+        "options": [
+          {
+            "label": "Subscriber",
+            "value": "subscriber"
+          },
+          {
+            "label": "Lead",
+            "value": "lead"
+          },
+          {
+            "label": "Marketing Qualified Lead",
+            "value": "marketingqualifiedlead"
+          },
+          {
+            "label": "Sales Qualified Lead",
+            "value": "salesqualifiedlead"
+          },
+          {
+            "label": "Opportunity",
+            "value": "opportunity"
+          },
+          {
+            "label": "Customer",
+            "value": "customer"
+          },
+          {
+            "label": "Evangelist",
+            "value": "evangelist"
+          },
+          {
+            "label": "Other",
+            "value": "other"
+          }
+        ],
+        "type": "enumeration"
+      },
+      "change_id": "req-c7b8744943",
+      "kind": "add_options",
+      "op_id": "487b932e1c19205b",
+      "property": "lifecyclestage"
+    }
+  ]
+}

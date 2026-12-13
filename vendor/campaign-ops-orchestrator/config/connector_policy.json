@@ -1,0 +1,13 @@
+{
+ "_note": "Read-only connector policy. Values are my cautious defaults for the mock; tune per account. A snapshot is accepted only if every rule passes.",
+ "max_retries_per_request": 5,
+ "backoff_base_seconds": 1.0,
+ "backoff_cap_seconds": 30.0,
+ "retry_after_cap_seconds": 60.0,
+ "max_passes": 3,
+ "future_skew_minutes": 10,
+ "resume_ttl_minutes": 30,
+ "min_count_ratio_vs_prior": 0.8,
+ "max_event_lag_hours": {"esp": 6},
+ "page_safety_limit": 1000
+}

@@ -1,0 +1,11 @@
+# SYNTHETIC DATA. Messy HubSpot-style contact export for the demo. No real people.
+Record ID,First Name,Last Name,Email,Phone Number,Job Title,Company name,Lifecycle Stage,Country/Region,Unsubscribed from all email,Newsletter?,Notes,Original Source,Marketing Consent,Consent Source
+5101,Amelia,Hart,amelia.hart@pinecrest.example.com,+44 7700 900111,Marketing Manager,Pinecrest Ltd,Marketing Qualified Lead,United Kingdom,,Yes,Asked about lifecycle audits,Organic search,granted,Webinar form tick-box
+5102,Noor,Qureshi,noor.qureshi@alder.example.com,+44 20 7946 0958,Director of RevOps,Alder Ltd,mql,U.K.,false,No,Wants a demo in Q1,Paid search,yes,
+5103,Tariq,Ng,tariq.ng@quillon.example.com,,Head of Growth,Quillon Ltd,lead,Norway,,Yes,Met at the booth,Direct,not_granted,
+5104,Greta,Lindgren,greta.lindgren@pinecrest.example.com,+44 7700 900222,Demand Gen Lead,Pinecrest Ltd,lead,Ireland,,Yes,reach me jo(at)pinecrest(dot)example(dot)com,Social,,
+5105,Luca,Bianchi,luca.bianchi@alder.example.com,+44 7700 900333,CRM Administrator,Alder Ltd,customer,Germany,,No,Needs pricing for 50 seats,Referral,withdrawn,
+5106,Daniel,Clarke,daniel.clarke@harbour.example.com,,CMO,Harbour Learning,Lead,United States,,Yes,Existing customer stopped by,Event,,
+5107,Pieter,De Vries,pieter.devries@harbour.example.com,,Head of Ops,Harbour Learning,customer,Netherlands,false,No,Asked to be removed from newsletters,Referral,,
+5108,Mei,Tan,mei.tan@quillon.example.com,+44 7700 900444,VP Marketing,Quillon Ltd,Prospect,France,,Yes,Call 07700 900123 after 5,Direct,,
+5109,Sana,Adeyemi,sana.adeyemi@pinecrest.example.com,+44 7700 900555,Marketing Manager,Pinecrest Ltd,lead,Spain,,No,Interested in at-risk account dashboards,Email,,

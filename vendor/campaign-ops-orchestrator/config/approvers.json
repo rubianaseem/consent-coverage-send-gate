@@ -1,0 +1,6 @@
+{
+ "_note": "Named humans who may approve registry changes and send plans. The demo approver is Rubia (the repo owner). Agent, model and service identities are refused in code.",
+ "approvers": {"rubia": {"name": "Rubia Naseem"}},
+ "blocked_identities": ["claude", "grok", "gpt", "codex", "cursor", "copilot", "agent", "bot", "model", "llm", "assistant", "service", "system", "automation", "ci", "cron", "n8n", "zapier"],
+ "approval_ttl_hours": 24
+}

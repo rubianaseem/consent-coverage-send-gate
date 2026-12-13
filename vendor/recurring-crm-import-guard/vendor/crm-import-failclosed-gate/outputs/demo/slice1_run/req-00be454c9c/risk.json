@@ -1,0 +1,15 @@
+{
+  "by_code": {
+    "DOWNSTREAM_IMPACT": 1,
+    "LIFECYCLE_FORWARD_RULE": 1
+  },
+  "by_severity": {
+    "blocker": 0,
+    "high": 0,
+    "info": 0,
+    "low": 2,
+    "medium": 0
+  },
+  "score": 2,
+  "tier": "low"
+}

@@ -1,0 +1,20 @@
+# SYNTHETIC DATA. No real people or companies (.example domains). CRM contacts export. Edge cases: 'Opted Out ' with a trailing space, an SMTP code as a bounce flag, 'double opt-in', 'tbd' marketing flag, German 'nein', an old global opt-out (C111), messy consent casing, blank time zone.
+contact_id,email,firstname,lastname,company_id,job_title,persona,country,timezone,lifecycle_stage,marketing_contact,consent_basis,global_unsubscribe,hard_bounced,updated_at
+C101,amira.khan@brightwave.example,Amira,Khan,CO01,Head of Marketing Operations,marketing_ops,GB,Europe/London,mql,true,explicit_opt_in,,false,2026-11-20
+C102,liam.byrne@harbourledger.example,Liam,Byrne,CO02,RevOps Manager,revops,IE,Europe/Dublin,sql,true,explicit_opt_in,Opted Out ,false,2026-11-20
+C103,priya.shah@brightwave.example,Priya,Shah,CO01,Marketing Ops Analyst,marketing_ops,GB,Europe/London,lead,true,explicit_opt_in,,5.1.1 user unknown,2026-11-20
+C104,tom.reilly@harbourledger.example,Tom,Reilly,CO02,Revenue Operations Lead,revops,IE,Europe/Dublin,mql,true,Explicit Opt-In,,false,2026-11-20
+C105,sofia.marin@copperleaf.example,Sofia,Marin,CO03,Marketing Operations Manager,marketing_ops,UK,Europe/London,mql,true,explicit_opt_in,,false,2026-11-20
+C106,noah.white@tidepool.example,Noah,White,CO04,RevOps Analyst,revops,GB,Europe/London,lead,true,explicit_opt_in,,false,2026-11-20
+C107,maya.osei@quarrylane.example,Maya,Osei,CO05,Marketing Ops Lead,marketing_ops,GB,Europe/London,mql,true,double opt-in,,false,2026-11-20
+C108,owen.price@fernhill.example,Owen,Price,CO06,RevOps Director,revops,Ireland,Europe/Dublin,sql,tbd,explicit_opt_in,,false,2026-11-20
+C109,lena.vogel@ostara.example,Lena,Vogel,CO07,Marketing Operations,marketing_ops,GB,Europe/London,mql,true,explicit_opt_in,nein,false,2026-11-20
+C110,ravi.patel@brightwave.example,Ravi,Patel,CO01,RevOps Engineer,revops,GB,Europe/London,lead,true,explicit_opt_in,,false,2026-11-20
+C111,chloe.martin@copperleaf.example,Chloe,Martin,CO03,Marketing Ops Manager,marketing_ops,GB,Europe/London,mql,true,explicit_opt_in,Yes,false,2026-10-01
+C112,felix.wu@tidepool.example,Felix,Wu,CO04,RevOps Lead,revops,GB,Europe/London,mql,true,explicit_opt_in,,false,2026-11-20
+C113,zara.ahmed@quarrylane.example,Zara,Ahmed,CO05,Marketing Operations Analyst,marketing_ops,GB,Europe/London,lead,true,explicit_opt_in,,false,2026-11-20
+C114,ivan.petrov@fernhill.example,Ivan,Petrov,CO06,Revenue Operations Manager,revops,IE,Europe/Dublin,mql,true,explicit_opt_in,No,false,2026-11-20
+C115,hana.sato@ostara.example,,Sato,CO07,Marketing Ops,marketing_ops,GB,,mql,true,explicit_opt_in,,false,2026-11-20
+C116,jonas.berg@harbourledger.example,Jonas,Berg,CO02,RevOps Analyst,revops,IE,Europe/Dublin,lead,true,explicit_opt_in,,false,2026-11-20
+C117,nadia.rahman@brightwave.example,Nadia,Rahman,CO01,Marketing Operations Lead,marketing_ops,GB,Europe/London,sql,true,explicit_opt_in,,false,2026-11-20
+C118,eli.cohen@copperleaf.example,Eli,Cohen,CO03,RevOps Manager,revops,GB,Europe/London,mql,true,EXPLICIT_OPT_IN ,,false,2026-11-20

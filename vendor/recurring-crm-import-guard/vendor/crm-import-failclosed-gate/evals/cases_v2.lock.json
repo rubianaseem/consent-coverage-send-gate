@@ -1,0 +1,6 @@
+{
+  "heldout_sha256": "74b74bb4659995dae92dd6d19ad543e86488b810b9f75a21ea06c3f332420a8a",
+  "dev_sha256": "72c30183646056f24f58785d38b467fd2883dc501dd5b19a9ac856b1b2dd249d",
+  "locked_at": "2026-11-29 17:39 GMT",
+  "note": "Held-out split locked before any module in cig/ existed (cig/ was empty at this moment). Do not tune on it; report what it shows."
+}

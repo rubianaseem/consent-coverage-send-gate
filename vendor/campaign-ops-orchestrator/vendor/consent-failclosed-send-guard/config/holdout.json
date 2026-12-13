@@ -1,0 +1,12 @@
+{
+ "_note": "Holdout assignment for attribution. Assignment is a SHA-256 hash of salt|campaign|contact, logged at plan time on every audience row. Holdout rows are never sent.",
+ "assignment_method": "sha256_hash_v1",
+ "allowed_methods": [
+  "sha256_hash_v1",
+  "random_uniform_logged"
+ ],
+ "p_holdout": 0.2,
+ "salt": "demo-holdout-salt-not-secret",
+ "max_unobserved_share_for_point_estimate": 0.1,
+ "min_per_arm": 5
+}

@@ -1,0 +1,1 @@
+{"_synthetic": "SYNTHETIC change request", "id": "CR-202", "kind": "add_options", "property": "lifecyclestage", "requested_by": "marketing ops", "description": "Add a trial stage.", "options": [{"value": "trial_user", "label": "Trial user"}]}

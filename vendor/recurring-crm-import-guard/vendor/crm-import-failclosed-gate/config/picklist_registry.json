@@ -1,0 +1,204 @@
+{
+  "_note": "Fail-closed picklist registry. A raw cell value is accepted only if it equals an option value or label (after trimming, whitespace collapsing and case folding) or a key below. Every key carries a source: slice1_config (the alias table I published with slice 1 on 2026-11-21, before cases_v2), dev_pool, doc:<id> from docs/SOURCES.md, or reviewer:<id>:<date> from a hash-bound registry diff. Consent properties may never have keys. tests/test_core.py checks provenance and that no key is sourced only from the held-out split.",
+  "consent_properties": [
+    "marketing_consent",
+    "hs_email_optout"
+  ],
+  "props": {
+    "country": [
+      {
+        "key": "de",
+        "option": "germany",
+        "source": "slice1_config"
+      },
+      {
+        "key": "deutschland",
+        "option": "germany",
+        "source": "slice1_config"
+      },
+      {
+        "key": "england",
+        "option": "united_kingdom",
+        "source": "slice1_config"
+      },
+      {
+        "key": "es",
+        "option": "spain",
+        "source": "slice1_config"
+      },
+      {
+        "key": "fr",
+        "option": "france",
+        "source": "slice1_config"
+      },
+      {
+        "key": "gb",
+        "option": "united_kingdom",
+        "source": "slice1_config"
+      },
+      {
+        "key": "great britain",
+        "option": "united_kingdom",
+        "source": "slice1_config"
+      },
+      {
+        "key": "holland",
+        "option": "netherlands",
+        "source": "slice1_config"
+      },
+      {
+        "key": "ie",
+        "option": "ireland",
+        "source": "slice1_config"
+      },
+      {
+        "key": "nl",
+        "option": "netherlands",
+        "source": "slice1_config"
+      },
+      {
+        "key": "republic of ireland",
+        "option": "ireland",
+        "source": "slice1_config"
+      },
+      {
+        "key": "scotland",
+        "option": "united_kingdom",
+        "source": "slice1_config"
+      },
+      {
+        "key": "u.s.",
+        "option": "united_states",
+        "source": "slice1_config"
+      },
+      {
+        "key": "uk",
+        "option": "united_kingdom",
+        "source": "slice1_config"
+      },
+      {
+        "key": "united states of america",
+        "option": "united_states",
+        "source": "slice1_config"
+      },
+      {
+        "key": "us",
+        "option": "united_states",
+        "source": "slice1_config"
+      },
+      {
+        "key": "usa",
+        "option": "united_states",
+        "source": "slice1_config"
+      },
+      {
+        "key": "wales",
+        "option": "united_kingdom",
+        "source": "slice1_config"
+      }
+    ],
+    "lifecyclestage": [
+      {
+        "key": "mql",
+        "option": "marketingqualifiedlead",
+        "source": "slice1_config"
+      },
+      {
+        "key": "opp",
+        "option": "opportunity",
+        "source": "slice1_config"
+      },
+      {
+        "key": "sql",
+        "option": "salesqualifiedlead",
+        "source": "slice1_config"
+      }
+    ],
+    "lead_source": [
+      {
+        "key": "adwords",
+        "option": "paid_search",
+        "source": "slice1_config"
+      },
+      {
+        "key": "conference",
+        "option": "event",
+        "source": "slice1_config"
+      },
+      {
+        "key": "google ads",
+        "option": "paid_search",
+        "source": "slice1_config"
+      },
+      {
+        "key": "linkedin ads",
+        "option": "paid_social",
+        "source": "slice1_config"
+      },
+      {
+        "key": "meta ads",
+        "option": "paid_social",
+        "source": "slice1_config"
+      },
+      {
+        "key": "ppc",
+        "option": "paid_search",
+        "source": "slice1_config"
+      },
+      {
+        "key": "referral",
+        "option": "partner_referral",
+        "source": "slice1_config"
+      },
+      {
+        "key": "seo",
+        "option": "organic_search",
+        "source": "slice1_config"
+      },
+      {
+        "key": "trade show",
+        "option": "event",
+        "source": "slice1_config"
+      }
+    ],
+    "industry": [
+      {
+        "key": "banking",
+        "option": "financial_services",
+        "source": "slice1_config"
+      },
+      {
+        "key": "fintech",
+        "option": "financial_services",
+        "source": "slice1_config"
+      },
+      {
+        "key": "health",
+        "option": "healthcare",
+        "source": "slice1_config"
+      },
+      {
+        "key": "saas",
+        "option": "software",
+        "source": "slice1_config"
+      }
+    ],
+    "region": [
+      {
+        "key": "asia pacific",
+        "option": "apac",
+        "source": "slice1_config"
+      },
+      {
+        "key": "europe",
+        "option": "emea",
+        "source": "slice1_config"
+      },
+      {
+        "key": "north america",
+        "option": "na",
+        "source": "slice1_config"
+      }
+    ]
+  }
+}

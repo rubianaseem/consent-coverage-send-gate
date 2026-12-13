@@ -1,0 +1,5 @@
+# Runtime: Python 3.10+. Slice 1 (cpo/) uses DuckDB when installed and falls back to the built-in sqlite3 otherwise,
+# with identical results. If DuckDB will not install on your machine, delete that line.
+duckdb>=1.1,<3
+# Time-zone data for zoneinfo on systems without one (Windows). Harmless elsewhere.
+tzdata>=2024.1

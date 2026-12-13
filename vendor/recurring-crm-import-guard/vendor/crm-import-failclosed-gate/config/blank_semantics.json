@@ -1,0 +1,9 @@
+{
+  "_note": "What a blank cell means, field by field. HubSpot's import tool ignores blank cells and never clears an existing value (source: doc:hubspot-import), so a blank is 'no change' for every property. Separately, for a NEW record a blank consent field means no consent was recorded, which is not the same as an opt-out and not the same as consent. Nothing here ever turns a blank into a value.",
+  "default": {"action": "no_change", "source": "doc:hubspot-import"},
+  "properties": {
+    "hs_email_optout": {"action": "no_change", "new_record_meaning": "not opted out (HubSpot treats a blank 'Unsubscribed from all email' as not opted out); no value is written", "source": "doc:hubspot-import; consent-failclosed-send-guard docs/SOURCES.md"},
+    "marketing_consent": {"action": "no_change", "new_record_meaning": "no consent recorded; downstream sends must treat as not granted", "source": "doc:hubspot-import"},
+    "lifecyclestage": {"action": "no_change", "new_record_meaning": "HubSpot sets the stage itself when the contact acts", "source": "doc:hubspot-lifecycle-bulk"}
+  }
+}

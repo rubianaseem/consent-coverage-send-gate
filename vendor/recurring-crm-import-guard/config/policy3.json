@@ -1,0 +1,8 @@
+{
+  "_note": "Slice 3 policy. Slice 2's config is used unchanged (vendored).",
+  "approval_ttl_hours": 24,
+  "optout_property": "hs_email_optout",
+  "coverage_sources": ["salesforce_describe", "hs_memberships", "hs_contacts", "sf_query"],
+  "hold_codes": ["MEMORY_DENY_TOKEN", "OPTION_CHANGED_SINCE_LAST_APPROVED", "COVERAGE_OPTOUT_NOT_SYNCED", "COVERAGE_UNVERIFIED"],
+  "risk_weights": {"info": 0, "low": 1, "medium": 5, "high": 20, "blocker": 100}
+}

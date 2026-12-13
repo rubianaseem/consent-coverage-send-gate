@@ -1,0 +1,9 @@
+# SYNTHETIC DATA. No real people or companies (.example domains). Seven fictional companies; blank and comma-formatted employee counts.
+company_id,name,domain,employees,industry,is_customer,region
+CO01,Brightwave Analytics,brightwave.example,450,SaaS,no,GB
+CO02,Harbour Ledger,harbourledger.example,"1,200",Fintech,no,IE
+CO03,Copperleaf Software,copperleaf.example,220,saas,no,GB
+CO04,Tidepool Data,tidepool.example,310,software,no,GB
+CO05,Quarrylane,quarrylane.example,,SaaS,no,GB
+CO06,Fernhill Pay,fernhill.example,900,fintech,no,IE
+CO07,Ostara Systems,ostara.example,540,SaaS,no,GB

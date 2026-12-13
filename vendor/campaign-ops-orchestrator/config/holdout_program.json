@@ -1,0 +1,12 @@
+{
+ "_note": "Cross-campaign holdout programme. Synthetic salts, not secrets. Windows are inclusive calendar dates (UTC).",
+ "programme_id": "demo-programme-2026-q4",
+ "global_holdout_share": 0.05,
+ "campaign_holdout_share": 0.10,
+ "assignment_method": "sha256_hash_v1",
+ "global_salt": "demo-global-holdout-salt-not-secret",
+ "campaign_salt": "demo-campaign-holdout-salt-not-secret",
+ "protect_prior_holdouts": true,
+ "min_per_arm": 20,
+ "max_unobserved_share_for_point_estimate": 0.1
+}

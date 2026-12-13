@@ -1,0 +1,9 @@
+# SYNTHETIC DATA. No real people. Sends logged by a tool other than this repo (for example a sales sequencer or a second ESP). Messy on purpose: upper-case ids, spaces, UK date format, a blank row, a contact that is not in the programme, a send after the measured window closed.
+contact_id,campaign_id,sent_date,source_tool
+ S0011 ,REACT-Q4,06/12/2026,sales-sequencer
+s0034,REACT-Q4,2026-12-07,sales-sequencer
+S0053,REACT-Q4,2026-12-08,second-esp
+,,,
+S0044,WEBINAR-DEC,2026-12-04,second-esp
+ZZ9999,REACT-Q4,2026-12-07,sales-sequencer
+S0147,REACT-Q4,2026-12-15,sales-sequencer

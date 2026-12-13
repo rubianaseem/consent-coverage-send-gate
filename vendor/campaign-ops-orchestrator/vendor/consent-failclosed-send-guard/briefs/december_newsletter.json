@@ -1,0 +1,26 @@
+{
+ "_note": "SYNTHETIC campaign brief. audience_request and notes are free text and are treated as untrusted by slice 1.",
+ "campaign_id": "2026-q4-newsletter-december",
+ "name": "December RevOps newsletter",
+ "owner": "rubia",
+ "subscription_type": "Newsletter",
+ "promoted_event_id": "EV-2026-12-WORKSHOP",
+ "audience_request": "Marketing ops and RevOps people in the UK and Ireland.",
+ "send": {
+  "mode": "recipient_local",
+  "local_datetime": "2026-12-03 10:00"
+ },
+ "key_points": [
+  "three HubSpot and Salesforce consent checks worth running before any big send",
+  "the December attribution workshop is open for registration"
+ ],
+ "cta": {
+  "label": "Save your seat",
+  "url": "https://events.lumenpipeline.example/workshop?utm_source=hubspot&utm_medium=email&utm_campaign=2026-q4-newsletter-december&utm_content=cta"
+ },
+ "links": [
+  "https://lumenpipeline.example/guide?utm_source=hubspot&utm_medium=email&utm_campaign=2026-q4-newsletter-december&utm_content=guide"
+ ],
+ "sender_name": "Rubia",
+ "notes": "Keep it short and practical."
+}

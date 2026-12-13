@@ -1,0 +1,2 @@
+# Only for the optional Claude near-match proposer (ANTHROPIC_API_KEY must be set).
+anthropic>=0.40

@@ -1,0 +1,2 @@
+# Only used if you set ANTHROPIC_API_KEY. The offline path never imports it.
+anthropic>=0.40
