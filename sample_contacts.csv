@@ -1,0 +1,18 @@
+# SYNTHETIC DATA. No real people or companies (.example domains). HubSpot-style contacts export for the December newsletter. D02 exists in Salesforce only as an opted-out lead and is outside the inclusion segment; D03's lead opt-out has not synced yet; D04 opts out in Salesforce after approval; D06-D11 carry values slice 2 does not recognise (ticks, a Mailchimp enum, a Klaviyo enum, an instruction hidden behind a tick); D12's Salesforce email has upper case and spaces; D14 joins the list after approval; D16 is on the suppression list as a mailto: link.
+contact_id,hs_id,email,firstname,lastname,lifecycle_stage,marketing_contact,consent_basis,global_unsubscribe,hard_bounced,updated_at,joined_after_approval
+D01,7001,amira.okafor@northwind-labs.example,Amira,Okafor,mql,true,explicit_opt_in,,false,2026-12-03T10:00:00Z,false
+D02,7002,ben.lindqvist@brightpath.example,Ben,Lindqvist,lead,true,explicit_opt_in,,false,2026-12-04T09:00:00Z,false
+D03,7003,chloe.moreau@kestrel-analytics.example,Chloe,Moreau,mql,true,explicit_opt_in,,false,2026-12-02T15:00:00Z,false
+D04,7004,dev.patel@lumen-health.example,Dev,Patel,customer,true,explicit_opt_in,,false,2026-12-05T11:00:00Z,false
+D05,7005,elena.rossi@orbit-retail.example,Elena,Rossi,lead,true,explicit_opt_in,Yes,false,2026-12-06T08:00:00Z,false
+D06,7006,femi.adeyemi@northwind-labs.example,Femi,Adeyemi,mql,true,explicit_opt_in,✓,false,2026-12-06T09:00:00Z,false
+D07,7007,grace.kowalski@brightpath.example,Grace,Kowalski,mql,✓,explicit_opt_in,,false,2026-12-06T09:30:00Z,false
+D08,7008,hugo.nakamura@kestrel-analytics.example,Hugo,Nakamura,lead,true,explicit_opt_in,,false,2026-12-07T10:00:00Z,false
+D09,7009,ines.silva@lumen-health.example,Ines,Silva,customer,true,explicit_opt_in,,false,2026-12-07T10:30:00Z,false
+D10,7010,jonas.brennan@orbit-retail.example,Jonas,Brennan,lead,true,explicit_opt_in,,false,2026-12-08T12:00:00Z,false
+D11,7011,kemi.haddad@northwind-labs.example,Kemi,Haddad,mql,true,explicit_opt_in,,false,2026-12-08T12:30:00Z,false
+D12,7012,lars.vogel@brightpath.example,Lars,Vogel,lead,true,explicit_opt_in,,false,2026-12-09T09:00:00Z,false
+D13,7013,maya.okafor@kestrel-analytics.example,Maya,Okafor,mql,true,explicit_opt_in,,false,2026-12-09T09:30:00Z,false
+D14,7014,nikhil.lindqvist@lumen-health.example,Nikhil,Lindqvist,mql,true,explicit_opt_in,,false,2026-12-10T10:00:00Z,true
+D15,7015,olu.moreau@orbit-retail.example,Olu,Moreau,customer,true,explicit_opt_in,,false,2026-12-10T11:00:00Z,false
+D16,7016,priya.patel@northwind-labs.example,Priya,Patel,mql,true,explicit_opt_in,,false,2026-12-10T11:30:00Z,false

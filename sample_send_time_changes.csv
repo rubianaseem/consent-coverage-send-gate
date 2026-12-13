@@ -1,0 +1,3 @@
+# SYNTHETIC DATA. Salesforce edits made after the plan was approved and before send time. D04 opts out at 12:30 and is not syncing, so HubSpot never hears about it.
+object,Id,HasOptedOutOfEmail,SystemModstamp
+Contact,0030000004,true,2026-12-12T12:30:00Z

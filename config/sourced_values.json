@@ -1,0 +1,20 @@
+{
+ "_note": "Documented vendor enumerations, used ONLY to propose exact keys for human review (never applied without a reviewed, hash-bound diff). Keys use slice 2's key() form: NFKC, trim, casefold, '-' and '_' read as spaces. Every entry cites the page it came from (checked 13 Dec 2026). States are my policy reading of each meaning for a MARKETING send.",
+ "sourced_version": "2026-12-13.1",
+ "fields": {
+  "esp_status": {
+   "cleaned": {"state": "block", "source": "https://mailchimp.com/developer/marketing/api/list-members/", "meaning": "Mailchimp member status enum (subscribed, unsubscribed, cleaned, pending, transactional); cleaned addresses bounced"},
+   "transactional": {"state": "block", "source": "https://mailchimp.com/developer/marketing/api/list-members/", "meaning": "Mailchimp member status enum; not a marketing subscriber"},
+   "never subscribed": {"state": "unknown", "source": "https://help.klaviyo.com/hc/en-us/articles/360037101072", "meaning": "Klaviyo consent NEVER_SUBSCRIBED: neither subscribed nor opted out; Klaviyo advises caution"},
+   "spam report": {"state": "block", "source": "https://developers.klaviyo.com/en/reference/bulk_subscribe_profiles", "meaning": "Klaviyo suppression reason SPAM_REPORT"},
+   "user suppressed": {"state": "block", "source": "https://developers.klaviyo.com/en/reference/bulk_subscribe_profiles", "meaning": "Klaviyo suppression reason USER_SUPPRESSED"}
+  },
+  "subscription_status": {
+   "not subscribed": {"state": "block", "source": "https://github.com/HubSpot/hubspot-api-nodejs/blob/978abdda6b14d1734d7e1d37f088d6acd18dc524/codegen/communication_preferences/models/PublicSubscriptionStatus.ts", "meaning": "HubSpot communication preferences v3 status enum NOT_SUBSCRIBED"}
+  }
+ },
+ "field_value_patterns": [
+  {"field": "esp_status", "canon": "can receive email marketing false", "state": "block", "source": "https://developers.klaviyo.com/en/reference/get_profile", "meaning": "Klaviyo can_receive_email_marketing false: the profile has a global suppression"},
+  {"field": "esp_status", "canon": "can receive email marketing true", "state": "unknown", "source": "https://developers.klaviyo.com/en/reference/get_profile", "meaning": "true only means not suppressed, not that the person consented"}
+ ]
+}

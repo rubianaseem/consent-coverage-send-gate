@@ -1,0 +1,8 @@
+# SYNTHETIC DATA. Salesforce Lead records (slice 3 never read these). D02 and D03 opted out as leads; D12's lead email has upper case and spaces; D15's converted lead opted out while the contact did not.
+Id,Email,HasOptedOutOfEmail,IsConverted,SystemModstamp
+00Q0000002,ben.lindqvist@brightpath.example,true,false,2026-11-27T08:00:00Z
+00Q0000003,chloe.moreau@kestrel-analytics.example,true,false,2026-12-11T17:00:00Z
+00Q0000012,  LARS.VOGEL@BRIGHTPATH.EXAMPLE ,true,false,2026-11-26T08:00:00Z
+00Q0000015,olu.moreau@orbit-retail.example,true,true,2026-10-15T08:00:00Z
+00Q0000013,maya.okafor@kestrel-analytics.example,false,false,2026-11-20T08:00:00Z
+00Q0000099,someone.else@legacy.example,true,false,2026-09-01T08:00:00Z

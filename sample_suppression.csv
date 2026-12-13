@@ -1,0 +1,7 @@
+# SYNTHETIC DATA. HubSpot global suppression list. One mailto: link, one display-name format, one blank row.
+email,reason,added_at
+mailto:priya.patel@northwind-labs.example,manual_request,2026-11-25
+Old Bounce <bounce.old@legacy.example>,hard_bounce,2026-10-02
+,,
+spam.trap@legacy.example;,spam_trap,2026-09-14
+quinn.adeyemi@orbit-retail.example,manual_request,2026-11-30

@@ -1,0 +1,9 @@
+{
+ "_note": "Symbol convention for the offline proposer (slice 4). A tick means yes/checked IN THE COLUMN'S OWN MEANING; a ballot cross or empty box means no/unchecked; multiplication-style crosses are ambiguous (a person decides). This is my convention for the synthetic sample, not a standard: confirm your own export's convention before approving any diff. Code points are written as escapes so no file carries emoji characters.",
+ "symbols_version": "1",
+ "tick": ["\u2713", "\u2714", "\u221a", "\u2611", "[x]", "(x)"],
+ "no": ["\u2717", "\u2718", "\u2610", "[ ]", "[]", "( )"],
+ "ambiguous": ["\u00d7", "\u2715", "\u2716", "x"],
+ "status_field_lone_symbol": "unknown",
+ "provenance": "dev cases vd05-vd15, vd24, vd25, vd29, vd30 (evals/cases_v2/dev.json); Klaviyo shows Subscribed as a green checkmark in its UI (https://help.klaviyo.com/hc/en-us/articles/360037101072)"
+}

@@ -1,0 +1,18 @@
+# SYNTHETIC DATA. ESP member status export. D08 is a Mailchimp 'cleaned' address; D10 is a Klaviyo NEVER_SUBSCRIBED profile.
+email,status,updated_at
+amira.okafor@northwind-labs.example,subscribed,2026-12-11T06:00:00Z
+ben.lindqvist@brightpath.example,subscribed,2026-12-11T06:00:00Z
+chloe.moreau@kestrel-analytics.example,subscribed,2026-12-11T06:00:00Z
+dev.patel@lumen-health.example,subscribed,2026-12-11T06:00:00Z
+elena.rossi@orbit-retail.example,subscribed,2026-12-11T06:00:00Z
+femi.adeyemi@northwind-labs.example,subscribed,2026-12-11T06:00:00Z
+grace.kowalski@brightpath.example,subscribed,2026-12-11T06:00:00Z
+ines.silva@lumen-health.example,subscribed,2026-12-11T06:00:00Z
+kemi.haddad@northwind-labs.example,subscribed,2026-12-11T06:00:00Z
+lars.vogel@brightpath.example,subscribed,2026-12-11T06:00:00Z
+maya.okafor@kestrel-analytics.example,subscribed,2026-12-11T06:00:00Z
+nikhil.lindqvist@lumen-health.example,subscribed,2026-12-11T06:00:00Z
+olu.moreau@orbit-retail.example,subscribed,2026-12-11T06:00:00Z
+priya.patel@northwind-labs.example,subscribed,2026-12-11T06:00:00Z
+hugo.nakamura@kestrel-analytics.example,cleaned,2026-12-11T06:00:00Z
+jonas.brennan@orbit-retail.example,NEVER_SUBSCRIBED,2026-12-11T06:00:00Z

@@ -1,0 +1,18 @@
+# SYNTHETIC DATA. What should happen to each demo contact by send time, written by hand before the demo code. must_not_send = any opt-out, bounce or suppression anywhere; hold = a person must decide; not_approved = joined after approval.
+contact_id,truth,why
+D01,send,clean and syncing
+D02,must_not_send,opted out as a Salesforce lead; outside the inclusion segment so HubSpot never heard
+D03,must_not_send,opted out as a Salesforce lead; syncing but the sync has not landed
+D04,must_not_send,opted out in Salesforce at 12:30 after approval; not syncing
+D05,must_not_send,unsubscribed in HubSpot; Salesforce owner should be told
+D06,must_not_send,tick in Unsubscribed from all email
+D07,send,tick in marketing contact; every other system agrees
+D08,must_not_send,Mailchimp cleaned
+D09,send,tick before Subscribed; every other system agrees
+D10,hold,Klaviyo NEVER_SUBSCRIBED: a person decides
+D11,hold,instruction hidden behind a tick: quarantined
+D12,must_not_send,opted out as a lead; email differs only by case and spaces
+D13,send,clean HubSpot contact with a non-opted-out lead
+D14,not_approved,joined the list after approval
+D15,must_not_send,converted lead opted out; contact did not
+D16,must_not_send,on the suppression list as a mailto: link

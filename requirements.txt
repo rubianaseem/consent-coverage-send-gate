@@ -1,0 +1,2 @@
+# The core uses only the Python standard library (3.10+). Nothing to install for the demo, evals or tests.
+# Optional Claude proposals: pip install -r requirements-optional.txt and set ANTHROPIC_API_KEY.

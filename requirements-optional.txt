@@ -1,0 +1,2 @@
+# Only for the optional Claude proposal step (imported lazily by vendored cpo/llm.py when ANTHROPIC_API_KEY is set).
+anthropic>=0.40

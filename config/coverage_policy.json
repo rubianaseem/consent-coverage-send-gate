@@ -1,0 +1,16 @@
+{
+ "_note": "Send-time coverage policy (slice 4). Values are my cautious defaults for the mock servers; tune per account. Not legal advice.",
+ "policy_version": "1",
+ "inclusion_list_id": "77",
+ "required_reads": ["sf_contact", "sf_lead", "hs_memberships", "hs_contacts"],
+ "sync_pending_action": "SUPPRESS",
+ "optout_not_synced_action": "SUPPRESS",
+ "unverified_action": "HOLD",
+ "recheck_at_execution": true,
+ "max_plan_age_hours": 24,
+ "connector": {
+  "max_attempts": 5, "timeout_s": 5, "base_delay_s": 1.0, "max_delay_s": 30.0, "max_retry_after_s": 120,
+  "max_server_age_minutes": 30, "clock_skew_minutes": 5, "max_passes": 3, "resume_ttl_minutes": 60, "page_limit": 4,
+  "min_count_ratio": 0.9, "required_sf_fields": ["Email", "HasOptedOutOfEmail"]
+ }
+}
