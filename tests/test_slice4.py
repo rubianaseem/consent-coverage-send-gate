@@ -161,7 +161,8 @@ class Hygiene(unittest.TestCase):
         self.assertLessEqual(n, 900)
 
     def test_no_credentials_in_tracked_files(self):
-        pat = re.compile(r"(sk-ant-[A-Za-z0-9]|ghp_[A-Za-z0-9]{20}|github_pat_|xox[bp]-)")
+        # Patterns are assembled from pieces so this file does not match itself.
+        pat = re.compile("(" + "|".join(["sk-" + "ant-[A-Za-z0-9]", "gh" + "p_[A-Za-z0-9]{20}", "github" + "_pat_[A-Za-z0-9]", "xo" + "x[bp]-"]) + ")")
         for p in tracked_files():
             if p.exists() and p.suffix in (".py", ".md", ".json", ".csv", ".txt", ".example", ""):
                 self.assertIsNone(pat.search(p.read_text(encoding="utf-8", errors="ignore")), p.name)
