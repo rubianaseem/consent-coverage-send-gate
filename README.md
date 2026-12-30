@@ -1,3 +1,5 @@
+This project now lives in [campaign-preflight-and-send-control](https://github.com/rubianaseem/campaign-preflight-and-send-control/tree/main/04-consent-coverage-send-gate). This repository is archived and kept for history.
+
 # consent-coverage-send-gate
 
 **A send gate that checks whether a Salesforce opt-out has actually reached HubSpot before a campaign goes out, re-reads both systems at send time, and can only ever remove recipients after a named human approves.**
